@@ -1,23 +1,23 @@
 {
-  "rev": 13,
+  "rev": 14,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
-  "marks": "",
+  "marks": "https://velimit.velimit.workers.dev/",
   "store": "",
   "donate": "",
   "app": {
-    "code": 54,
-    "name": "1.44",
+    "code": 55,
+    "name": "1.45",
     "date": "2026-12-29",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.44.apk",
-    "size": 2999344,
-    "sha256": "c6ddac1dd1ef2c52f0a6aa5e0f8bd2d2615908ce1d552bae710f4d068e0bd26c",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.45.apk",
+    "size": 3011776,
+    "sha256": "8bbaa7940d2ab172fa9410d504f863f00ef1029046b7ab97908604c7beefdc73",
     "minSdk": 26,
     "notes": {
-      "ru": "Одесская область: скачать можно в «Настройки», «Дорожная база». Работает рядом с Данией. Где лимит там неизвестен, программа показывает предположение со знаком «?». 26 камер из открытого списка полиции Украины. После такой камеры программа спрашивает, видели ли вы её.",
-      "uk": "Одеська область: завантажити можна в «Налаштування», «Дорожня база». Працює поруч із Данією. Де обмеження там невідоме, програма показує припущення зі знаком «?». 26 камер із відкритого списку поліції України. Після такої камери програма питає, чи бачили ви її.",
-      "da": "Odesa oblast: hentes i Indstillinger, Vejdatabase. Virker sammen med Danmark. Hvor grænsen er ukendt der, viser appen et skøn med “?”. 26 kameraer fra det ukrainske politis åbne liste. Efter et sådant kamera spørger appen, om du så det.",
-      "en": "Odesa Oblast: download it in Settings, Road database. It works next to Denmark. Where the limit is unknown there, the app shows an estimate with “?”. 26 cameras from the open list of the Ukrainian police. After such a camera the app asks whether you saw it."
+      "ru": "Ответы о камерах в Украине можно отправлять на наш сервер, только с вашего согласия. По желанию ещё модель телефона и имя. Если выключить, отправленное стирается.",
+      "uk": "Відповіді про камери в Україні можна надсилати на наш сервер, лише з вашої згоди. За бажанням ще модель телефона та ім’я. Якщо вимкнути, надіслане стирається.",
+      "da": "Svar om kameraer i Ukraine kan sendes til vores server, kun med dit samtykke. Hvis du vil, også telefonens model og dit navn. Slår du det fra, slettes det sendte.",
+      "en": "Answers about cameras in Ukraine can be sent to our server, only with your consent. If you like, also the phone model and your name. Turning it off erases what was sent."
     }
   }
 }
