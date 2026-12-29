@@ -1,23 +1,23 @@
 {
-  "rev": 11,
+  "rev": 12,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "",
   "store": "",
   "donate": "",
   "app": {
-    "code": 52,
-    "name": "1.42",
+    "code": 53,
+    "name": "1.43",
     "date": "2026-12-29",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.42.apk",
-    "size": 2982815,
-    "sha256": "690fceaea11c5b26a2f8f153e04b0c05096c96942d2ed997d17896b970f041b9",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.43.apk",
+    "size": 2986911,
+    "sha256": "aae4ebe4ad4fb640af7db5fe966ad0dad323ceae234df90e01b3337c33139043",
     "minSdk": 26,
     "notes": {
-      "ru": "Первый выпуск на сайте. Дальше программа обновляется сама, настройки и отметки остаются.",
-      "uk": "Перший випуск на сайті. Далі програма оновлюється сама, налаштування й позначки залишаються.",
-      "da": "Første udgave på hjemmesiden. Derefter opdaterer appen sig selv, og indstillinger og markeringer bevares.",
-      "en": "First release on the website. From here on the app updates itself; settings and marks stay."
+      "ru": "Предупреждение о превышении теперь первое: оно прерывает сообщение о знаке или камере, а не ждёт его конца.",
+      "uk": "Попередження про перевищення тепер перше: воно перериває повідомлення про знак або камеру, а не чекає його кінця.",
+      "da": "Advarslen om for høj fart kommer nu først: den afbryder en besked om et skilt eller en fartkontrol i stedet for at vente.",
+      "en": "A speeding warning now comes first: it interrupts a message about a sign or a camera instead of waiting for it to end."
     }
   }
 }
