@@ -1,0 +1,263 @@
+'use strict';
+const TEXT = {
+  ru: {
+    title: 'Скорость и лимит поверх любых программ',
+    lead: 'Velimit показывает, как быстро вы едете и сколько здесь можно. Маленькое окно остаётся на экране, пока открыт навигатор или музыка.',
+    closed: 'Пока Velimit раздаётся по личным приглашениям. Если оно у вас есть, откройте свою ссылку.',
+    connect: 'Подключить обновления',
+    own: 'Это ваша личная ссылка. Сохраните её: по ней программу можно поставить снова.',
+    support: 'Поддержать Velimit',
+    supportText: 'Velimit бесплатный. Если он вам помогает, можно добровольно поддержать разработку. На работу программы это не влияет.',
+    donate: 'Поддержать',
+    get: 'Скачать для Android', trial: 'Пробная версия для Дании. Решают всегда дорожные знаки.',
+    alt: 'Главный экран Velimit: скорость 48, лимит 50, через 180 метров лимит 60, карта улиц',
+    does: 'Что умеет', how: 'Как установить', keep: 'Обновления',
+    keepText: 'Программа раз в день сама проверяет, нет ли новой версии, и ставит её по Wi-Fi, когда вы не едете. Настройки, отметки и дорожная база остаются. Пароли не нужны.',
+    legal: 'Velimit независимая вспомогательная программа и не представляет органы власти. Данные могут запаздывать или быть неполными. За управление отвечает водитель.',
+    version: (v, d, s) => `Версия ${v} от ${d}, ${s} МБ, Android 8 и новее`,
+    list: [['Лимит на этой дороге', 'И следующий знак заранее, чем быстрее едете, тем раньше.'],
+      ['Предупреждение голосом', 'О превышении, смене лимита и стационарных камерах там, где это разрешено.'],
+      ['Работа без интернета', 'Дороги Дании лежат в телефоне и обновляются сами.'],
+      ['Свои отметки', 'Скажите «знак 80» или «камера», не отрываясь от дороги.']],
+    steps: {
+      get: 'Нажмите «Скачать для Android» и дождитесь конца загрузки.',
+      open: 'Откройте файл Velimit: из уведомления или в программе «Файлы» («Мои файлы»), папка «Загрузки».',
+      allow: 'Если телефон напишет, что установка из этого источника запрещена, нажмите там же «Настройки», включите «Разрешить установку из этого источника» и вернитесь назад.',
+      closed: 'Android 11 после этого может закрыть браузер. Так и должно быть: откройте файл из «Загрузок» ещё раз.',
+      closedMaybe: 'Если браузер после этого закрылся, откройте файл из «Загрузок» ещё раз.',
+      protect: 'Play Защита может предупредить, что не знает эту программу: Velimit пока нет в магазине. Если доверяете тому, кто дал приглашение, нажмите «Подробнее» и «Всё равно установить».',
+      samsung: 'На Samsung установку может остановить «Автоматическая блокировка». Она в «Настройках», раздел «Безопасность и конфиденциальность». Выключите её на время установки. Пока она включена, не встанут и обновления.',
+      connect: 'Вернитесь сюда и нажмите «Подключить обновления». В Velimit нажмите «Разрешить», и дальше он обновляется сам.',
+    },
+    yours: (v) => `У вас Android ${v}, он подходит.`,
+    old: (v) => `На этом телефоне Android ${v}, а Velimit нужен Android 8 или новее. Установить его здесь не получится.`,
+    other: 'Velimit работает на телефонах с Android. Откройте эту ссылку на таком телефоне.',
+    trouble: 'Не устанавливается?',
+    problems: [['Нет вопроса о разрешении, только отказ',
+        'Откройте «Настройки», найдите поиском «Установка неизвестных приложений», выберите свой браузер и разрешите.'],
+      ['Настройка серая или написано, что запрещено администратором',
+        'Установку запретил тот, кто управляет телефоном: работа, родительский контроль или прошивка. Обойти это Velimit не может.'],
+      ['«Приложение не установлено» или файл повреждён',
+        'Освободите место, удалите скачанный файл и скачайте заново.'],
+      ['Всё равно никак',
+        'Пришлите фото экрана с сообщением тому, кто дал вам приглашение.']],
+  },
+  uk: {
+    title: 'Швидкість і ліміт поверх будь-яких програм',
+    lead: 'Velimit показує, як швидко ви їдете і скільки тут можна. Маленьке вікно залишається на екрані, поки відкрито навігатор або музику.',
+    closed: 'Поки що Velimit роздають за особистими запрошеннями. Якщо воно у вас є, відкрийте своє посилання.',
+    connect: 'Підключити оновлення',
+    own: 'Це ваше особисте посилання. Збережіть його: за ним програму можна встановити знову.',
+    support: 'Підтримати Velimit',
+    supportText: 'Velimit безкоштовний. Якщо він вам допомагає, можна добровільно підтримати розробку. На роботу програми це не впливає.',
+    donate: 'Підтримати',
+    get: 'Завантажити для Android', trial: 'Пробна версія для Данії. Вирішують завжди дорожні знаки.',
+    alt: 'Головний екран Velimit: швидкість 48, ліміт 50, через 180 метрів ліміт 60, карта вулиць',
+    does: 'Що вміє', how: 'Як установити', keep: 'Оновлення',
+    keepText: 'Програма раз на день сама перевіряє, чи немає нової версії, і встановлює її через Wi-Fi, коли ви не їдете. Налаштування, позначки й дорожня база залишаються. Паролі не потрібні.',
+    legal: 'Velimit незалежна допоміжна програма і не представляє органи влади. Дані можуть запізнюватися або бути неповними. За керування відповідає водій.',
+    version: (v, d, s) => `Версія ${v} від ${d}, ${s} МБ, Android 8 і новіші`,
+    list: [['Ліміт на цій дорозі', 'І наступний знак заздалегідь: що швидше їдете, то раніше.'],
+      ['Попередження голосом', 'Про перевищення, зміну ліміту й стаціонарні камери там, де це дозволено.'],
+      ['Робота без інтернету', 'Дороги Данії лежать у телефоні й оновлюються самі.'],
+      ['Свої позначки', 'Скажіть «знак 80» або «камера», не відриваючись від дороги.']],
+    steps: {
+      get: 'Натисніть «Завантажити для Android» і дочекайтеся кінця завантаження.',
+      open: 'Відкрийте файл Velimit: зі сповіщення або в програмі «Файли» («Мої файли»), папка «Завантаження».',
+      allow: 'Якщо телефон напише, що встановлення з цього джерела заборонено, натисніть там же «Налаштування», увімкніть «Дозволити встановлення з цього джерела» й поверніться назад.',
+      closed: 'Android 11 після цього може закрити браузер. Так і має бути: відкрийте файл із «Завантажень» ще раз.',
+      closedMaybe: 'Якщо браузер після цього закрився, відкрийте файл із «Завантажень» ще раз.',
+      protect: 'Play Захист може попередити, що не знає цю програму: Velimit поки немає в магазині. Якщо довіряєте тому, хто дав запрошення, натисніть «Докладніше» і «Усе одно встановити».',
+      samsung: 'На Samsung установлення може зупинити «Автоматичне блокування». Воно в «Налаштуваннях», розділ «Безпека та конфіденційність». Вимкніть його на час установлення. Поки воно ввімкнене, не встановляться й оновлення.',
+      connect: 'Поверніться сюди й натисніть «Підключити оновлення». У Velimit натисніть «Дозволити», і далі він оновлюється сам.',
+    },
+    yours: (v) => `У вас Android ${v}, він підходить.`,
+    old: (v) => `На цьому телефоні Android ${v}, а Velimit потребує Android 8 або новішого. Установити його тут не вийде.`,
+    other: 'Velimit працює на телефонах з Android. Відкрийте це посилання на такому телефоні.',
+    trouble: 'Не встановлюється?',
+    problems: [['Немає запитання про дозвіл, лише відмова',
+        'Відкрийте «Налаштування», знайдіть пошуком «Установлення невідомих додатків», виберіть свій браузер і дозвольте.'],
+      ['Налаштування сіре або написано, що заборонено адміністратором',
+        'Установлення заборонив той, хто керує телефоном: робота, батьківський контроль або прошивка. Обійти це Velimit не може.'],
+      ['«Додаток не встановлено» або файл пошкоджено',
+        'Звільніть місце, видаліть завантажений файл і завантажте знову.'],
+      ['Усе одно ніяк',
+        'Надішліть фото екрана з повідомленням тому, хто дав вам запрошення.']],
+  },
+  da: {
+    title: 'Din fart og fartgrænsen oven på alle apps',
+    lead: 'Velimit viser, hvor hurtigt du kører, og hvor hurtigt du må køre her. Det lille vindue bliver på skærmen, mens du bruger navigation eller musik.',
+    closed: 'Velimit deles indtil videre kun med personlige invitationer. Har du en, så åbn dit link.',
+    connect: 'Tilslut opdateringer',
+    own: 'Dette er dit personlige link. Gem det, så kan du installere appen igen.',
+    support: 'Støt Velimit',
+    supportText: 'Velimit er gratis. Hvis den hjælper dig, kan du frivilligt støtte udviklingen. Det ændrer ikke, hvad appen kan.',
+    donate: 'Støt',
+    get: 'Hent til Android', trial: 'Prøveversion til Danmark. Vejskiltene gælder altid.',
+    alt: 'Velimits hovedskærm: fart 48, grænse 50, om 180 meter grænse 60, kort over gader',
+    does: 'Det kan den', how: 'Sådan installerer du', keep: 'Opdateringer',
+    keepText: 'Appen ser selv efter en ny version én gang om dagen og installerer den via Wi-Fi, når du ikke kører. Indstillinger, markeringer og vejdatabasen bevares. Du skal ikke bruge adgangskoder.',
+    legal: 'Velimit er en uafhængig hjælpeapp og repræsenterer ingen myndighed. Data kan være forsinkede eller mangelfulde. Føreren har ansvaret for kørslen.',
+    version: (v, d, s) => `Version ${v} fra ${d}, ${s} MB, Android 8 og nyere`,
+    list: [['Grænsen på vejen her', 'Og det næste skilt i god tid. Jo hurtigere du kører, jo tidligere.'],
+      ['Advarsler med stemme', 'Om for høj fart, ny grænse og faste kameraer, hvor det er tilladt.'],
+      ['Virker uden internet', 'Danmarks veje ligger på telefonen og opdateres af sig selv.'],
+      ['Dine egne markeringer', 'Sig »skilt 80« eller »kamera« uden at tage øjnene fra vejen.']],
+    steps: {
+      get: 'Tryk på »Hent til Android«, og vent, til filen er hentet.',
+      open: 'Åbn filen Velimit: fra notifikationen eller i appen »Filer« (»Mine filer«), mappen »Downloads«.',
+      allow: 'Hvis telefonen skriver, at den ikke må installere fra denne kilde, så tryk på »Indstillinger« samme sted, slå »Tillad fra denne kilde« til, og gå tilbage.',
+      closed: 'Android 11 kan lukke browseren bagefter. Det er helt normalt: åbn filen fra »Downloads« igen.',
+      closedMaybe: 'Hvis browseren lukker bagefter, så åbn filen fra »Downloads« igen.',
+      protect: 'Play Protect kan advare om, at den ikke kender appen, for Velimit er endnu ikke i butikken. Hvis du stoler på den, der inviterede dig, så tryk på »Flere oplysninger« og »Installer alligevel«.',
+      samsung: 'På Samsung kan »Automatisk blokering« stoppe installationen. Den findes i »Indstillinger« under »Sikkerhed og privatliv«. Slå den fra, mens du installerer. Så længe den er slået til, kan opdateringer heller ikke installeres.',
+      connect: 'Kom tilbage hertil, og tryk på »Tilslut opdateringer«. Tryk på »Giv lov« i Velimit, og derefter opdaterer den sig selv.',
+    },
+    yours: (v) => `Du har Android ${v}. Det er nyt nok.`,
+    old: (v) => `Denne telefon har Android ${v}, men Velimit kræver Android 8 eller nyere. Den kan ikke installeres her.`,
+    other: 'Velimit virker på telefoner med Android. Åbn linket på sådan en telefon.',
+    trouble: 'Kan den ikke installeres?',
+    problems: [['Telefonen spørger ikke, den afviser bare',
+        'Åbn »Indstillinger«, søg efter »Installer ukendte apps«, vælg din browser, og giv lov.'],
+      ['Indstillingen er grå, eller administratoren har blokeret den',
+        'Den, der styrer telefonen, har spærret for det: arbejdet, forældrekontrol eller selve systemet. Det kan Velimit ikke komme uden om.'],
+      ['»Appen blev ikke installeret«, eller filen er beskadiget',
+        'Frigør plads, slet den hentede fil, og hent den igen.'],
+      ['Det virker stadig ikke',
+        'Send et billede af beskeden til den, der inviterede dig.']],
+  },
+  en: {
+    title: 'Your speed and the limit on top of any app',
+    lead: 'Velimit shows how fast you are going and how fast you may go here. The small window stays on screen while you use navigation or music.',
+    closed: 'For now Velimit is shared by personal invitation. If you have one, open your link.',
+    connect: 'Connect updates',
+    own: 'This is your personal link. Keep it: you can use it to install the app again.',
+    support: 'Support Velimit',
+    supportText: 'Velimit is free. If it helps you, you can choose to support its development. It does not change what the app does.',
+    donate: 'Support',
+    get: 'Download for Android', trial: 'Trial version for Denmark. Road signs always come first.',
+    alt: 'Velimit main screen: speed 48, limit 50, limit 60 in 180 metres, street map',
+    does: 'What it does', how: 'How to install', keep: 'Updates',
+    keepText: 'The app checks for a new version once a day and installs it over Wi-Fi while you are not driving. Settings, marks and the road database stay. No passwords needed.',
+    legal: 'Velimit is an independent aid and does not represent any authority. Data may be late or incomplete. The driver is responsible for driving.',
+    version: (v, d, s) => `Version ${v}, ${d}, ${s} MB, Android 8 and newer`,
+    list: [['The limit on this road', 'And the next sign ahead of time: the faster you go, the earlier.'],
+      ['Spoken warnings', 'About speeding, limit changes and fixed cameras where that is allowed.'],
+      ['Works offline', 'The roads of Denmark are stored on the phone and update themselves.'],
+      ['Your own marks', 'Say “sign 80” or “camera” without taking your eyes off the road.']],
+    steps: {
+      get: 'Tap “Download for Android” and wait for the download to finish.',
+      open: 'Open the Velimit file: from the notification, or in “Files” (“My Files”), folder “Downloads”.',
+      allow: 'If the phone says it may not install from this source, tap “Settings” right there, turn on “Allow from this source” and go back.',
+      closed: 'Android 11 may close the browser after that. This is normal: open the file from “Downloads” again.',
+      closedMaybe: 'If the browser closes after that, open the file from “Downloads” again.',
+      protect: 'Play Protect may warn that it does not know this app, because Velimit is not in the store yet. If you trust the person who invited you, tap “More details” and “Install anyway”.',
+      samsung: 'On Samsung, “Auto Blocker” may stop the installation. It is in “Settings” under “Security and privacy”. Turn it off while you install. As long as it is on, updates cannot be installed either.',
+      connect: 'Come back here and tap “Connect updates”. Tap “Allow” in Velimit, and after that it updates itself.',
+    },
+    yours: (v) => `You have Android ${v}, which is new enough.`,
+    old: (v) => `This phone has Android ${v}, but Velimit needs Android 8 or newer. It cannot be installed here.`,
+    other: 'Velimit works on Android phones. Open this link on one of them.',
+    trouble: 'Will not install?',
+    problems: [['The phone does not ask, it just refuses',
+        'Open “Settings”, search for “Install unknown apps”, choose your browser and allow it.'],
+      ['The setting is grey or blocked by the administrator',
+        'Whoever manages the phone has blocked it: work, parental controls or the system itself. Velimit cannot get around that.'],
+      ['“App not installed” or the file is damaged',
+        'Free up some space, delete the downloaded file and download it again.'],
+      ['Still no luck',
+        'Send a photo of the message to the person who invited you.']],
+  },
+};
+const LOCALES = { ru: 'ru', uk: 'uk', da: 'da', en: 'en-GB' };
+const $ = (id) => document.getElementById(id);
+/** Личная страница: /i/<приглашение>/. Папки без действующего приглашения сервер не отдаёт. */
+const invite = /^\/i\/([0-9a-f]{32})\/$/.exec(location.pathname)?.[1];
+let info = null;
+let phone = { android: true, version: null, samsung: false };
+let language = 'ru';
+
+function el(tag, text) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  return node;
+}
+
+/**
+ * Chrome пишет в userAgent «Android 10» на любом телефоне, а настоящую версию говорит отдельно.
+ * Если версия неизвестна, version равна null, и подсказки остаются общими.
+ */
+async function readPhone() {
+  const agent = navigator.userAgent;
+  const found = { android: /Android/.test(agent), version: null, samsung: /SM-|SamsungBrowser/.test(agent) };
+  if (!found.android) return found;
+  const written = /Android (\d+)/.exec(agent);
+  if (written && !/Android 10; K\)/.test(agent)) found.version = Number(written[1]);
+  try {
+    const told = await navigator.userAgentData.getHighEntropyValues(['platformVersion', 'model']);
+    found.version = parseInt(told.platformVersion, 10) || found.version;
+    found.samsung ||= told.model.startsWith('SM-');
+  } catch { /* другой браузер: хватит того, что есть */ }
+  return found;
+}
+
+const tooOld = ({ version }) => version !== null && version < 8;
+
+function steps({ version, samsung }) {
+  return ['get', 'open', 'allow',
+    ...(version === 11 ? ['closed'] : version === null ? ['closedMaybe'] : []), 'protect',
+    // «Автоматическая блокировка» появилась в One UI 6, это Android 14.
+    ...(samsung && (version === null || version >= 14) ? ['samsung'] : []), 'connect'];
+}
+
+function showPhone(t) {
+  const blocked = tooOld(phone);
+  $('get').hidden = !invite || blocked;
+  $('install').hidden = !invite || blocked;
+  const text = blocked ? t.old(phone.version) : !phone.android ? t.other
+    : phone.version === null ? '' : t.yours(phone.version);
+  $('phone').textContent = text;
+  $('phone').hidden = !invite || !text;
+}
+
+function show(code) {
+  language = code;
+  const t = TEXT[code];
+  document.documentElement.lang = code;
+  document.querySelectorAll('[data-t]').forEach((n) => { n.textContent = t[n.dataset.t]; });
+  document.querySelectorAll('[data-alt]').forEach((n) => { n.alt = t[n.dataset.alt]; });
+  $('does').replaceChildren(...t.list.map(([title, text]) => {
+    const li = document.createElement('li');
+    li.append(el('b', title), el('span', text));
+    return li;
+  }));
+  $('how').replaceChildren(...steps(phone).map((name) => el('li', t.steps[name])));
+  $('problems').replaceChildren(...t.problems.flatMap(([title, text]) => [el('dt', title), el('dd', text)]));
+  showPhone(t);
+  $('langs').replaceChildren(...Object.keys(TEXT).map((c) => {
+    const b = el('button', c.toUpperCase());
+    b.setAttribute('aria-pressed', c === code);
+    b.onclick = () => { localStorage.setItem('language', c); show(c); };
+    return b;
+  }));
+  if (!info) return;
+  $('support').hidden = !info.donate?.startsWith('https://');
+  if (info.donate) $('donate').href = info.donate;
+  const app = info.app;
+  $('get').href = info.store || app.url.replace('{invite}', invite);
+  $('version').textContent = t.version(app.name,
+    new Date(app.date).toLocaleDateString(LOCALES[code], { day: 'numeric', month: 'long', year: 'numeric' }),
+    (app.size / 1e6).toLocaleString(LOCALES[code], { maximumFractionDigits: 1 }));
+}
+
+const wanted = [localStorage.getItem('language'), ...navigator.languages.map((l) => l.slice(0, 2)), 'en'];
+show(wanted.find((c) => c in TEXT));
+readPhone().then((found) => { phone = found; show(language); });
+$('closed').hidden = !!invite;
+if (invite) $('connect').href = `velimit://invite/${invite}`;
+fetch('/velimit.json', { cache: 'no-cache' }).then((r) => r.json()).then((j) => {
+  info = j;
+  show(language);
+  // Программа открывает /#support, а раздел до этой минуты был скрыт.
+  if (location.hash === '#support') $('support').scrollIntoView();
+});

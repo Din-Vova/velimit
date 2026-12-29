@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velimit</title>
+<meta name="description" content="Скорость и лимит поверх любых программ на Android.">
+<!-- Пока ведомства не ответили о своих данных, сайт только для своих. -->
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img src="/icon.png" alt="" width="36" height="36">Velimit</a>
+  <nav aria-label="Language" id="langs"></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <h1 data-t="title">Скорость и лимит поверх любых программ</h1>
+      <p data-t="lead">Velimit показывает, как быстро вы едете и сколько здесь можно. Маленькое окно остаётся на экране, пока открыт навигатор или музыка.</p>
+      <p id="closed" class="note" data-t="closed">Пока Velimit раздаётся по личным приглашениям. Если оно у вас есть, откройте свою ссылку.</p>
+      <p id="phone" class="note" hidden></p>
+      <a class="get" id="get" hidden data-t="get">Скачать для Android</a>
+      <p class="small" id="version" aria-live="polite"></p>
+      <p class="small" data-t="trial">Пробная версия для Дании. Решают всегда дорожные знаки.</p>
+    </div>
+    <figure>
+      <img src="/screen.jpg" width="720" height="1247" alt="Главный экран Velimit: скорость 48, лимит 50, через 180 метров лимит 60, карта улиц" data-alt="alt">
+    </figure>
+  </section>
+  <section id="install" hidden>
+    <h2 data-t="how">Как установить</h2>
+    <ol id="how"></ol>
+    <a class="get second" id="connect" data-t="connect">Подключить обновления</a>
+    <details>
+      <summary data-t="trouble">Не устанавливается?</summary>
+      <dl id="problems"></dl>
+    </details>
+    <p data-t="own">Это ваша личная ссылка. Сохраните её: по ней программу можно поставить снова.</p>
+  </section>
+  <section class="road">
+    <h2 data-t="does">Что умеет</h2>
+    <ul id="does"></ul>
+  </section>
+  <section>
+    <h2 data-t="keep">Обновления</h2>
+    <p data-t="keepText">Программа раз в день сама проверяет, нет ли новой версии, и ставит её по Wi-Fi, когда вы не едете. Настройки, отметки и дорожная база остаются. Пароли не нужны.</p>
+  </section>
+  <!-- Виден, когда в velimit.json появится адрес donate -->
+  <section id="support" hidden>
+    <h2 data-t="support">Поддержать Velimit</h2>
+    <p data-t="supportText">Velimit бесплатный. Если он вам помогает, можно добровольно поддержать разработку. На работу программы это не влияет.</p>
+    <a class="get" id="donate" rel="noopener" data-t="donate">Поддержать</a>
+  </section>
+</main>
+<footer>
+  <p data-t="legal">Velimit независимая вспомогательная программа и не представляет органы власти. Данные могут запаздывать или быть неполными. За управление отвечает водитель.</p>
+  <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, ODbL</a></p>
+</footer>
+<script src="/site.js"></script>
+</body>
+</html>

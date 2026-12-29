@@ -1,0 +1,23 @@
+{
+  "rev": 9,
+  "site": "",
+  "roads": "https://github.com/Din-Vova/velimit/releases/download/roads/",
+  "marks": "",
+  "store": "",
+  "donate": "",
+  "app": {
+    "code": 51,
+    "name": "1.41",
+    "date": "2026-12-29",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.41.apk",
+    "size": 2982815,
+    "sha256": "118e7a82929aa1a9a72ad8cb74300a68e3bb7afd10f98565a8eeef99148903b6",
+    "minSdk": 26,
+    "notes": {
+      "ru": "Первый выпуск на сайте. Дальше программа обновляется сама, настройки и отметки остаются.",
+      "uk": "Перший випуск на сайті. Далі програма оновлюється сама, налаштування й позначки залишаються.",
+      "da": "Første udgave på hjemmesiden. Derefter opdaterer appen sig selv, og indstillinger og markeringer bevares.",
+      "en": "First release on the website. From here on the app updates itself; settings and marks stay."
+    }
+  }
+}
