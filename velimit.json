@@ -1,17 +1,17 @@
 {
-  "rev": 10,
+  "rev": 11,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "",
   "store": "",
   "donate": "",
   "app": {
-    "code": 51,
-    "name": "1.41",
+    "code": 52,
+    "name": "1.42",
     "date": "2026-12-29",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.41.apk",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.42.apk",
     "size": 2982815,
-    "sha256": "118e7a82929aa1a9a72ad8cb74300a68e3bb7afd10f98565a8eeef99148903b6",
+    "sha256": "690fceaea11c5b26a2f8f153e04b0c05096c96942d2ed997d17896b970f041b9",
     "minSdk": 26,
     "notes": {
       "ru": "Первый выпуск на сайте. Дальше программа обновляется сама, настройки и отметки остаются.",
