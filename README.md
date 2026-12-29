@@ -4,6 +4,6 @@
 
 - `site/`: страница сайта.
 - `velimit.json`: действующие адреса и последняя версия программы. Поля можно только добавлять.
-- [Выпуск roads](https://github.com/Din-Vova/velimit/releases/tag/roads): дорожные базы.
+- `roads/`: дорожные базы, `index.json` перечисляет их.
 
 Дорожные базы созданы из данных © участники [OpenStreetMap](https://www.openstreetmap.org/copyright) и доступны по лицензии [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).

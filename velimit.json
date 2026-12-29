@@ -1,7 +1,7 @@
 {
-  "rev": 9,
+  "rev": 10,
   "site": "",
-  "roads": "https://github.com/Din-Vova/velimit/releases/download/roads/",
+  "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "",
   "store": "",
   "donate": "",
