@@ -1,23 +1,23 @@
 {
-  "rev": 15,
+  "rev": 16,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
   "store": "",
   "donate": "",
   "app": {
-    "code": 56,
-    "name": "1.46",
+    "code": 57,
+    "name": "1.47",
     "date": "2026-12-30",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.46.apk",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.47.apk",
     "size": 3028160,
-    "sha256": "5eaaae5e27c083d7bc753df54181d4299605407e3a8624883ee064240e3cf053",
+    "sha256": "092fee6dd5e1caca7ac68c6736ea2be5523f2ccbcdcb445b6fb64317bdee7b68",
     "minSdk": 26,
     "notes": {
-      "ru": "Карта лимитов Рандерса теперь отдельно в «Дорожной базе» и обновляется как дороги. Пока она не скачана, работает копия внутри программы. Когда выходят новые данные, можно выбрать «Сейчас», «Когда появится Wi-Fi» или «Оставить старую». Для самой программы тоже. Украина: камеры из открытого списка полиции во всех областях, а базы области и всей страны работают вместе.",
-      "uk": "Карта обмежень Рандерса тепер окремо в «Дорожній базі» й оновлюється як дороги. Поки її не завантажено, працює копія всередині програми. Коли виходять нові дані, можна вибрати «Зараз», «Коли з’явиться Wi-Fi» або «Залишити стару». Для самої програми теж. Україна: камери з відкритого списку поліції в усіх областях, а бази області та всієї країни працюють разом.",
-      "da": "Kortet over hastighedsgrænser i Randers ligger nu for sig i “Vejdatabase” og opdateres som vejene. Kopien i appen virker, indtil det er hentet. Når der er nye data, kan du vælge “Nu”, “Når der er Wi-Fi” eller at beholde de gamle. Det gælder også appen. Ukraine: fartkameraer fra politiets åbne liste i alle regioner, og databaser for region og hele landet virker sammen.",
-      "en": "The Randers speed limit map is now separate in “Road database” and updates like the roads. The copy inside the app works until it is downloaded. When new data comes out, choose “Now”, “When Wi-Fi is available” or “Keep the old one”. The same goes for the app. Ukraine: speed cameras from the open police list in all regions, and the regional and country databases work side by side."
+      "ru": "Фон окна при превышении можно сделать полупрозрачным вместо сплошного: «Настройки», «Окно».",
+      "uk": "Тло вікна при перевищенні можна зробити напівпрозорим замість суцільного: «Налаштування», «Вікно».",
+      "da": "Vinduets baggrund ved for høj fart kan være halvgennemsigtig i stedet for dækkende: Indstillinger, Vindue.",
+      "en": "The window background when speeding can be half transparent instead of solid: Settings, Window."
     }
   }
 }
