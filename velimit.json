@@ -1,10 +1,11 @@
 {
-  "rev": 17,
+  "rev": 18,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
   "store": "",
   "donate": "",
+  "test": {"days": 30, "off": false, "minCode": 0},
   "app": {
     "code": 58,
     "name": "1.48",
