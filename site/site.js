@@ -18,6 +18,7 @@ const TEXT = {
     list: [['Лимит на этой дороге', 'И следующий знак заранее, чем быстрее едете, тем раньше.'],
       ['Предупреждение голосом', 'О превышении, смене лимита и стационарных камерах там, где это разрешено.'],
       ['Работа без интернета', 'Дороги Дании или Одесской области лежат в телефоне и обновляются сами.'],
+      ['Крупно или мелко', 'Размер окна меняется в настройках, вместе с ним цифры и знаки. Если зрение слабое, сделайте их крупнее, чтобы хорошо видеть.'],
       ['Свои отметки', 'Скажите «знак 80» или «камера», не отрываясь от дороги.']],
     steps: {
       get: 'Нажмите «Скачать для Android» и дождитесь конца загрузки.',
@@ -60,6 +61,7 @@ const TEXT = {
     list: [['Ліміт на цій дорозі', 'І наступний знак заздалегідь: що швидше їдете, то раніше.'],
       ['Попередження голосом', 'Про перевищення, зміну ліміту й стаціонарні камери там, де це дозволено.'],
       ['Робота без інтернету', 'Дороги Данії або Одеської області лежать у телефоні й оновлюються самі.'],
+      ['Великі чи малі знаки', 'Розмір вікна змінюється в налаштуваннях, разом із ним цифри та знаки. Якщо зір слабкий, зробіть їх більшими, щоб добре бачити.'],
       ['Свої позначки', 'Скажіть «знак 80» або «камера», не відриваючись від дороги.']],
     steps: {
       get: 'Натисніть «Завантажити для Android» і дочекайтеся кінця завантаження.',
@@ -102,6 +104,7 @@ const TEXT = {
     list: [['Grænsen på vejen her', 'Og det næste skilt i god tid. Jo hurtigere du kører, jo tidligere.'],
       ['Advarsler med stemme', 'Om for høj fart, ny grænse og faste kameraer, hvor det er tilladt.'],
       ['Virker uden internet', 'Vejene i Danmark eller Odesa-regionen ligger på telefonen og opdateres af sig selv.'],
+      ['Stort eller småt', 'Vinduets størrelse ændres i indstillingerne, og tal og skilte følger med. Hvis du ser dårligt, så gør dem større, så de er lette at læse.'],
       ['Dine egne markeringer', 'Sig »skilt 80« eller »kamera« uden at tage øjnene fra vejen.']],
     steps: {
       get: 'Tryk på »Hent til Android«, og vent, til filen er hentet.',
@@ -144,6 +147,7 @@ const TEXT = {
     list: [['The limit on this road', 'And the next sign ahead of time: the faster you go, the earlier.'],
       ['Spoken warnings', 'About speeding, limit changes and fixed cameras where that is allowed.'],
       ['Works offline', 'The roads of Denmark or the Odesa region are stored on the phone and update themselves.'],
+      ['Large or small', 'Change the size of the window in the settings, and the numbers and signs change with it. If your eyesight is weak, make them larger so they are easy to see.'],
       ['Your own marks', 'Say “sign 80” or “camera” without taking your eyes off the road.']],
     steps: {
       get: 'Tap “Download for Android” and wait for the download to finish.',
