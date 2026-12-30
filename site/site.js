@@ -9,17 +9,23 @@ const TEXT = {
     support: 'Поддержать Velimit',
     supportText: 'Velimit бесплатный. Если он вам помогает, можно добровольно поддержать разработку. На работу программы это не влияет.',
     donate: 'Поддержать',
-    get: 'Скачать для Android', trial: 'Пробная версия для Дании и Одесской области. Решают всегда дорожные знаки.',
-    alt: 'Главный экран Velimit: скорость 48, лимит 50, через 180 метров лимит 60, карта улиц',
-    does: 'Что умеет', how: 'Как установить', keep: 'Обновления',
+    get: 'Скачать для Android', trial: 'Пробная версия для Дании и Украины. Решают всегда дорожные знаки.',
+    alt: 'Главный экран Velimit: скорость 47, лимит 50, через 180 метров лимит 40, карта улиц',
+    looks: 'Как это выглядит', facts: 'Подробнее', how: 'Как установить', keep: 'Обновления',
     keepText: 'Программа раз в день сама проверяет, нет ли новой версии, и ставит её по Wi-Fi, когда вы не едете. Настройки, отметки и дорожная база остаются. Пароли не нужны.',
     legal: 'Velimit независимая вспомогательная программа и не представляет органы власти. Данные могут запаздывать или быть неполными. За управление отвечает водитель.',
     version: (v, d, s) => `Версия ${v} от ${d}, ${s} МБ, Android 8 и новее`,
-    list: [['Лимит на этой дороге', 'И следующий знак заранее, чем быстрее едете, тем раньше.'],
-      ['Предупреждение голосом', 'О превышении, смене лимита и стационарных камерах там, где это разрешено.'],
-      ['Работа без интернета', 'Дороги Дании или Одесской области лежат в телефоне и обновляются сами.'],
-      ['Крупно или мелко', 'Размер окна меняется в настройках, вместе с ним цифры и знаки. Если зрение слабое, сделайте их крупнее, чтобы хорошо видеть.'],
-      ['Свои отметки', 'Скажите «знак 80» или «камера», не отрываясь от дороги.']],
+    shots: [['over', 'Едете быстрее лимита', 'Цифры и рамка становятся красными, и Velimit предупреждает голосом. На карте виден следующий знак и сколько до него осталось.'],
+      ['sizes', 'Крупно или мелко', 'Окно остаётся поверх навигатора или музыки. Его размер меняется в настройках, вместе с ним цифры и знаки. Если зрение слабое, сделайте их крупнее, чтобы хорошо видеть.'],
+      ['wrongway', 'Навстречу одностороннему движению', 'Программа скажет «Не туда!» и покажет, куда идёт движение. Если вы пешком, нажмите «Я пешеход».'],
+      ['marks', 'Свои отметки', 'Скажите «знак 80» или «камера», не отрываясь от дороги. На стоянке можно и кнопкой.'],
+      ['places', 'Куда едем?', 'Назовите магазин, аптеку или заправку. Velimit покажет ближайшие и часы работы, а маршрут откроет в Waze, Google Maps или другом вашем навигаторе. Пока только для Дании.']],
+    list: [['Где работает', 'Дания и Украина. В Дании лимит есть не на всех малых улицах. В Украине большинство лимитов пока предположительные, такие отмечены знаком «?».'],
+      ['Без интернета', 'Дороги лежат в телефоне: Дания 17 МБ, вся Украина 41 МБ, Одесская область 2 МБ. Они обновляются сами.'],
+      ['Камеры', 'Только стационарные и ваши отметки, и только в странах, где предупреждать о них разрешено. Список неполный.'],
+      ['Ваши данные', 'Маршруты и голос не записываются, рекламы нет. Отметки остаются в телефоне. Ответы о камерах в Украине уходят, только если вы разрешили.'],
+      ['Что нужно', 'Телефон с Android 8 или новее, доступ к геопозиции и показ поверх других программ. Микрофон нужен только для голосовых команд.'],
+      ['Языки', 'Русский, украинский, датский и английский. Язык голоса и язык команд можно выбрать отдельно.']],
     steps: {
       get: 'Нажмите «Скачать для Android» и дождитесь конца загрузки.',
       open: 'Откройте файл Velimit: из уведомления или в программе «Файлы» («Мои файлы»), папка «Загрузки».',
@@ -52,17 +58,23 @@ const TEXT = {
     support: 'Підтримати Velimit',
     supportText: 'Velimit безкоштовний. Якщо він вам допомагає, можна добровільно підтримати розробку. На роботу програми це не впливає.',
     donate: 'Підтримати',
-    get: 'Завантажити для Android', trial: 'Пробна версія для Данії та Одеської області. Вирішують завжди дорожні знаки.',
-    alt: 'Головний екран Velimit: швидкість 48, ліміт 50, через 180 метрів ліміт 60, карта вулиць',
-    does: 'Що вміє', how: 'Як установити', keep: 'Оновлення',
+    get: 'Завантажити для Android', trial: 'Пробна версія для Данії та України. Вирішують завжди дорожні знаки.',
+    alt: 'Головний екран Velimit: швидкість 47, ліміт 50, через 180 метрів ліміт 40, карта вулиць',
+    looks: 'Як це виглядає', facts: 'Докладніше', how: 'Як установити', keep: 'Оновлення',
     keepText: 'Програма раз на день сама перевіряє, чи немає нової версії, і встановлює її через Wi-Fi, коли ви не їдете. Налаштування, позначки й дорожня база залишаються. Паролі не потрібні.',
     legal: 'Velimit незалежна допоміжна програма і не представляє органи влади. Дані можуть запізнюватися або бути неповними. За керування відповідає водій.',
     version: (v, d, s) => `Версія ${v} від ${d}, ${s} МБ, Android 8 і новіші`,
-    list: [['Ліміт на цій дорозі', 'І наступний знак заздалегідь: що швидше їдете, то раніше.'],
-      ['Попередження голосом', 'Про перевищення, зміну ліміту й стаціонарні камери там, де це дозволено.'],
-      ['Робота без інтернету', 'Дороги Данії або Одеської області лежать у телефоні й оновлюються самі.'],
-      ['Великі чи малі знаки', 'Розмір вікна змінюється в налаштуваннях, разом із ним цифри та знаки. Якщо зір слабкий, зробіть їх більшими, щоб добре бачити.'],
-      ['Свої позначки', 'Скажіть «знак 80» або «камера», не відриваючись від дороги.']],
+    shots: [['over', 'Їдете швидше за ліміт', 'Цифри й рамка стають червоними, і Velimit попереджає голосом. На карті видно наступний знак і скільки до нього залишилося.'],
+      ['sizes', 'Великі чи малі знаки', 'Вікно залишається поверх навігатора або музики. Його розмір змінюється в налаштуваннях, разом із ним цифри та знаки. Якщо зір слабкий, зробіть їх більшими, щоб добре бачити.'],
+      ['wrongway', 'Назустріч односторонньому руху', 'Програма скаже «Не туди!» і покаже, куди йде рух. Якщо ви йдете пішки, натисніть «Я пішохід».'],
+      ['marks', 'Свої позначки', 'Скажіть «знак 80» або «камера», не відриваючись від дороги. На стоянці можна й кнопкою.'],
+      ['places', 'Куди їдемо?', 'Назвіть магазин, аптеку або заправку. Velimit покаже найближчі та години роботи, а маршрут відкриє у Waze, Google Maps або іншому вашому навігаторі. Поки що лише для Данії.']],
+    list: [['Де працює', 'Данія та Україна. У Данії ліміт є не на всіх малих вулицях. В Україні більшість лімітів поки що приблизні, такі позначено знаком «?».'],
+      ['Без інтернету', 'Дороги лежать у телефоні: Данія 17 МБ, уся Україна 41 МБ, Одеська область 2 МБ. Вони оновлюються самі.'],
+      ['Камери', 'Лише стаціонарні та ваші позначки, і лише в країнах, де попереджати про них дозволено. Список неповний.'],
+      ['Ваші дані', 'Маршрути й голос не записуються, реклами немає. Позначки залишаються в телефоні. Відповіді про камери в Україні надсилаються, лише якщо ви дозволили.'],
+      ['Що потрібно', 'Телефон з Android 8 або новішим, доступ до геопозиції та показ поверх інших програм. Мікрофон потрібен лише для голосових команд.'],
+      ['Мови', 'Українська, російська, данська та англійська. Мову голосу й мову команд можна вибрати окремо.']],
     steps: {
       get: 'Натисніть «Завантажити для Android» і дочекайтеся кінця завантаження.',
       open: 'Відкрийте файл Velimit: зі сповіщення або в програмі «Файли» («Мої файли»), папка «Завантаження».',
@@ -95,17 +107,23 @@ const TEXT = {
     support: 'Støt Velimit',
     supportText: 'Velimit er gratis. Hvis den hjælper dig, kan du frivilligt støtte udviklingen. Det ændrer ikke, hvad appen kan.',
     donate: 'Støt',
-    get: 'Hent til Android', trial: 'Prøveversion til Danmark og Odesa-regionen i Ukraine. Vejskiltene gælder altid.',
-    alt: 'Velimits hovedskærm: fart 48, grænse 50, om 180 meter grænse 60, kort over gader',
-    does: 'Det kan den', how: 'Sådan installerer du', keep: 'Opdateringer',
+    get: 'Hent til Android', trial: 'Prøveversion til Danmark og Ukraine. Vejskiltene gælder altid.',
+    alt: 'Velimits hovedskærm: fart 47, grænse 50, om 180 meter grænse 40, kort over gader',
+    looks: 'Sådan ser den ud', facts: 'Mere om appen', how: 'Sådan installerer du', keep: 'Opdateringer',
     keepText: 'Appen ser selv efter en ny version én gang om dagen og installerer den via Wi-Fi, når du ikke kører. Indstillinger, markeringer og vejdatabasen bevares. Du skal ikke bruge adgangskoder.',
     legal: 'Velimit er en uafhængig hjælpeapp og repræsenterer ingen myndighed. Data kan være forsinkede eller mangelfulde. Føreren har ansvaret for kørslen.',
     version: (v, d, s) => `Version ${v} fra ${d}, ${s} MB, Android 8 og nyere`,
-    list: [['Grænsen på vejen her', 'Og det næste skilt i god tid. Jo hurtigere du kører, jo tidligere.'],
-      ['Advarsler med stemme', 'Om for høj fart, ny grænse og faste kameraer, hvor det er tilladt.'],
-      ['Virker uden internet', 'Vejene i Danmark eller Odesa-regionen ligger på telefonen og opdateres af sig selv.'],
-      ['Stort eller småt', 'Vinduets størrelse ændres i indstillingerne, og tal og skilte følger med. Hvis du ser dårligt, så gør dem større, så de er lette at læse.'],
-      ['Dine egne markeringer', 'Sig »skilt 80« eller »kamera« uden at tage øjnene fra vejen.']],
+    shots: [['over', 'Når du kører for stærkt', 'Tal og ramme bliver røde, og Velimit advarer med stemmen. På kortet ser du det næste skilt og hvor langt der er til det.'],
+      ['sizes', 'Stort eller småt', 'Vinduet bliver oven på din navigation eller musik. Du ændrer størrelsen i indstillingerne, og tal og skilte følger med. Hvis du ser dårligt, så gør dem større, så de er lette at læse.'],
+      ['wrongway', 'Mod ensretningen', 'Appen siger »Forkert vej!« og viser, hvilken vej trafikken kører. Er du til fods, så tryk på »Jeg går«.'],
+      ['marks', 'Dine egne markeringer', 'Sig »skilt 80« eller »kamera« uden at tage øjnene fra vejen. Når du holder stille, kan du også bruge knapperne.'],
+      ['places', 'Hvor skal vi hen?', 'Sig navnet på en butik, et apotek eller en tankstation. Velimit viser de nærmeste med åbningstider og åbner ruten i Waze, Google Maps eller en anden navigation, du har. Indtil videre kun i Danmark.']],
+    list: [['Hvor den virker', 'Danmark og Ukraine. I Danmark mangler grænsen på nogle små veje. I Ukraine er de fleste grænser foreløbig antagelser, og de er mærket med »?«.'],
+      ['Uden internet', 'Vejene ligger på telefonen: Danmark 17 MB, hele Ukraine 41 MB, Odesa-regionen 2 MB. De opdateres af sig selv.'],
+      ['Kameraer', 'Kun faste kameraer og dine egne markeringer, og kun i lande, hvor det er tilladt at advare om dem. Listen er ikke komplet.'],
+      ['Dine data', 'Ruter og stemme bliver ikke optaget, og der er ingen reklamer. Markeringer bliver på telefonen. Svar om kameraer i Ukraine sendes kun, hvis du har givet lov.'],
+      ['Det skal du bruge', 'En telefon med Android 8 eller nyere, adgang til placering og visning oven på andre apps. Mikrofonen bruges kun til stemmekommandoer.'],
+      ['Sprog', 'Dansk, engelsk, ukrainsk og russisk. Du kan vælge sprog for stemme og kommandoer hver for sig.']],
     steps: {
       get: 'Tryk på »Hent til Android«, og vent, til filen er hentet.',
       open: 'Åbn filen Velimit: fra notifikationen eller i appen »Filer« (»Mine filer«), mappen »Downloads«.',
@@ -138,17 +156,23 @@ const TEXT = {
     support: 'Support Velimit',
     supportText: 'Velimit is free. If it helps you, you can choose to support its development. It does not change what the app does.',
     donate: 'Support',
-    get: 'Download for Android', trial: 'Trial version for Denmark and the Odesa region of Ukraine. Road signs always come first.',
-    alt: 'Velimit main screen: speed 48, limit 50, limit 60 in 180 metres, street map',
-    does: 'What it does', how: 'How to install', keep: 'Updates',
+    get: 'Download for Android', trial: 'Trial version for Denmark and Ukraine. Road signs always come first.',
+    alt: 'Velimit main screen: speed 47, limit 50, limit 40 in 180 metres, street map',
+    looks: 'What it looks like', facts: 'More about the app', how: 'How to install', keep: 'Updates',
     keepText: 'The app checks for a new version once a day and installs it over Wi-Fi while you are not driving. Settings, marks and the road database stay. No passwords needed.',
     legal: 'Velimit is an independent aid and does not represent any authority. Data may be late or incomplete. The driver is responsible for driving.',
     version: (v, d, s) => `Version ${v}, ${d}, ${s} MB, Android 8 and newer`,
-    list: [['The limit on this road', 'And the next sign ahead of time: the faster you go, the earlier.'],
-      ['Spoken warnings', 'About speeding, limit changes and fixed cameras where that is allowed.'],
-      ['Works offline', 'The roads of Denmark or the Odesa region are stored on the phone and update themselves.'],
-      ['Large or small', 'Change the size of the window in the settings, and the numbers and signs change with it. If your eyesight is weak, make them larger so they are easy to see.'],
-      ['Your own marks', 'Say “sign 80” or “camera” without taking your eyes off the road.']],
+    shots: [['over', 'When you go over the limit', 'The numbers and the ring turn red and Velimit warns you by voice. The map shows the next sign and how far away it is.'],
+      ['sizes', 'Large or small', 'The window stays on top of your navigation or music. Change its size in the settings, and the numbers and signs change with it. If your eyesight is weak, make them larger so they are easy to see.'],
+      ['wrongway', 'Against one-way traffic', 'The app says “Wrong way!” and shows which way the traffic goes. If you are walking, tap “I am on foot”.'],
+      ['marks', 'Your own marks', 'Say “sign 80” or “camera” without taking your eyes off the road. When parked, you can use the buttons too.'],
+      ['places', 'Where to?', 'Name a shop, a pharmacy or a petrol station. Velimit shows the nearest ones with opening hours and opens the route in Waze, Google Maps or another navigator you have. Denmark only for now.']],
+    list: [['Where it works', 'Denmark and Ukraine. In Denmark some small streets have no limit yet. In Ukraine most limits are assumed for now, and these are marked with “?”.'],
+      ['Offline', 'The roads are stored on the phone: Denmark 17 MB, all of Ukraine 41 MB, the Odesa region 2 MB. They update themselves.'],
+      ['Cameras', 'Only fixed cameras and your own marks, and only in countries where warning about them is allowed. The list is not complete.'],
+      ['Your data', 'Routes and voice are not recorded, and there are no ads. Marks stay on the phone. Answers about cameras in Ukraine are sent only if you allow it.'],
+      ['What you need', 'A phone with Android 8 or newer, access to location and permission to show over other apps. The microphone is only for voice commands.'],
+      ['Languages', 'English, Danish, Ukrainian and Russian. The language of the voice and of the commands can be chosen separately.']],
     steps: {
       get: 'Tap “Download for Android” and wait for the download to finish.',
       open: 'Open the Velimit file: from the notification, or in “Files” (“My Files”), folder “Downloads”.',
@@ -224,13 +248,35 @@ function showPhone(t) {
   $('phone').hidden = !invite || !text;
 }
 
+/** Снимок с подписью; нажатие открывает его целиком. Окна трёх размеров одинаковы, кроме «м» и «m». */
+function shot(code, name, title, text) {
+  const wide = name === 'sizes';
+  const file = `/img/${name}-${wide ? (code === 'ru' || code === 'uk' ? 'cyr' : 'lat') : code}.webp`;
+  const card = document.createElement('article');
+  const link = document.createElement('a');
+  const image = document.createElement('img');
+  image.loading = 'lazy';
+  [image.width, image.height] = wide ? [1400, 403] : [720, 1480];
+  image.alt = title;
+  image.src = file;
+  link.href = file;
+  link.append(image);
+  const words = document.createElement('div');
+  words.append(el('h3', title), el('p', text));
+  card.className = wide ? 'wide' : '';
+  card.append(link, words);
+  return card;
+}
+
 function show(code) {
   language = code;
   const t = TEXT[code];
   document.documentElement.lang = code;
   document.querySelectorAll('[data-t]').forEach((n) => { n.textContent = t[n.dataset.t]; });
   document.querySelectorAll('[data-alt]').forEach((n) => { n.alt = t[n.dataset.alt]; });
-  $('does').replaceChildren(...t.list.map(([title, text]) => {
+  $('screen').src = `/img/main-${code}.webp`;
+  $('shots').replaceChildren(...t.shots.map(([name, title, text]) => shot(code, name, title, text)));
+  $('facts').replaceChildren(...t.list.map(([title, text]) => {
     const li = document.createElement('li');
     li.append(el('b', title), el('span', text));
     return li;

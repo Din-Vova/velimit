@@ -36,3 +36,17 @@ details { margin: 28px 0; max-width: 68ch; }
 summary { cursor: pointer; font-weight: 600; padding: 12px 0; min-height: 44px; }
 dt { font-weight: 600; margin-top: 16px; }
 dd { margin: 4px 0 0; color: var(--dim); }
+h3 { font-size: 21px; line-height: 1.25; margin: 0 0 8px; }
+#shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px 28px; }
+#shots p { color: var(--dim); margin: 0; }
+#shots a { display: block; margin-bottom: 18px; border-radius: 22px; }
+#shots img { display: block; width: 100%; height: auto; border-radius: 22px; border: 5px solid #04080c; box-shadow: 0 0 0 1px #33485a; }
+#shots .wide { grid-column: 1 / -1; order: -1; display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; align-items: center; }
+#shots .wide a { margin: 0; }
+#shots .wide img { border: 0; border-radius: 0; box-shadow: none; }
+@media (max-width: 900px) {
+  #shots { grid-template-columns: minmax(0, 1fr); }
+  #shots article { display: grid; grid-template-columns: minmax(120px, 38%) 1fr; gap: 18px; align-items: center; }
+  #shots a { margin: 0; }
+  #shots .wide { grid-template-columns: minmax(0, 1fr); }
+}
