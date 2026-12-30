@@ -16,7 +16,8 @@ const TEXT = {
     legal: 'Velimit независимая вспомогательная программа и не представляет органы власти. Данные могут запаздывать или быть неполными. За управление отвечает водитель.',
     version: (v, d, s) => `Версия ${v} от ${d}, ${s} МБ, Android 8 и новее`,
     shots: [['over', 'Едете быстрее лимита', 'Цифры и рамка становятся красными, и Velimit предупреждает голосом. На карте виден следующий знак и сколько до него осталось.'],
-      ['sizes', 'Крупно или мелко', 'Окно остаётся поверх навигатора или музыки. Его размер меняется в настройках, вместе с ним цифры и знаки. Если зрение слабое, сделайте их крупнее, чтобы хорошо видеть.'],
+      ['digits', 'Просто крупные цифры', 'Вместо спидометра можно выбрать только скорость и лимит. Такой вид легче прочитать, если зрение слабое. Когда лимит превышен, всё окно становится красным.'],
+      ['dials', 'Или спидометр', 'Окно остаётся поверх навигатора или музыки. Вид и размер меняются в настройках: маленькое, среднее или большое.'],
       ['wrongway', 'Навстречу одностороннему движению', 'Программа скажет «Не туда!» и покажет, куда идёт движение. Если вы пешком, нажмите «Я пешеход».'],
       ['marks', 'Свои отметки', 'Скажите «знак 80» или «камера», не отрываясь от дороги. На стоянке можно и кнопкой.'],
       ['places', 'Куда едем?', 'Назовите магазин, аптеку или заправку. Velimit покажет ближайшие и часы работы, а маршрут откроет в Waze, Google Maps или другом вашем навигаторе. Пока только для Дании.']],
@@ -65,7 +66,8 @@ const TEXT = {
     legal: 'Velimit незалежна допоміжна програма і не представляє органи влади. Дані можуть запізнюватися або бути неповними. За керування відповідає водій.',
     version: (v, d, s) => `Версія ${v} від ${d}, ${s} МБ, Android 8 і новіші`,
     shots: [['over', 'Їдете швидше за ліміт', 'Цифри й рамка стають червоними, і Velimit попереджає голосом. На карті видно наступний знак і скільки до нього залишилося.'],
-      ['sizes', 'Великі чи малі знаки', 'Вікно залишається поверх навігатора або музики. Його розмір змінюється в налаштуваннях, разом із ним цифри та знаки. Якщо зір слабкий, зробіть їх більшими, щоб добре бачити.'],
+      ['digits', 'Просто великі цифри', 'Замість спідометра можна вибрати лише швидкість і ліміт. Такий вигляд легше прочитати, якщо зір слабкий. Коли ліміт перевищено, усе вікно стає червоним.'],
+      ['dials', 'Або спідометр', 'Вікно залишається поверх навігатора або музики. Вигляд і розмір змінюються в налаштуваннях: маленьке, середнє або велике.'],
       ['wrongway', 'Назустріч односторонньому руху', 'Програма скаже «Не туди!» і покаже, куди йде рух. Якщо ви йдете пішки, натисніть «Я пішохід».'],
       ['marks', 'Свої позначки', 'Скажіть «знак 80» або «камера», не відриваючись від дороги. На стоянці можна й кнопкою.'],
       ['places', 'Куди їдемо?', 'Назвіть магазин, аптеку або заправку. Velimit покаже найближчі та години роботи, а маршрут відкриє у Waze, Google Maps або іншому вашому навігаторі. Поки що лише для Данії.']],
@@ -114,7 +116,8 @@ const TEXT = {
     legal: 'Velimit er en uafhængig hjælpeapp og repræsenterer ingen myndighed. Data kan være forsinkede eller mangelfulde. Føreren har ansvaret for kørslen.',
     version: (v, d, s) => `Version ${v} fra ${d}, ${s} MB, Android 8 og nyere`,
     shots: [['over', 'Når du kører for stærkt', 'Tal og ramme bliver røde, og Velimit advarer med stemmen. På kortet ser du det næste skilt og hvor langt der er til det.'],
-      ['sizes', 'Stort eller småt', 'Vinduet bliver oven på din navigation eller musik. Du ændrer størrelsen i indstillingerne, og tal og skilte følger med. Hvis du ser dårligt, så gør dem større, så de er lette at læse.'],
+      ['digits', 'Bare store tal', 'I stedet for speedometeret kan du nøjes med fart og grænse. Det er lettere at læse, hvis du ser dårligt. Når du kører for stærkt, bliver hele vinduet rødt.'],
+      ['dials', 'Eller et speedometer', 'Vinduet bliver oven på din navigation eller musik. Du vælger udseende og størrelse i indstillingerne: lille, mellem eller stort.'],
       ['wrongway', 'Mod ensretningen', 'Appen siger »Forkert vej!« og viser, hvilken vej trafikken kører. Er du til fods, så tryk på »Jeg går«.'],
       ['marks', 'Dine egne markeringer', 'Sig »skilt 80« eller »kamera« uden at tage øjnene fra vejen. Når du holder stille, kan du også bruge knapperne.'],
       ['places', 'Hvor skal vi hen?', 'Sig navnet på en butik, et apotek eller en tankstation. Velimit viser de nærmeste med åbningstider og åbner ruten i Waze, Google Maps eller en anden navigation, du har. Indtil videre kun i Danmark.']],
@@ -163,7 +166,8 @@ const TEXT = {
     legal: 'Velimit is an independent aid and does not represent any authority. Data may be late or incomplete. The driver is responsible for driving.',
     version: (v, d, s) => `Version ${v}, ${d}, ${s} MB, Android 8 and newer`,
     shots: [['over', 'When you go over the limit', 'The numbers and the ring turn red and Velimit warns you by voice. The map shows the next sign and how far away it is.'],
-      ['sizes', 'Large or small', 'The window stays on top of your navigation or music. Change its size in the settings, and the numbers and signs change with it. If your eyesight is weak, make them larger so they are easy to see.'],
+      ['digits', 'Just large numbers', 'Instead of the speedometer you can show only your speed and the limit. This is easier to read if your eyesight is weak. When you go over the limit, the whole window turns red.'],
+      ['dials', 'Or a speedometer', 'The window stays on top of your navigation or music. Choose the look and the size in the settings: small, medium or large.'],
       ['wrongway', 'Against one-way traffic', 'The app says “Wrong way!” and shows which way the traffic goes. If you are walking, tap “I am on foot”.'],
       ['marks', 'Your own marks', 'Say “sign 80” or “camera” without taking your eyes off the road. When parked, you can use the buttons too.'],
       ['places', 'Where to?', 'Name a shop, a pharmacy or a petrol station. Velimit shows the nearest ones with opening hours and opens the route in Waze, Google Maps or another navigator you have. Denmark only for now.']],
@@ -248,23 +252,30 @@ function showPhone(t) {
   $('phone').hidden = !invite || !text;
 }
 
-/** Снимок с подписью; нажатие открывает его целиком. Окна трёх размеров одинаковы, кроме «м» и «m». */
+/** Окна одинаковы на всех языках, кроме «м» и «m». Остальные снимки свои у каждого языка. */
+const WINDOWS = { digits: { files: ['digits', 'digits-over'], size: [739, 370] }, dials: { files: ['dials'], size: [1400, 403] } };
+
+/** Снимок с подписью; нажатие открывает его целиком. */
 function shot(code, name, title, text) {
-  const wide = name === 'sizes';
-  const file = `/img/${name}-${wide ? (code === 'ru' || code === 'uk' ? 'cyr' : 'lat') : code}.webp`;
-  const card = document.createElement('article');
-  const link = document.createElement('a');
-  const image = document.createElement('img');
-  image.loading = 'lazy';
-  [image.width, image.height] = wide ? [1400, 403] : [720, 1480];
-  image.alt = title;
-  image.src = file;
-  link.href = file;
-  link.append(image);
+  const wide = WINDOWS[name];
+  const suffix = !wide ? code : code === 'ru' || code === 'uk' ? 'cyr' : 'lat';
+  const pictures = document.createElement('div');
+  pictures.className = 'pictures';
+  for (const file of wide ? wide.files : [name]) {
+    const link = document.createElement('a');
+    const image = document.createElement('img');
+    image.loading = 'lazy';
+    [image.width, image.height] = wide ? wide.size : [720, 1480];
+    image.alt = title;
+    link.href = image.src = `/img/${file}-${suffix}.webp`;
+    link.append(image);
+    pictures.append(link);
+  }
   const words = document.createElement('div');
   words.append(el('h3', title), el('p', text));
-  card.className = wide ? 'wide' : '';
-  card.append(link, words);
+  const card = document.createElement('article');
+  card.className = wide ? `wide ${name}` : '';
+  card.append(pictures, words);
   return card;
 }
 
