@@ -1,23 +1,23 @@
 {
-  "rev": 14,
+  "rev": 15,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
   "store": "",
   "donate": "",
   "app": {
-    "code": 55,
-    "name": "1.45",
-    "date": "2026-12-29",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.45.apk",
-    "size": 3011776,
-    "sha256": "8bbaa7940d2ab172fa9410d504f863f00ef1029046b7ab97908604c7beefdc73",
+    "code": 56,
+    "name": "1.46",
+    "date": "2026-12-30",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.46.apk",
+    "size": 3028160,
+    "sha256": "5eaaae5e27c083d7bc753df54181d4299605407e3a8624883ee064240e3cf053",
     "minSdk": 26,
     "notes": {
-      "ru": "Ответы о камерах в Украине можно отправлять на наш сервер, только с вашего согласия. По желанию ещё модель телефона и имя. Если выключить, отправленное стирается.",
-      "uk": "Відповіді про камери в Україні можна надсилати на наш сервер, лише з вашої згоди. За бажанням ще модель телефона та ім’я. Якщо вимкнути, надіслане стирається.",
-      "da": "Svar om kameraer i Ukraine kan sendes til vores server, kun med dit samtykke. Hvis du vil, også telefonens model og dit navn. Slår du det fra, slettes det sendte.",
-      "en": "Answers about cameras in Ukraine can be sent to our server, only with your consent. If you like, also the phone model and your name. Turning it off erases what was sent."
+      "ru": "Карта лимитов Рандерса теперь отдельно в «Дорожной базе» и обновляется как дороги. Пока она не скачана, работает копия внутри программы. Когда выходят новые данные, можно выбрать «Сейчас», «Когда появится Wi-Fi» или «Оставить старую». Для самой программы тоже. Украина: камеры из открытого списка полиции во всех областях, а базы области и всей страны работают вместе.",
+      "uk": "Карта обмежень Рандерса тепер окремо в «Дорожній базі» й оновлюється як дороги. Поки її не завантажено, працює копія всередині програми. Коли виходять нові дані, можна вибрати «Зараз», «Коли з’явиться Wi-Fi» або «Залишити стару». Для самої програми теж. Україна: камери з відкритого списку поліції в усіх областях, а бази області та всієї країни працюють разом.",
+      "da": "Kortet over hastighedsgrænser i Randers ligger nu for sig i “Vejdatabase” og opdateres som vejene. Kopien i appen virker, indtil det er hentet. Når der er nye data, kan du vælge “Nu”, “Når der er Wi-Fi” eller at beholde de gamle. Det gælder også appen. Ukraine: fartkameraer fra politiets åbne liste i alle regioner, og databaser for region og hele landet virker sammen.",
+      "en": "The Randers speed limit map is now separate in “Road database” and updates like the roads. The copy inside the app works until it is downloaded. When new data comes out, choose “Now”, “When Wi-Fi is available” or “Keep the old one”. The same goes for the app. Ukraine: speed cameras from the open police list in all regions, and the regional and country databases work side by side."
     }
   }
 }
