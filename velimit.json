@@ -1,23 +1,23 @@
 {
-  "rev": 16,
+  "rev": 17,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
   "store": "",
   "donate": "",
   "app": {
-    "code": 57,
-    "name": "1.47",
+    "code": 58,
+    "name": "1.48",
     "date": "2026-12-30",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.47.apk",
-    "size": 3028160,
-    "sha256": "092fee6dd5e1caca7ac68c6736ea2be5523f2ccbcdcb445b6fb64317bdee7b68",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.48.apk",
+    "size": 3040514,
+    "sha256": "6a0f84e3584420d4d932b808c4a45e1980381df4d3616cc456bcc4ec13d2dc70",
     "minSdk": 26,
     "notes": {
-      "ru": "Фон окна при превышении можно сделать полупрозрачным вместо сплошного: «Настройки», «Окно».",
-      "uk": "Тло вікна при перевищенні можна зробити напівпрозорим замість суцільного: «Налаштування», «Вікно».",
-      "da": "Vinduets baggrund ved for høj fart kan være halvgennemsigtig i stedet for dækkende: Indstillinger, Vindue.",
-      "en": "The window background when speeding can be half transparent instead of solid: Settings, Window."
+      "ru": "Программа теперь тестовая: она работает 30 дней после последней связи с нашим сайтом и продлевается сама. Если срок выйдет или мы остановим тест, программа об этом скажет, но не посреди поездки. Настройки и отметки останутся.",
+      "uk": "Програма тепер тестова: вона працює 30 днів після останнього зв’язку з нашим сайтом і продовжується сама. Якщо строк вийде або ми зупинимо тест, програма про це скаже, але не посеред поїздки. Налаштування й позначки залишаться.",
+      "da": "Appen er nu en testversion: den virker i 30 dage efter sidste kontakt med vores websted og forlænges selv. Hvis perioden slutter, eller vi stopper testen, siger appen det, men aldrig midt under kørslen. Indstillinger og markeringer bevares.",
+      "en": "The app is now a test version: it works for 30 days after its last contact with our site and renews itself. If the period ends or we stop the test, the app says so, but never during a drive. Settings and reports stay."
     }
   }
 }
