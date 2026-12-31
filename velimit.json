@@ -1,5 +1,5 @@
 {
-  "rev": 24,
+  "rev": 25,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -11,18 +11,18 @@
     "minCode": 0
   },
   "app": {
-    "code": 64,
-    "name": "1.54",
+    "code": 65,
+    "name": "1.55",
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.54.apk",
-    "size": 1492439,
-    "sha256": "a21900829b4cc8a5f89a32cb80e50fb370b051312325e00d237e2acca613c017",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.55.apk",
+    "size": 1496535,
+    "sha256": "c5d7af13e25119756819ff3c7c80cded1848a32934bed5924bf42f37cce7ffc1",
     "minSdk": 26,
     "notes": {
-      "ru": "Страны выбираются галочками: ваша отмечена сразу, другие по одной или все. Поиск мест выбирается для каждой страны отдельно. Если искать город, первыми показываются его вокзалы, автовокзалы, аэропорты и паромы.",
-      "uk": "Країни вибираються позначками: вашу вже позначено, інші по одній або всі. Пошук місць вибирається для кожної країни окремо. Якщо шукати місто, першими показуються його вокзали, автовокзали, аеропорти й пороми.",
-      "da": "Vælg lande: dit er valgt, andre enkeltvis eller alle. Søgning efter steder vælges for hvert land. Når du søger efter en by, vises dens stationer, busterminaler, lufthavne og færger først.",
-      "en": "Choose countries: yours is ticked, others one by one or all at once. Place search is chosen for each country. When you search for a city, its railway stations, bus stations, airports and ferries come first."
+      "ru": "В Польше работают стационарные камеры. В Германии камеры запрещены законом: при въезде программа один раз скажет об этом, а после выезда включит их сама.",
+      "uk": "У Польщі працюють стаціонарні камери. У Німеччині камери заборонені законом: під час в'їзду програма один раз скаже про це, а після виїзду увімкне їх сама.",
+      "da": "Faste kameraer virker nu i Polen. I Tyskland forbyder loven kameraadvarsler: appen siger det én gang, når du kører ind, og slår dem til igen, når du kører ud.",
+      "en": "Fixed cameras now work in Poland. In Germany the law forbids camera alerts: the app says so once when you enter and switches them back on when you leave."
     }
   }
 }
