@@ -1,5 +1,5 @@
 {
-  "rev": 25,
+  "rev": 26,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -11,18 +11,18 @@
     "minCode": 0
   },
   "app": {
-    "code": 65,
-    "name": "1.55",
+    "code": 66,
+    "name": "1.56",
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.55.apk",
-    "size": 1496535,
-    "sha256": "c5d7af13e25119756819ff3c7c80cded1848a32934bed5924bf42f37cce7ffc1",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.56.apk",
+    "size": 1500631,
+    "sha256": "4050314977e121c6e451baadf8a18993e2e06d58e17b9db557108caee3a22059",
     "minSdk": 26,
     "notes": {
-      "ru": "В Польше работают стационарные камеры. В Германии камеры запрещены законом: при въезде программа один раз скажет об этом, а после выезда включит их сама.",
-      "uk": "У Польщі працюють стаціонарні камери. У Німеччині камери заборонені законом: під час в'їзду програма один раз скаже про це, а після виїзду увімкне їх сама.",
-      "da": "Faste kameraer virker nu i Polen. I Tyskland forbyder loven kameraadvarsler: appen siger det én gang, når du kører ind, og slår dem til igen, når du kører ud.",
-      "en": "Fixed cameras now work in Poland. In Germany the law forbids camera alerts: the app says so once when you enter and switches them back on when you leave."
+      "ru": "Стрелка спидометра двигается плавно. Можно скачивать большие дорожные базы, например Германию. Поиск мест в больших странах работает быстро и не занимает много памяти.",
+      "uk": "Стрілка спідометра рухається плавно. Можна завантажувати великі дорожні бази, наприклад Німеччину. Пошук місць у великих країнах працює швидко й не займає багато пам'яті.",
+      "da": "Speedometerets nål bevæger sig jævnt. Store vejdatabaser kan hentes, for eksempel Tyskland. Søgning efter steder er stadig hurtig i store lande.",
+      "en": "The speedometer needle moves smoothly. Large road databases can be downloaded, for example Germany. Place search stays fast and light in large countries."
     }
   }
 }
