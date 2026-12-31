@@ -1,24 +1,28 @@
 {
-  "rev": 18,
+  "rev": 19,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
   "store": "",
   "donate": "",
-  "test": {"days": 30, "off": false, "minCode": 0},
+  "test": {
+    "days": 30,
+    "off": false,
+    "minCode": 0
+  },
   "app": {
-    "code": 58,
-    "name": "1.48",
-    "date": "2026-12-30",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.48.apk",
-    "size": 3040514,
-    "sha256": "6a0f84e3584420d4d932b808c4a45e1980381df4d3616cc456bcc4ec13d2dc70",
+    "code": 59,
+    "name": "1.49",
+    "date": "2026-12-31",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.49.apk",
+    "size": 3044610,
+    "sha256": "76ab25f6ae77cad16f26672ede4bf119c3581b5105fe08b20ca7c46734ef0706",
     "minSdk": 26,
     "notes": {
-      "ru": "Программа теперь тестовая: она работает 30 дней после последней связи с нашим сайтом и продлевается сама. Если срок выйдет или мы остановим тест, программа об этом скажет, но не посреди поездки. Настройки и отметки останутся.",
-      "uk": "Програма тепер тестова: вона працює 30 днів після останнього зв’язку з нашим сайтом і продовжується сама. Якщо строк вийде або ми зупинимо тест, програма про це скаже, але не посеред поїздки. Налаштування й позначки залишаться.",
-      "da": "Appen er nu en testversion: den virker i 30 dage efter sidste kontakt med vores websted og forlænges selv. Hvis perioden slutter, eller vi stopper testen, siger appen det, men aldrig midt under kørslen. Indstillinger og markeringer bevares.",
-      "en": "The app is now a test version: it works for 30 days after its last contact with our site and renews itself. If the period ends or we stop the test, the app says so, but never during a drive. Settings and reports stay."
+      "ru": "На автомагистрали программа больше не принимает соседний съезд или разгонную полосу за вашу дорогу. Из-за этого она могла предупреждать о 90 там, где 110 или 130. Если лимит вдруг стал ниже, о превышении она скажет, только когда он подтвердится, примерно через три секунды.",
+      "uk": "На автомагістралі програма більше не сприймає сусідній з’їзд або розгінну смугу за вашу дорогу. Через це вона могла попереджати про 90 там, де 110 або 130. Якщо обмеження раптом стало нижчим, про перевищення вона скаже, лише коли воно підтвердиться, приблизно за три секунди.",
+      "da": "På motorvejen forveksler appen ikke længere en frakørsel eller tilkørsel ved siden af med din vej. Derfor kunne den advare om 90, hvor der gælder 110 eller 130. En pludselig lavere grænse skal nu bekræftes i cirka tre sekunder, før appen advarer om for høj fart.",
+      "en": "On a motorway the app no longer takes the exit or slip road next to you for your road. That is why it could warn about 90 where 110 or 130 applies. A sudden lower limit must now be confirmed for about three seconds before the app warns about speeding."
     }
   }
 }
