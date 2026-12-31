@@ -12,12 +12,18 @@ or otherwise use them without prior written permission.
 
 2. What is NOT covered by this notice
 
-The road and place databases in the "roads" folder (the *.vlm files, their
-parts and index.json) are made from OpenStreetMap data.
+The road and place databases in the "roads" folder (the osm-*.vlm and
+places-*.vlm files, their parts and index.json) are made from OpenStreetMap
+data.
 (c) OpenStreetMap contributors, https://www.openstreetmap.org/copyright
 These databases are available under the Open Database License (ODbL) 1.0:
 https://opendatacommons.org/licenses/odbl/1-0/
 You may use, share and adapt them under the terms of that license.
+
+The limits-*.vlm files are made from open data of cities. The data has been
+modified: only the needed lines and speed limits were kept. Owners and licenses
+(CC BY 4.0, dl-de/by-2-0, dl-de/zero-2-0) are listed in roads/README.md and
+inside each file.
 
 Map data visible in the screenshots is also (c) OpenStreetMap contributors.
 Other third-party material remains under the terms of its owners.

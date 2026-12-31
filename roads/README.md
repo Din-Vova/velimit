@@ -20,6 +20,11 @@
 | 10 | Польша | Магазины и другие места, часы работы. Файл `places-pl.vlm` | 30.12.2026 | OpenStreetMap, ODbL 1.0 | Вся страна |
 | 11 | Германия | Дороги и лимиты. Файлы `osm-de.vlm.1` и `osm-de.vlm.2`: одна база, разрезанная из-за предела GitHub на размер файла | карта 30.12.2026, база 31.12.2026 | OpenStreetMap, ODbL 1.0 | Вся страна. Лимит из карты на 46,4% километров, ещё 15,9% заполнены стандартной скоростью и помечены «предположительно», 37,7% пустые: проезды, автомагистрали, скоростные дороги и неясные места. Камер нет: предупреждать о них в Германии запрещено, присылать их не нужно |
 | 12 | Германия | Магазины и другие места, часы работы. Файл `places-de.vlm` | 30.12.2026 | OpenStreetMap, ODbL 1.0 | Вся страна |
+| 13 | Германия, Берлин | Официальные лимиты города. Файл `limits-de-berlin.vlm` | самая поздняя запись 01.02.2022 | [Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin](https://gdi.berlin.de/services/wfs/tempolimits), [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | Программа берёт их там, где лимита нет в карте. Данные изменены: оставлены только нужные линии и лимиты |
+| 14 | Германия, Гамбург | То же. Файл `limits-de-hamburg.vlm` | файл от 31.12.2026 | [Freie und Hansestadt Hamburg, Behörde für Verkehr und Mobilitätswende](https://geodienste.hamburg.de/HH_WFS_Zulaessige_Hoechstgeschwindigkeiten), [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | Данные изменены: оставлены только нужные линии и лимиты |
+| 15 | Германия, Карлсруэ с соседями | То же. Файл `limits-de-karlsruhe.vlm` | 11.10.2026 | [Stadt Karlsruhe](https://transparenz.karlsruhe.de/dataset/geschwindigkeiten), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Данные изменены: оставлены только нужные линии и лимиты |
+| 16 | Германия, Вупперталь | То же. Файл `limits-de-wuppertal.vlm` | файл от 31.12.2026 | [Stadt Wuppertal](https://daten.wuppertal.de/Transport_Verkehr/Tempo30-Zonen_EPSG4326_JSON.json), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Данные изменены: оставлены только нужные линии и лимиты |
+| 17 | Дания, Копенгаген | То же. Файл `limits-dk-copenhagen.vlm` | файл от 31.12.2026 | [Københavns Kommune, Trafikhastigheder](https://www.opendata.dk/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Данные изменены: оставлены только нужные линии и лимиты |
 
 ## В работе, искать не нужно
 
@@ -56,4 +61,4 @@
 
 ## Лицензия
 
-Базы созданы из данных © участники [OpenStreetMap](https://www.openstreetmap.org/copyright) и доступны по [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+Файлы `limits-*.vlm` созданы из данных городов, их источники и лицензии указаны в строках 13–17. Остальные базы созданы из данных © участники [OpenStreetMap](https://www.openstreetmap.org/copyright) и доступны по [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
