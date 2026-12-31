@@ -1,5 +1,5 @@
 {
-  "rev": 20,
+  "rev": 21,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -11,18 +11,18 @@
     "minCode": 0
   },
   "app": {
-    "code": 60,
-    "name": "1.50",
+    "code": 61,
+    "name": "1.51",
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.50.apk",
-    "size": 3048778,
-    "sha256": "e80457d14cf85fefcc60811ec7e80c57a25e6f9812fcaf3eda1a7c93c2ecc2e5",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.51.apk",
+    "size": 3147145,
+    "sha256": "af522cc8c0504cb0144aec9e26ce65d2bb4e9b9798d8847f6fa65cb0c612dd48",
     "minSdk": 26,
     "notes": {
-      "ru": "У съезда с магистрали, когда неясно, свернули ли вы, вместо предупреждения появляется спокойная жёлтая подпись «Если съехали: 90», и программа один раз говорит об этом. Отключается в «Уведомлениях», «Уточнение у съездов».",
-      "uk": "Біля з’їзду з магістралі, коли неясно, чи звернули ви, замість попередження з’являється спокійний жовтий підпис «Якщо з’їхали: 90», і програма один раз говорить про це. Вимикається в «Сповіщеннях», «Уточнення біля з’їздів».",
-      "da": "Ved en frakørsel, når det er uklart, om du har taget den, vises en rolig gul besked «Hvis du kørte fra: 90» i stedet for en advarsel, og appen siger det én gang. Slås fra i «Beskeder», «Ved frakørsler».",
-      "en": "Near a motorway exit, when it is unclear whether you took it, a calm yellow note “If you exited: 90” appears instead of a warning, and the app says it once. Turn it off in “Notifications”, “Near exits”."
+      "ru": "На карте вблизи видны лежачие полицейские в Дании: маленькая жёлтая полосатая планка поперёк дороги. Выключатель в разделе «Карта и дороги».",
+      "uk": "На карті зблизька видно лежачих поліцейських у Данії: маленька жовта смугаста планка впоперек дороги. Перемикач у розділі «Карта й дороги».",
+      "da": "På kortet tæt på vises vejbump i Danmark som en lille gul stribet bjælke på tværs af vejen. Kontakten er i «Kort og veje».",
+      "en": "The close-up map shows speed bumps in Denmark as a small striped yellow bar across the road. The switch is in “Map and roads”."
     }
   }
 }
