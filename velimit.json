@@ -1,5 +1,5 @@
 {
-  "rev": 23,
+  "rev": 24,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -11,18 +11,18 @@
     "minCode": 0
   },
   "app": {
-    "code": 63,
-    "name": "1.53",
+    "code": 64,
+    "name": "1.54",
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.53.apk",
-    "size": 1480009,
-    "sha256": "68736d6c05d18d5dbec0ce9414dcfabe9c34b14cb8a93ea8488d15c2f7c86721",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.54.apk",
+    "size": 1492439,
+    "sha256": "a21900829b4cc8a5f89a32cb80e50fb370b051312325e00d237e2acca613c017",
     "minSdk": 26,
     "notes": {
-      "ru": "Светофоры теперь фиолетовые, чтобы не путать их с лежачими полицейскими. У ремонта и перекрытий значки как на дорожных знаках, они видны и издалека. Лимиты 5 и 15 можно выбрать кнопкой. Временный светофор, проезд по очереди и сужение отмечаются отдельно. Поиск мест скачивается отдельно, его можно выключить в настройках. Обновление баз на выбор: спрашивать, само по Wi-Fi или по любой сети.",
-      "uk": "Світлофори тепер фіолетові, щоб не плутати їх із лежачими поліцейськими. Ремонт і перекриття мають значки як на дорожніх знаках, їх видно й здалеку. Обмеження 5 і 15 можна вибрати кнопкою. Тимчасовий світлофор, рух по черзі та звуження позначаються окремо. Пошук місць завантажується окремо, його можна вимкнути в налаштуваннях. Оновлення баз на вибір: запитувати, саме через Wi-Fi або через будь-яку мережу.",
-      "da": "Trafiklys er nu lilla, så de ikke forveksles med vejbump. Vejarbejde og spærringer har ikoner som vejskilte, også på det fjerne kort. Grænserne 5 og 15 kan vælges med en knap. Midlertidigt trafiklys, skiftevis kørsel og indsnævring markeres hver for sig. Søgning efter steder hentes separat og kan slås fra i indstillingerne. Du vælger, hvordan databaser opdateres: spørg, på Wi-Fi eller på alle netværk.",
-      "en": "Traffic lights are purple, so they no longer look like speed bumps. Roadworks and closures have road-sign icons, also on the distant map. Limits 5 and 15 can be chosen with a button. Temporary traffic light, taking turns and narrowing are now separate. Place search is downloaded separately and can be turned off in the settings. You choose how databases are updated: ask, on Wi-Fi or on any network."
+      "ru": "Страны выбираются галочками: ваша отмечена сразу, другие по одной или все. Поиск мест выбирается для каждой страны отдельно. Если искать город, первыми показываются его вокзалы, автовокзалы, аэропорты и паромы.",
+      "uk": "Країни вибираються позначками: вашу вже позначено, інші по одній або всі. Пошук місць вибирається для кожної країни окремо. Якщо шукати місто, першими показуються його вокзали, автовокзали, аеропорти й пороми.",
+      "da": "Vælg lande: dit er valgt, andre enkeltvis eller alle. Søgning efter steder vælges for hvert land. Når du søger efter en by, vises dens stationer, busterminaler, lufthavne og færger først.",
+      "en": "Choose countries: yours is ticked, others one by one or all at once. Place search is chosen for each country. When you search for a city, its railway stations, bus stations, airports and ferries come first."
     }
   }
 }
