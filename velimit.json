@@ -1,5 +1,5 @@
 {
-  "rev": 19,
+  "rev": 20,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -11,18 +11,18 @@
     "minCode": 0
   },
   "app": {
-    "code": 59,
-    "name": "1.49",
+    "code": 60,
+    "name": "1.50",
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.49.apk",
-    "size": 3044610,
-    "sha256": "76ab25f6ae77cad16f26672ede4bf119c3581b5105fe08b20ca7c46734ef0706",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.50.apk",
+    "size": 3048778,
+    "sha256": "e80457d14cf85fefcc60811ec7e80c57a25e6f9812fcaf3eda1a7c93c2ecc2e5",
     "minSdk": 26,
     "notes": {
-      "ru": "На автомагистрали программа больше не принимает соседний съезд или разгонную полосу за вашу дорогу. Из-за этого она могла предупреждать о 90 там, где 110 или 130. Если лимит вдруг стал ниже, о превышении она скажет, только когда он подтвердится, примерно через три секунды.",
-      "uk": "На автомагістралі програма більше не сприймає сусідній з’їзд або розгінну смугу за вашу дорогу. Через це вона могла попереджати про 90 там, де 110 або 130. Якщо обмеження раптом стало нижчим, про перевищення вона скаже, лише коли воно підтвердиться, приблизно за три секунди.",
-      "da": "På motorvejen forveksler appen ikke længere en frakørsel eller tilkørsel ved siden af med din vej. Derfor kunne den advare om 90, hvor der gælder 110 eller 130. En pludselig lavere grænse skal nu bekræftes i cirka tre sekunder, før appen advarer om for høj fart.",
-      "en": "On a motorway the app no longer takes the exit or slip road next to you for your road. That is why it could warn about 90 where 110 or 130 applies. A sudden lower limit must now be confirmed for about three seconds before the app warns about speeding."
+      "ru": "У съезда с магистрали, когда неясно, свернули ли вы, вместо предупреждения появляется спокойная жёлтая подпись «Если съехали: 90», и программа один раз говорит об этом. Отключается в «Уведомлениях», «Уточнение у съездов».",
+      "uk": "Біля з’їзду з магістралі, коли неясно, чи звернули ви, замість попередження з’являється спокійний жовтий підпис «Якщо з’їхали: 90», і програма один раз говорить про це. Вимикається в «Сповіщеннях», «Уточнення біля з’їздів».",
+      "da": "Ved en frakørsel, når det er uklart, om du har taget den, vises en rolig gul besked «Hvis du kørte fra: 90» i stedet for en advarsel, og appen siger det én gang. Slås fra i «Beskeder», «Ved frakørsler».",
+      "en": "Near a motorway exit, when it is unclear whether you took it, a calm yellow note “If you exited: 90” appears instead of a warning, and the app says it once. Turn it off in “Notifications”, “Near exits”."
     }
   }
 }
