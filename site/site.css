@@ -36,7 +36,7 @@ details { margin: 28px 0; max-width: 68ch; }
 summary { cursor: pointer; font-weight: 600; padding: 12px 0; min-height: 44px; }
 dt { font-weight: 600; margin-top: 16px; }
 dd { margin: 4px 0 0; color: var(--dim); }
-h3 { font-size: 21px; line-height: 1.25; margin: 0 0 8px; }
+h3 { font-size: 21px; line-height: 1.25; margin: 0 0 8px; hyphens: auto; overflow-wrap: anywhere; }
 #shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px 28px; }
 #shots p { color: var(--dim); margin: 0; }
 #shots .pictures { margin-bottom: 18px; }
