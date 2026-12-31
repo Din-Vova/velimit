@@ -1,5 +1,5 @@
 {
-  "rev": 26,
+  "rev": 27,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -11,18 +11,18 @@
     "minCode": 0
   },
   "app": {
-    "code": 66,
-    "name": "1.56",
+    "code": 67,
+    "name": "1.57",
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.56.apk",
-    "size": 1500631,
-    "sha256": "4050314977e121c6e451baadf8a18993e2e06d58e17b9db557108caee3a22059",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.57.apk",
+    "size": 1508897,
+    "sha256": "3b47a85998435ee2810ea7ce35fc50fbe063de54b45f7e7e183316e889bc1927",
     "minSdk": 26,
     "notes": {
-      "ru": "Стрелка спидометра двигается плавно. Можно скачивать большие дорожные базы, например Германию. Поиск мест в больших странах работает быстро и не занимает много памяти.",
-      "uk": "Стрілка спідометра рухається плавно. Можна завантажувати великі дорожні бази, наприклад Німеччину. Пошук місць у великих країнах працює швидко й не займає багато пам'яті.",
-      "da": "Speedometerets nål bevæger sig jævnt. Store vejdatabaser kan hentes, for eksempel Tyskland. Søgning efter steder er stadig hurtig i store lande.",
-      "en": "The speedometer needle moves smoothly. Large road databases can be downloaded, for example Germany. Place search stays fast and light in large countries."
+      "ru": "При въезде в страну, базы которой нет на телефоне, программа скажет об этом и предложит скачать её сейчас или позже по Wi-Fi.",
+      "uk": "Під час в'їзду до країни, бази якої немає на телефоні, програма скаже про це й запропонує завантажити її зараз або пізніше по Wi-Fi.",
+      "da": "Når du kører ind i et land, hvis database ikke er på telefonen, siger appen det og tilbyder at hente den nu eller senere på Wi-Fi.",
+      "en": "When you enter a country whose database is not on the phone, the app says so and offers to download it now or later on Wi-Fi."
     }
   }
 }
