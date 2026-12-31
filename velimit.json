@@ -1,5 +1,5 @@
 {
-  "rev": 21,
+  "rev": 22,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -11,18 +11,18 @@
     "minCode": 0
   },
   "app": {
-    "code": 61,
-    "name": "1.51",
+    "code": 62,
+    "name": "1.52",
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.51.apk",
-    "size": 3147145,
-    "sha256": "af522cc8c0504cb0144aec9e26ce65d2bb4e9b9798d8847f6fa65cb0c612dd48",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.52.apk",
+    "size": 3159433,
+    "sha256": "0bbbaeb047a79a16152505c160ae32676e934189d84afe906a419ecc51684566",
     "minSdk": 26,
     "notes": {
-      "ru": "На карте вблизи видны лежачие полицейские в Дании: маленькая жёлтая полосатая планка поперёк дороги. Выключатель в разделе «Карта и дороги».",
-      "uk": "На карті зблизька видно лежачих поліцейських у Данії: маленька жовта смугаста планка впоперек дороги. Перемикач у розділі «Карта й дороги».",
-      "da": "På kortet tæt på vises vejbump i Danmark som en lille gul stribet bjælke på tværs af vejen. Kontakten er i «Kort og veje».",
-      "en": "The close-up map shows speed bumps in Denmark as a small striped yellow bar across the road. The switch is in “Map and roads”."
+      "ru": "Закрытые дороги: выберите, закрыто в обе стороны, в одну или движение по очереди, голосом или кнопкой. На карте закрытая сторона красная, движение по очереди жёлтое. Если ваша сторона открыта, программа молчит.",
+      "uk": "Закриті дороги: виберіть, закрито в обидва боки, в один чи рух по черзі, голосом або кнопкою. На карті закритий бік червоний, рух по черзі жовтий. Якщо ваш бік відкритий, програма мовчить.",
+      "da": "Spærrede veje: vælg spærret i begge retninger, i én retning eller skiftevis kørsel, med stemmen eller en knap. Kortet viser den spærrede side med rødt og skiftevis kørsel med gult. Er din retning åben, siger appen ingenting.",
+      "en": "Closed roads: choose closed both ways, one way, or one lane taking turns, by voice or button. The map shows the closed side in red and alternating traffic in yellow. The app stays silent if your side is open."
     }
   }
 }
