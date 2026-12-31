@@ -1,5 +1,5 @@
 {
-  "rev": 28,
+  "rev": 29,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -25,18 +25,18 @@
     }
   },
   "app": {
-    "code": 68,
-    "name": "1.58",
+    "code": 69,
+    "name": "1.59",
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.58.apk",
-    "size": 1521185,
-    "sha256": "d7f021cee3e8312eb1ddcfecf9ed67d7d12f2c8b1124849f43fe3b3c86ee4809",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.59.apk",
+    "size": 1525281,
+    "sha256": "b4daa7039ded9a777589414013d4ba931452b93dd667f40d8de9e87746ec5a09",
     "minSdk": 26,
     "notes": {
-      "ru": "Программа обновляется быстрее: проверяет при открытии и после поездки и пишет, чего ждёт. Правила стран о камерах обновляются сами, даже если обновления программы выключены. Мы можем остановить программу у всех, в одной стране или на одном телефоне. Посреди поездки этого не будет, настройки и отметки остаются.",
-      "uk": "Програма оновлюється швидше: перевіряє під час відкриття та після поїздки й пише, чого чекає. Правила країн щодо камер оновлюються самі, навіть якщо оновлення програми вимкнено. Ми можемо зупинити програму у всіх, в одній країні або на одному телефоні. Посеред поїздки цього не буде, налаштування й позначки залишаються.",
-      "da": "Appen opdateres hurtigere: den tjekker, når du åbner den, og efter en tur, og siger, hvad den venter på. Landenes regler for kameraer opdateres af sig selv, også når appens opdateringer er slået fra. Vi kan stoppe appen for alle, i ét land eller på én telefon. Det sker aldrig midt i en tur, og indstillinger og markeringer bliver.",
-      "en": "The app updates sooner: it checks when opened and after a trip, and says what it is waiting for. Camera rules of each country are updated by themselves, even when app updates are off. We can stop the app everywhere, in one country or on one phone. It never happens during a trip, and settings and marks stay."
+      "ru": "Германия: официальные лимиты Берлина, Гамбурга, Вупперталя и Карлсруэ там, где в карте их нет. То же для Копенгагена в Дании. Они скачиваются вместе с дорогами страны.",
+      "uk": "Німеччина: офіційні ліміти Берліна, Гамбурга, Вупперталя і Карлсруе там, де на карті їх немає. Те саме для Копенгагена в Данії. Вони завантажуються разом з дорогами країни.",
+      "da": "Tyskland: officielle hastighedsgrænser fra Berlin, Hamborg, Wuppertal og Karlsruhe, hvor kortet ikke har nogen. Det samme gælder København. De hentes sammen med landets veje.",
+      "en": "Germany: official limits from Berlin, Hamburg, Wuppertal and Karlsruhe where the map has none, and Copenhagen in Denmark. They download together with the country roads."
     }
   }
 }
