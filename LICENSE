@@ -1,0 +1,29 @@
+Copyright (c) 2026 Velimit. All rights reserved.
+
+This repository is public so that the Velimit app and website can load files
+from it. It is not open source.
+
+1. What is protected
+
+The website, texts, images, screenshots, design, the Velimit name and the
+Velimit logo belong to the copyright holder. Except where the law or GitHub's
+Terms of Service allow it, you may not copy, modify, publish, distribute, sell
+or otherwise use them without prior written permission.
+
+2. What is NOT covered by this notice
+
+The road and place databases in the "roads" folder (the *.vlm files, their
+parts and index.json) are made from OpenStreetMap data.
+(c) OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+These databases are available under the Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+You may use, share and adapt them under the terms of that license.
+
+Map data visible in the screenshots is also (c) OpenStreetMap contributors.
+Other third-party material remains under the terms of its owners.
+
+3. No warranty
+
+Everything here is provided "as is", without warranty of any kind, to the
+extent permitted by law. Data may be late, incomplete or wrong. Always follow
+the road signs.
