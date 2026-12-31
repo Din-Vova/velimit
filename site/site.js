@@ -20,10 +20,11 @@ const TEXT = {
       ['dials', 'Или спидометр', 'Окно остаётся поверх навигатора или музыки. Вид и размер меняются в настройках: маленькое, среднее или большое.'],
       ['wrongway', 'Навстречу одностороннему движению', 'Программа скажет «Не туда!» и покажет, куда идёт движение. Если вы пешком, нажмите «Я пешеход».'],
       ['marks', 'Свои отметки', 'Скажите «знак 80» или «камера», не отрываясь от дороги. На стоянке можно и кнопкой.'],
-      ['places', 'Куда едем?', 'Назовите магазин, аптеку или заправку. Velimit покажет ближайшие и часы работы, а маршрут откроет в Waze, Google Maps или другом вашем навигаторе. Пока только для Дании.']],
+      ['places', 'Куда едем?', 'Назовите магазин, аптеку или заправку. Velimit покажет ближайшие и часы работы, а маршрут откроет в Waze, Google Maps или другом вашем навигаторе. Пока только для Дании, база мест скачивается отдельно, 1,7 МБ.']],
     list: [['Сейчас идёт тестирование', 'Программа бесплатная, возможны ошибки. Она работает 30 дней после последней связи с сайтом и продлевается сама, когда телефон в интернете. Если мы остановим тест, программа об этом скажет.'],
       ['Где работает', 'Дания и Украина. В Дании лимит есть не на всех малых улицах. В Украине большинство лимитов пока предположительные, такие отмечены знаком «?».'],
       ['Без интернета', 'Дороги лежат в телефоне: Дания 17 МБ, вся Украина 41 МБ, Одесская область 2 МБ. Они обновляются сами.'],
+      ['На карте', 'Светофоры и лежачие полицейские в Дании, стрелки одностороннего движения и ваши отметки: ремонт, перекрытие, сужение, временный светофор. Лишнее можно выключить.'],
       ['Камеры', 'Только стационарные и ваши отметки, и только в странах, где предупреждать о них разрешено. Список неполный.'],
       ['Ваши данные', 'Маршруты и голос не записываются, рекламы нет. Отметки остаются в телефоне. Ответы о камерах в Украине уходят, только если вы разрешили.'],
       ['Что нужно', 'Телефон с Android 8 или новее, доступ к геопозиции и показ поверх других программ. Микрофон нужен только для голосовых команд.'],
@@ -71,10 +72,11 @@ const TEXT = {
       ['dials', 'Або спідометр', 'Вікно залишається поверх навігатора або музики. Вигляд і розмір змінюються в налаштуваннях: маленьке, середнє або велике.'],
       ['wrongway', 'Назустріч односторонньому руху', 'Програма скаже «Не туди!» і покаже, куди йде рух. Якщо ви йдете пішки, натисніть «Я пішохід».'],
       ['marks', 'Свої позначки', 'Скажіть «знак 80» або «камера», не відриваючись від дороги. На стоянці можна й кнопкою.'],
-      ['places', 'Куди їдемо?', 'Назвіть магазин, аптеку або заправку. Velimit покаже найближчі та години роботи, а маршрут відкриє у Waze, Google Maps або іншому вашому навігаторі. Поки що лише для Данії.']],
+      ['places', 'Куди їдемо?', 'Назвіть магазин, аптеку або заправку. Velimit покаже найближчі та години роботи, а маршрут відкриє у Waze, Google Maps або іншому вашому навігаторі. Поки що лише для Данії, база місць завантажується окремо, 1,7 МБ.']],
     list: [['Зараз триває тестування', 'Програма безкоштовна, можливі помилки. Вона працює 30 днів після останнього зв’язку із сайтом і продовжується сама, коли телефон в інтернеті. Якщо ми зупинимо тест, програма про це скаже.'],
       ['Де працює', 'Данія та Україна. У Данії ліміт є не на всіх малих вулицях. В Україні більшість лімітів поки що приблизні, такі позначено знаком «?».'],
       ['Без інтернету', 'Дороги лежать у телефоні: Данія 17 МБ, уся Україна 41 МБ, Одеська область 2 МБ. Вони оновлюються самі.'],
+      ['На карті', 'Світлофори та лежачі поліцейські в Данії, стрілки одностороннього руху й ваші позначки: ремонт, перекриття, звуження, тимчасовий світлофор. Зайве можна вимкнути.'],
       ['Камери', 'Лише стаціонарні та ваші позначки, і лише в країнах, де попереджати про них дозволено. Список неповний.'],
       ['Ваші дані', 'Маршрути й голос не записуються, реклами немає. Позначки залишаються в телефоні. Відповіді про камери в Україні надсилаються, лише якщо ви дозволили.'],
       ['Що потрібно', 'Телефон з Android 8 або новішим, доступ до геопозиції та показ поверх інших програм. Мікрофон потрібен лише для голосових команд.'],
@@ -122,10 +124,11 @@ const TEXT = {
       ['dials', 'Eller et speedometer', 'Vinduet bliver oven på din navigation eller musik. Du vælger udseende og størrelse i indstillingerne: lille, mellem eller stort.'],
       ['wrongway', 'Mod ensretningen', 'Appen siger »Forkert vej!« og viser, hvilken vej trafikken kører. Er du til fods, så tryk på »Jeg går«.'],
       ['marks', 'Dine egne markeringer', 'Sig »skilt 80« eller »kamera« uden at tage øjnene fra vejen. Når du holder stille, kan du også bruge knapperne.'],
-      ['places', 'Hvor skal vi hen?', 'Sig navnet på en butik, et apotek eller en tankstation. Velimit viser de nærmeste med åbningstider og åbner ruten i Waze, Google Maps eller en anden navigation, du har. Indtil videre kun i Danmark.']],
+      ['places', 'Hvor skal vi hen?', 'Sig navnet på en butik, et apotek eller en tankstation. Velimit viser de nærmeste med åbningstider og åbner ruten i Waze, Google Maps eller en anden navigation, du har. Indtil videre kun i Danmark, og stederne hentes for sig, 1,7 MB.']],
     list: [['Appen er under test', 'Den er gratis, og der kan være fejl. Den virker i 30 dage efter sidste kontakt med siden og forlænges af sig selv, når telefonen er på nettet. Hvis vi stopper testen, siger appen det.'],
       ['Hvor den virker', 'Danmark og Ukraine. I Danmark mangler grænsen på nogle små veje. I Ukraine er de fleste grænser foreløbig antagelser, og de er mærket med »?«.'],
       ['Uden internet', 'Vejene ligger på telefonen: Danmark 17 MB, hele Ukraine 41 MB, Odesa-regionen 2 MB. De opdateres af sig selv.'],
+      ['På kortet', 'Trafiklys og vejbump i Danmark, pile for ensretning og dine egne markeringer: vejarbejde, spærring, indsnævring, midlertidigt trafiklys. Du kan slå det fra, du ikke vil se.'],
       ['Kameraer', 'Kun faste kameraer og dine egne markeringer, og kun i lande, hvor det er tilladt at advare om dem. Listen er ikke komplet.'],
       ['Dine data', 'Ruter og stemme bliver ikke optaget, og der er ingen reklamer. Markeringer bliver på telefonen. Svar om kameraer i Ukraine sendes kun, hvis du har givet lov.'],
       ['Det skal du bruge', 'En telefon med Android 8 eller nyere, adgang til placering og visning oven på andre apps. Mikrofonen bruges kun til stemmekommandoer.'],
@@ -173,10 +176,11 @@ const TEXT = {
       ['dials', 'Or a speedometer', 'The window stays on top of your navigation or music. Choose the look and the size in the settings: small, medium or large.'],
       ['wrongway', 'Against one-way traffic', 'The app says “Wrong way!” and shows which way the traffic goes. If you are walking, tap “I am on foot”.'],
       ['marks', 'Your own marks', 'Say “sign 80” or “camera” without taking your eyes off the road. When parked, you can use the buttons too.'],
-      ['places', 'Where to?', 'Name a shop, a pharmacy or a petrol station. Velimit shows the nearest ones with opening hours and opens the route in Waze, Google Maps or another navigator you have. Denmark only for now.']],
+      ['places', 'Where to?', 'Name a shop, a pharmacy or a petrol station. Velimit shows the nearest ones with opening hours and opens the route in Waze, Google Maps or another navigator you have. Denmark only for now, and the places are a separate 1.7 MB download.']],
     list: [['The app is being tested', 'It is free, and there may be mistakes. It works for 30 days after its last contact with this site and renews itself whenever the phone is online. If we stop the test, the app will tell you.'],
       ['Where it works', 'Denmark and Ukraine. In Denmark some small streets have no limit yet. In Ukraine most limits are assumed for now, and these are marked with “?”.'],
       ['Offline', 'The roads are stored on the phone: Denmark 17 MB, all of Ukraine 41 MB, the Odesa region 2 MB. They update themselves.'],
+      ['On the map', 'Traffic lights and speed bumps in Denmark, one-way arrows and your own marks: roadworks, closures, narrowings, temporary traffic lights. You can turn off what you do not need.'],
       ['Cameras', 'Only fixed cameras and your own marks, and only in countries where warning about them is allowed. The list is not complete.'],
       ['Your data', 'Routes and voice are not recorded, and there are no ads. Marks stay on the phone. Answers about cameras in Ukraine are sent only if you allow it.'],
       ['What you need', 'A phone with Android 8 or newer, access to location and permission to show over other apps. The microphone is only for voice commands.'],
@@ -259,6 +263,9 @@ function showPhone(t) {
 /** Окна одинаковы на всех языках, кроме «м» и «m». Остальные снимки свои у каждого языка. */
 const WINDOWS = { digits: { files: ['digits', 'digits-over'], size: [739, 370] }, dials: { files: ['dials'], size: [1400, 403] } };
 
+/** Меняется вместе со снимками, иначе браузер покажет старые. */
+const PICTURES = '?1.53';
+
 /** Снимок с подписью; нажатие открывает его целиком. */
 function shot(code, name, title, text) {
   const wide = WINDOWS[name];
@@ -271,7 +278,7 @@ function shot(code, name, title, text) {
     image.loading = 'lazy';
     [image.width, image.height] = wide ? wide.size : [720, 1480];
     image.alt = title;
-    link.href = image.src = `/img/${file}-${suffix}.webp`;
+    link.href = image.src = `/img/${file}-${suffix}.webp${PICTURES}`;
     link.append(image);
     pictures.append(link);
   }
@@ -289,7 +296,7 @@ function show(code) {
   document.documentElement.lang = code;
   document.querySelectorAll('[data-t]').forEach((n) => { n.textContent = t[n.dataset.t]; });
   document.querySelectorAll('[data-alt]').forEach((n) => { n.alt = t[n.dataset.alt]; });
-  $('screen').src = `/img/main-${code}.webp`;
+  $('screen').src = `/img/main-${code}.webp${PICTURES}`;
   $('shots').replaceChildren(...t.shots.map(([name, title, text]) => shot(code, name, title, text)));
   $('facts').replaceChildren(...t.list.map(([title, text]) => {
     const li = document.createElement('li');
