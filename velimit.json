@@ -1,5 +1,5 @@
 {
-  "rev": 27,
+  "rev": 28,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -10,19 +10,33 @@
     "off": false,
     "minCode": 0
   },
-  "app": {
-    "code": 67,
-    "name": "1.57",
+  "rules": {
     "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.57.apk",
-    "size": 1508897,
-    "sha256": "3b47a85998435ee2810ea7ce35fc50fbe063de54b45f7e7e183316e889bc1927",
+    "countries": {
+      "DK": "all",
+      "BE": "all",
+      "LU": "all",
+      "HU": "all",
+      "ES": "fixed",
+      "IT": "fixed",
+      "PL": "fixed",
+      "UA": "list",
+      "DE": "none"
+    }
+  },
+  "app": {
+    "code": 68,
+    "name": "1.58",
+    "date": "2026-12-31",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.58.apk",
+    "size": 1521185,
+    "sha256": "d7f021cee3e8312eb1ddcfecf9ed67d7d12f2c8b1124849f43fe3b3c86ee4809",
     "minSdk": 26,
     "notes": {
-      "ru": "При въезде в страну, базы которой нет на телефоне, программа скажет об этом и предложит скачать её сейчас или позже по Wi-Fi.",
-      "uk": "Під час в'їзду до країни, бази якої немає на телефоні, програма скаже про це й запропонує завантажити її зараз або пізніше по Wi-Fi.",
-      "da": "Når du kører ind i et land, hvis database ikke er på telefonen, siger appen det og tilbyder at hente den nu eller senere på Wi-Fi.",
-      "en": "When you enter a country whose database is not on the phone, the app says so and offers to download it now or later on Wi-Fi."
+      "ru": "Программа обновляется быстрее: проверяет при открытии и после поездки и пишет, чего ждёт. Правила стран о камерах обновляются сами, даже если обновления программы выключены. Мы можем остановить программу у всех, в одной стране или на одном телефоне. Посреди поездки этого не будет, настройки и отметки остаются.",
+      "uk": "Програма оновлюється швидше: перевіряє під час відкриття та після поїздки й пише, чого чекає. Правила країн щодо камер оновлюються самі, навіть якщо оновлення програми вимкнено. Ми можемо зупинити програму у всіх, в одній країні або на одному телефоні. Посеред поїздки цього не буде, налаштування й позначки залишаються.",
+      "da": "Appen opdateres hurtigere: den tjekker, når du åbner den, og efter en tur, og siger, hvad den venter på. Landenes regler for kameraer opdateres af sig selv, også når appens opdateringer er slået fra. Vi kan stoppe appen for alle, i ét land eller på én telefon. Det sker aldrig midt i en tur, og indstillinger og markeringer bliver.",
+      "en": "The app updates sooner: it checks when opened and after a trip, and says what it is waiting for. Camera rules of each country are updated by themselves, even when app updates are off. We can stop the app everywhere, in one country or on one phone. It never happens during a trip, and settings and marks stay."
     }
   }
 }
