@@ -1,22 +1,22 @@
 {
  "/": {
-  "hash": "780037e40d91b941",
+  "hash": "b9fe1c83caa2750f",
   "date": "2027-01-01"
  },
  "/da/": {
-  "hash": "78e07b0102133242",
+  "hash": "3a953a5bb8f762d2",
   "date": "2027-01-01"
  },
  "/en/": {
-  "hash": "be4d786dc9e71c8a",
+  "hash": "bfe84a3493db92c5",
   "date": "2027-01-01"
  },
  "/uk/": {
-  "hash": "3da25facac4c74dd",
+  "hash": "5816be6c9baa40d8",
   "date": "2027-01-01"
  },
  "/ru/": {
-  "hash": "e021f0e84333e1ed",
+  "hash": "90157b6d3353d6cd",
   "date": "2027-01-01"
  },
  "/da/security/": {
@@ -116,7 +116,7 @@
   "date": "2027-01-01"
  },
  "/privacy.html": {
-  "hash": "689c1ae4566dc043",
+  "hash": "27bc4e0358db86eb",
   "date": "2027-01-01"
  }
 }

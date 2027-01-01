@@ -454,22 +454,9 @@ function show(code) {
   // Без приглашения программа пока не обновляется сама: пишем, как обновить.
   if (!invite && info.open) document.querySelector('[data-t="keepText"]').textContent = t.keepManual;
   showOpen(t);
-  showTester(t);
   $('version').textContent = t.version(app.name,
     new Date(app.date).toLocaleDateString(LOCALES[code], { day: 'numeric', month: 'long', year: 'numeric' }),
     (app.size / 1e6).toLocaleString(LOCALES[code], { maximumFractionDigits: 1 }));
-}
-
-/** Заявка в тестировщики: письмо с готовыми вопросами, сервер для этого не нужен. */
-function showTester(t) {
-  // Тем, у кого уже есть приглашение, заявка не нужна.
-  $('tester').hidden = !!invite || !open() || !info.contact;
-  if ($('tester').hidden) return;
-  const questions = t.letter.questions.map((q, i) =>
-    `${q}: ${i === 2 && phone.version ? `Android ${phone.version}, ` : ''}`).join('\r\n\r\n');
-  $('apply').href = `mailto:${info.contact}?subject=${encodeURIComponent(t.letter.subject)}&body=${encodeURIComponent(questions)}`;
-  $('testerMail').textContent = info.contact;
-  $('testerMail').href = `mailto:${info.contact}`;
 }
 
 /** Всё, что видно только при открытой раздаче. */
