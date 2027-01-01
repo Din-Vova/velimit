@@ -1,6 +1,19 @@
 'use strict';
 const TEXT = {
   ru: {
+    tTitle: 'Станьте тестировщиком Velimit',
+    tLead: 'Ездите каждый день? Помогите сделать Velimit точнее на ваших дорогах.',
+    tGet: 'Что получаете',
+    tGet1: 'Более подробные карты лимитов, которые ещё не открыты для всех.',
+    tGet2: 'Новые функции раньше остальных.',
+    tGet3: 'Прямую связь с разработчиком: ваши замечания влияют на программу.',
+    tAsk: 'Что просим',
+    tAsk1: 'Ездить с Velimit хотя бы две недели.',
+    tAsk2: 'Сообщать, где лимит неверный или что-то мешает.',
+    tFree: 'Это бесплатно, места ограничены. Расскажите, где вы ездите и какой у вас телефон, и мы ответим на почту.',
+    tApply: 'Подать заявку',
+    tOr: 'Кнопка откроет письмо в вашей почте. Если не открылось, напишите сами: ',
+    letter: { subject: 'Заявка в тестировщики Velimit', questions: ['Имя или псевдоним', 'Ваша почта', 'Модель телефона и версия Android', 'Где вы обычно ездите (город или район)', 'Что готовы проверять'] },
     nomaps: 'Velimit работает и без скачанных карт: если есть интернет, лимиты подгружаются сами. Без карт и без интернета программа показывает скорость и лимиты по вашим отметкам. Со скачанными картами всё быстрее и работает без связи. Некоторые карты пока закрыты и доступны только тестировщикам.',
     check: 'Проверка файла',
     checkText: 'Скачайте файл и, если хотите, проверьте его до установки: контрольная сумма SHA-256 должна совпасть с этой. Это не гарантия безопасности, а способ убедиться, что файл тот самый.',
@@ -68,6 +81,19 @@ const TEXT = {
         'Пришлите фото экрана с сообщением тому, кто дал вам приглашение.']],
   },
   uk: {
+    tTitle: 'Станьте тестувальником Velimit',
+    tLead: 'Їздите щодня? Допоможіть зробити Velimit точнішим на ваших дорогах.',
+    tGet: 'Що отримуєте',
+    tGet1: 'Докладніші карти лімітів, які ще не відкриті для всіх.',
+    tGet2: 'Нові функції раніше за інших.',
+    tGet3: 'Прямий зв’язок із розробником: ваші зауваження впливають на програму.',
+    tAsk: 'Що просимо',
+    tAsk1: 'Їздити з Velimit щонайменше два тижні.',
+    tAsk2: 'Повідомляти, де ліміт неправильний або щось заважає.',
+    tFree: 'Це безкоштовно, місця обмежені. Розкажіть, де ви їздите і який у вас телефон, і ми відповімо на пошту.',
+    tApply: 'Подати заявку',
+    tOr: 'Кнопка відкриє лист у вашій пошті. Якщо не відкрилося, напишіть самі: ',
+    letter: { subject: 'Заявка в тестувальники Velimit', questions: ['Ім’я або псевдонім', 'Ваша пошта', 'Модель телефона і версія Android', 'Де ви зазвичай їздите (місто або район)', 'Що готові перевіряти'] },
     nomaps: 'Velimit працює і без завантажених карт: якщо є інтернет, ліміти підвантажуються самі. Без карт і без інтернету програма показує швидкість і ліміти за вашими позначками. Із завантаженими картами все швидше й працює без зв’язку. Деякі карти поки закриті й доступні лише тестувальникам.',
     check: 'Перевірка файлу',
     checkText: 'Завантажте файл і, якщо хочете, перевірте його до встановлення: контрольна сума SHA-256 має збігтися з цією. Це не гарантія безпеки, а спосіб переконатися, що файл саме той.',
@@ -135,6 +161,19 @@ const TEXT = {
         'Надішліть фото екрана з повідомленням тому, хто дав вам запрошення.']],
   },
   da: {
+    tTitle: 'Bliv tester for Velimit',
+    tLead: 'Kører du hver dag? Hjælp os med at gøre Velimit mere præcis på dine veje.',
+    tGet: 'Det får du',
+    tGet1: 'Mere detaljerede kort over fartgrænser, som endnu ikke er åbne for alle.',
+    tGet2: 'Nye funktioner før alle andre.',
+    tGet3: 'Direkte kontakt med udvikleren: dine kommentarer påvirker appen.',
+    tAsk: 'Det beder vi om',
+    tAsk1: 'At du kører med Velimit i mindst to uger.',
+    tAsk2: 'At du fortæller os, hvor fartgrænsen er forkert, eller hvad der generer.',
+    tFree: 'Det er gratis, og der er et begrænset antal pladser. Fortæl, hvor du kører, og hvilken telefon du har, så svarer vi på mail.',
+    tApply: 'Send ansøgning',
+    tOr: 'Knappen åbner en mail i dit mailprogram. Åbner den ikke, så skriv selv til: ',
+    letter: { subject: 'Ansøgning som tester for Velimit', questions: ['Navn eller kaldenavn', 'Din e-mail', 'Telefonmodel og Android-version', 'Hvor du plejer at køre (by eller område)', 'Hvad du gerne vil teste'] },
     nomaps: 'Velimit virker også uden hentede kort: er der internet, hentes hastighedsgrænserne af sig selv. Uden kort og internet viser appen farten og grænserne efter dine egne markeringer. Med hentede kort går det hurtigere og virker uden forbindelse. Nogle kort er foreløbig lukkede og kun for testere.',
     check: 'Kontrol af filen',
     checkText: 'Hent filen, og kontrollér den, før du installerer, hvis du vil: SHA-256-summen skal være den samme som her. Det er ingen garanti for sikkerhed, men viser, at det er den rigtige fil.',
@@ -202,6 +241,19 @@ const TEXT = {
         'Send et billede af beskeden til den, der inviterede dig.']],
   },
   en: {
+    tTitle: 'Become a Velimit tester',
+    tLead: 'Do you drive every day? Help make Velimit more accurate on your roads.',
+    tGet: 'What you get',
+    tGet1: 'More detailed speed limit maps that are not open to everyone yet.',
+    tGet2: 'New features before everyone else.',
+    tGet3: 'A direct line to the developer: your remarks shape the app.',
+    tAsk: 'What we ask',
+    tAsk1: 'Drive with Velimit for at least two weeks.',
+    tAsk2: 'Tell us where a limit is wrong or something gets in the way.',
+    tFree: 'It is free and places are limited. Tell us where you drive and which phone you have, and we will answer by email.',
+    tApply: 'Apply',
+    tOr: 'The button opens a message in your mail app. If nothing opens, write to: ',
+    letter: { subject: 'Velimit tester application', questions: ['Name or nickname', 'Your email', 'Phone model and Android version', 'Where you usually drive (town or area)', 'What you are ready to test'] },
     nomaps: 'Velimit works without downloaded maps too: with internet, the limits load by themselves. Without maps and without internet the app shows your speed and the limits from your own marks. With downloaded maps everything is faster and works offline. Some maps are closed for now and only for testers.',
     check: 'Checking the file',
     checkText: 'Download the file and, if you like, check it before installing: its SHA-256 sum must match this one. It is no guarantee of safety, only a way to see that the file is the right one.',
@@ -402,9 +454,22 @@ function show(code) {
   // Без приглашения программа пока не обновляется сама: пишем, как обновить.
   if (!invite && info.open) document.querySelector('[data-t="keepText"]').textContent = t.keepManual;
   showOpen(t);
+  showTester(t);
   $('version').textContent = t.version(app.name,
     new Date(app.date).toLocaleDateString(LOCALES[code], { day: 'numeric', month: 'long', year: 'numeric' }),
     (app.size / 1e6).toLocaleString(LOCALES[code], { maximumFractionDigits: 1 }));
+}
+
+/** Заявка в тестировщики: письмо с готовыми вопросами, сервер для этого не нужен. */
+function showTester(t) {
+  // Тем, у кого уже есть приглашение, заявка не нужна.
+  $('tester').hidden = !!invite || !open() || !info.contact;
+  if ($('tester').hidden) return;
+  const questions = t.letter.questions.map((q, i) =>
+    `${q}: ${i === 2 && phone.version ? `Android ${phone.version}, ` : ''}`).join('\r\n\r\n');
+  $('apply').href = `mailto:${info.contact}?subject=${encodeURIComponent(t.letter.subject)}&body=${encodeURIComponent(questions)}`;
+  $('testerMail').textContent = info.contact;
+  $('testerMail').href = `mailto:${info.contact}`;
 }
 
 /** Всё, что видно только при открытой раздаче. */
