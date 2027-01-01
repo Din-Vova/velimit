@@ -1,82 +1,113 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="da">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Velimit</title>
-<meta name="description" content="Скорость и лимит поверх любых программ на Android.">
-<!-- Пока ведомства не ответили о своих данных, сайт только для своих. -->
+<!--seo-->
+<title>Velimit til Android – fartgrænser og advarsler</title>
+<meta name="description" content="Se din hastighed og vejens fartgrænse oven på navigationen. Få en advarsel, hvis du kører for hurtigt.">
 <meta name="robots" content="noindex,nofollow">
+<link rel="alternate" hreflang="da" href="https://velimit.zgodia.dk/da/">
+<link rel="alternate" hreflang="en" href="https://velimit.zgodia.dk/en/">
+<link rel="alternate" hreflang="uk" href="https://velimit.zgodia.dk/uk/">
+<link rel="alternate" hreflang="ru" href="https://velimit.zgodia.dk/ru/">
+<link rel="alternate" hreflang="x-default" href="https://velimit.zgodia.dk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Velimit">
+<meta property="og:title" content="Velimit til Android – fartgrænser og advarsler">
+<meta property="og:description" content="Se din hastighed og vejens fartgrænse oven på navigationen. Få en advarsel, hvis du kører for hurtigt.">
+<meta property="og:locale" content="da_DK">
+<meta property="og:image" content="https://velimit.zgodia.dk/og/da.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--/seo-->
 <link rel="icon" href="/icon.png">
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <header>
   <a class="brand" href="/"><img src="/icon.png" alt="" width="36" height="36">Velimit</a>
-  <nav aria-label="Language" id="langs"></nav>
+  <nav aria-label="Language" id="langs"><a href="/da/" hreflang="da">DA</a><a href="/en/" hreflang="en">EN</a><a href="/uk/" hreflang="uk">UK</a><a href="/ru/" hreflang="ru">RU</a></nav>
 </header>
 <main>
   <section class="hero">
     <div>
-      <h1 data-t="title">Скорость и лимит поверх любых программ</h1>
-      <p data-t="lead">Velimit показывает, как быстро вы едете и сколько здесь можно. Маленькое окно остаётся на экране, пока открыт навигатор или музыка.</p>
-      <p id="closed" class="note" data-t="closed">Пока Velimit раздаётся по личным приглашениям. Если оно у вас есть, откройте свою ссылку.</p>
+      <h1 data-t="title">Din fart og fartgrænsen oven på alle apps</h1>
+      <p data-t="lead">Velimit viser, hvor hurtigt du kører, og hvor hurtigt du må køre her. Det lille vindue bliver på skærmen, mens du bruger navigation eller musik.</p>
+      <p id="closed" class="note" data-t="closed" hidden>Velimit deles indtil videre kun med personlige invitationer. Har du en, så åbn dit link.</p>
       <p id="phone" class="note" hidden></p>
-      <a class="get" id="get" hidden data-t="get">Скачать для Android</a>
+      <a class="get" id="get" hidden data-t="get">Hent til Android</a>
       <p class="small" id="version" aria-live="polite"></p>
-      <p class="small" data-t="trial">Пробная версия для Дании, Германии, Польши и Украины. Решают всегда дорожные знаки.</p>
+      <p class="small" data-t="trial">Prøveversion til Danmark, Tyskland, Polen og Ukraine. Vejskiltene gælder altid.</p>
     </div>
     <figure>
-      <img id="screen" src="/img/main-ru.webp" width="720" height="1480" alt="Главный экран Velimit: скорость 47, лимит 50, через 180 метров лимит 40, карта улиц" data-alt="alt">
+      <img id="screen" src="/img/main-da.webp?1.53" width="720" height="1480" fetchpriority="high" alt="Velimits hovedskærm: fart 47, grænse 50, om 180 meter grænse 40, kort over gader" data-alt="alt">
     </figure>
   </section>
   <section id="install" hidden>
-    <h2 data-t="how">Как установить</h2>
-    <ol id="how"></ol>
-    <a class="get second" id="connect" data-t="connect">Подключить обновления</a>
+    <h2 data-t="how">Sådan installerer du</h2>
+    <ol id="how"><li>Tryk på »Hent til Android«, og vent, til filen er hentet.</li><li>Åbn filen Velimit: fra notifikationen eller i appen »Filer« (»Mine filer«), mappen »Downloads«.</li><li>Hvis telefonen skriver, at den ikke må installere fra denne kilde, så tryk på »Indstillinger« samme sted, slå »Tillad fra denne kilde« til, og gå tilbage.</li><li>Hvis browseren lukker bagefter, så åbn filen fra »Downloads« igen.</li><li>Play Protect kan advare om, at den ikke kender appen, for Velimit er endnu ikke i butikken. Har du hentet filen fra denne side, så tryk på »Flere oplysninger« og »Installer alligevel«.</li></ol>
+    <a class="get second" id="connect" data-t="connect" hidden>Tilslut opdateringer</a>
     <details>
-      <summary data-t="trouble">Не устанавливается?</summary>
-      <dl id="problems"></dl>
+      <summary data-t="trouble">Kan den ikke installeres?</summary>
+      <dl id="problems"><dt>Telefonen spørger ikke, den afviser bare</dt><dd>Åbn »Indstillinger«, søg efter »Installer ukendte apps«, vælg din browser, og giv lov.</dd><dt>Indstillingen er grå, eller administratoren har blokeret den</dt><dd>Den, der styrer telefonen, har spærret for det: arbejdet, forældrekontrol eller selve systemet. Det kan Velimit ikke komme uden om.</dd><dt>»Appen blev ikke installeret«, eller filen er beskadiget</dt><dd>Frigør plads, slet den hentede fil, og hent den igen.</dd><dt>Det virker stadig ikke</dt><dd>Skriv til os, og send et billede af beskeden.</dd></dl>
     </details>
-    <p id="own" data-t="own">Это ваша личная ссылка. Сохраните её: по ней программу можно поставить снова.</p>
+    <p id="own" data-t="own" hidden>Dette er dit personlige link. Gem det, så kan du installere appen igen.</p>
   </section>
   <!-- Эти два раздела видны только при открытой раздаче -->
   <section id="check" hidden>
-    <h2 data-t="check">Проверка файла</h2>
-    <p data-t="checkText"></p>
-    <h3 data-t="sha"></h3>
+    <h2 data-t="check">Kontrol af filen</h2>
+    <p data-t="checkText">Hent filen, og kontrollér den, før du installerer, hvis du vil: SHA-256-summen skal være den samme som her. Det er ingen garanti for sikkerhed, men viser, at det er den rigtige fil.</p>
+    <h3 data-t="sha">SHA-256 for denne version</h3>
     <p><code id="sha"></code> <button type="button" data-copy="sha"></button></p>
-    <h3 data-t="cert"></h3>
+    <h3 data-t="cert">SHA-256 for signeringscertifikatet</h3>
     <p><code id="cert"></code> <button type="button" data-copy="cert"></button></p>
-    <p id="virus" hidden><a id="virusLink" rel="noopener" data-t="virus"></a><span id="virusDate"></span></p>
+    <p id="virus" hidden><a id="virusLink" rel="noopener" data-t="virus">Tjek på VirusTotal</a><span id="virusDate"></span></p>
   </section>
   <section id="about" hidden>
-    <p data-t="nomaps"></p>
-    <p data-t="developer"></p>
-    <p id="contact" hidden><span data-t="contact"></span><a id="mail"></a></p>
-    <p><a id="privacy" data-t="privacy" hidden></a></p>
+    <p data-t="nomaps">Velimit virker også uden hentede kort: er der internet, hentes hastighedsgrænserne af sig selv. Uden kort og internet viser appen farten og grænserne efter dine egne markeringer. Med hentede kort går det hurtigere og virker uden forbindelse. Nogle kort er foreløbig lukkede og kun for testere.</p>
+    <p data-t="developer">Udvikler: Velimit, Danmark.</p>
+    <p id="contact" hidden><span data-t="contact">Kontakt: </span><a id="mail"></a></p>
+    <p><a id="privacy" data-t="privacy" hidden>Privatlivspolitik</a></p>
   </section>
   <section class="road">
-    <h2 data-t="looks">Как это выглядит</h2>
-    <div id="shots"></div>
+    <h2 data-t="looks">Sådan ser den ud</h2>
+    <div id="shots"><!--shots--><article class=""><div class="pictures"><a href="/img/over-da.webp?1.53"><img loading="lazy" width="720" height="1480" alt="Når du kører for stærkt" src="/img/over-da.webp?1.53"></a></div><div><h3>Når du kører for stærkt</h3><p>Tal og ramme bliver røde, og Velimit advarer med stemmen. På kortet ser du det næste skilt og hvor langt der er til det.</p></div></article>
+<article class="wide digits"><div class="pictures"><a href="/img/digits-lat.webp?1.53"><img loading="lazy" width="739" height="370" alt="Vælg det udseende, der passer dig bedst" src="/img/digits-lat.webp?1.53"></a><a href="/img/digits-over-lat.webp?1.53"><img loading="lazy" width="739" height="370" alt="Vælg det udseende, der passer dig bedst" src="/img/digits-over-lat.webp?1.53"></a></div><div><h3>Vælg det udseende, der passer dig bedst</h3><p>Du kan nøjes med store tal: din fart og grænsen. Når du kører for stærkt, bliver hele vinduet rødt, helt dækkende eller halvgennemsigtigt efter dit valg.</p></div></article>
+<article class="wide dials"><div class="pictures"><a href="/img/dials-lat.webp?1.53"><img loading="lazy" width="1400" height="403" alt="Eller et speedometer" src="/img/dials-lat.webp?1.53"></a></div><div><h3>Eller et speedometer</h3><p>Vinduet bliver oven på din navigation eller musik. Du vælger udseende og størrelse i indstillingerne: lille, mellem eller stort.</p></div></article>
+<article class=""><div class="pictures"><a href="/img/wrongway-da.webp?1.53"><img loading="lazy" width="720" height="1480" alt="Mod ensretningen" src="/img/wrongway-da.webp?1.53"></a></div><div><h3>Mod ensretningen</h3><p>Appen siger »Forkert vej!« og viser, hvilken vej trafikken kører. Er du til fods, så tryk på »Jeg går«.</p></div></article>
+<article class=""><div class="pictures"><a href="/img/marks-da.webp?1.53"><img loading="lazy" width="720" height="1480" alt="Dine egne markeringer" src="/img/marks-da.webp?1.53"></a></div><div><h3>Dine egne markeringer</h3><p>Sig »skilt 80« eller »kamera« uden at tage øjnene fra vejen. Når du holder stille, kan du også bruge knapperne.</p></div></article>
+<article class=""><div class="pictures"><a href="/img/places-da.webp?1.53"><img loading="lazy" width="720" height="1480" alt="Hvor skal vi hen?" src="/img/places-da.webp?1.53"></a></div><div><h3>Hvor skal vi hen?</h3><p>Sig navnet på en butik, et apotek eller en tankstation. Velimit viser de nærmeste med åbningstider og åbner ruten i Waze, Google Maps eller en anden navigation, du har. Indtil videre i Danmark, Tyskland og Polen, og stederne hentes for sig: 1,7, 33 og 9 MB.</p></div></article><!--/shots--></div>
   </section>
   <section>
-    <h2 data-t="facts">Подробнее</h2>
-    <ul id="facts"></ul>
+    <h2 data-t="facts">Mere om appen</h2>
+    <ul id="facts"><li><b>Appen er under test</b><span>Den er gratis, og der kan være fejl. Den virker i 30 dage efter sidste kontakt med siden og forlænges af sig selv, når telefonen er på nettet. Hvis vi stopper testen, siger appen det.</span></li>
+<li><b>Hvor den virker</b><span>Danmark, Tyskland, Polen og Ukraine. Du vælger selv landene og kan altid ændre dem. I Danmark mangler grænsen på nogle små veje, i Tyskland og Polen på en del veje. I Berlin, Hamborg, Wuppertal, Karlsruhe og København udfyldes hullerne med byens officielle grænser. I Ukraine er de fleste grænser foreløbig antagelser, i Tyskland og Polen nogle af dem, og de er mærket med »?«.</span></li>
+<li><b>Uden internet</b><span>Vejene ligger på telefonen: Danmark 17 MB, Tyskland 155 MB, Polen 66 MB, hele Ukraine 41 MB, Odesa-regionen 2 MB. De opdateres af sig selv.</span></li>
+<li><b>På kortet</b><span>Trafiklys og vejbump i Danmark, pile for ensretning og dine egne markeringer: vejarbejde, spærring, indsnævring, midlertidigt trafiklys. Du kan slå det fra, du ikke vil se.</span></li>
+<li><b>Kameraer</b><span>Kun faste kameraer og dine egne markeringer, og kun i lande, hvor det er tilladt at advare om dem. Listen er ikke komplet.</span></li>
+<li><b>Dine data</b><span>Ruter og stemme bliver ikke optaget, og der er ingen reklamer. Markeringer bliver på telefonen. Svar om kameraer i Ukraine sendes kun, hvis du har givet lov.</span></li>
+<li><b>Det skal du bruge</b><span>En telefon med Android 8 eller nyere, adgang til placering og visning oven på andre apps. Mikrofonen bruges kun til stemmekommandoer.</span></li>
+<li><b>Sprog</b><span>Dansk, engelsk, ukrainsk og russisk. Du kan vælge sprog for stemme og kommandoer hver for sig.</span></li></ul>
   </section>
   <section class="road">
-    <h2 data-t="keep">Обновления</h2>
-    <p data-t="keepText">Программа раз в день сама проверяет, нет ли новой версии, и ставит её по Wi-Fi, когда вы не едете. Настройки, отметки и дорожная база остаются. Пароли не нужны.</p>
+    <h2 data-t="keep">Opdateringer</h2>
+    <p data-t="keepText">Indtil videre opdaterer den åbne version ikke sig selv: når der kommer en ny her, så hent den og installér den oven på den gamle. Indstillinger, markeringer og vejdatabasen bevares.</p>
   </section>
   <!-- Виден, когда в velimit.json появится адрес donate -->
   <section id="support" hidden>
-    <h2 data-t="support">Поддержать Velimit</h2>
-    <p data-t="supportText">Velimit бесплатный. Если он вам помогает, можно добровольно поддержать разработку. На работу программы это не влияет.</p>
-    <a class="get" id="donate" rel="noopener" data-t="donate">Поддержать</a>
+    <h2 data-t="support">Støt Velimit</h2>
+    <p data-t="supportText">Velimit er gratis. Hvis den hjælper dig, kan du frivilligt støtte udviklingen. Det ændrer ikke, hvad appen kan.</p>
+    <a class="get" id="donate" rel="noopener" data-t="donate">Støt</a>
   </section>
 </main>
 <footer>
-  <p data-t="legal">Velimit независимая вспомогательная программа и не представляет органы власти. Данные могут запаздывать или быть неполными. За управление отвечает водитель.</p>
+  <p data-t="legal">Velimit er en uafhængig hjælpeapp og repræsenterer ingen myndighed. Data kan være forsinkede eller mangelfulde. Føreren har ansvaret for kørslen.</p>
+  <nav id="pages" class="pages"><span lang="da"><a href="/da/security/">Sikkerhed og udgiver</a> <a href="/da/permissions/">Tilladelser</a> <a href="/da/sources/">Datakilder og licenser</a> <a href="/da/coverage/">Lande og dækning</a> <a href="/da/help/">Spørgsmål og svar</a> <a href="/da/versions/">Versionshistorik</a></span>
+<span lang="en" hidden><a href="/en/security/">Security and publisher</a> <a href="/en/permissions/">Permissions</a> <a href="/en/sources/">Data sources and licences</a> <a href="/en/coverage/">Countries and coverage</a> <a href="/en/help/">Questions and answers</a> <a href="/en/versions/">Version history</a></span>
+<span lang="uk" hidden><a href="/uk/security/">Безпека та видавець</a> <a href="/uk/permissions/">Дозволи</a> <a href="/uk/sources/">Джерела даних і ліцензії</a> <a href="/uk/coverage/">Країни та покриття</a> <a href="/uk/help/">Запитання та відповіді</a> <a href="/uk/versions/">Історія версій</a></span>
+<span lang="ru" hidden><a href="/ru/security/">Безопасность и издатель</a> <a href="/ru/permissions/">Разрешения</a> <a href="/ru/sources/">Источники данных и лицензии</a> <a href="/ru/coverage/">Страны и покрытие</a> <a href="/ru/help/">Вопросы и ответы</a> <a href="/ru/versions/">История версий</a></span></nav>
   <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, ODbL</a></p>
 </footer>
 <script src="/site.js"></script>

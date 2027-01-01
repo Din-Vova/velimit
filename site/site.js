@@ -381,12 +381,19 @@ function show(code) {
   $('problems').replaceChildren(...t.problems.flatMap(([title, text], i) => [el('dt', title),
     el('dd', i === t.problems.length - 1 && !invite ? t.stuckPublic : text)]));
   showPhone(t);
+  // По приглашению язык переключается на месте. Открытые страницы ведут на адрес языка.
   $('langs').replaceChildren(...Object.keys(TEXT).map((c) => {
-    const b = el('button', c.toUpperCase());
-    b.setAttribute('aria-pressed', c === code);
-    b.onclick = () => { localStorage.setItem('language', c); show(c); };
+    const b = el(invite ? 'button' : 'a', c.toUpperCase());
+    if (invite) b.setAttribute('aria-pressed', c === code);
+    else {
+      b.href = `/${c}/`;
+      b.hreflang = c;
+      if (c === code) b.setAttribute('aria-current', 'page');
+    }
+    b.onclick = () => { localStorage.setItem('language', c); if (invite) show(c); };
     return b;
   }));
+  document.querySelectorAll('#pages span').forEach((n) => { n.hidden = n.lang !== code; });
   if (!info) return;
   $('support').hidden = !info.donate?.startsWith('https://');
   if (info.donate) $('donate').href = info.donate;
@@ -429,7 +436,15 @@ function showOpen(t) {
 }
 
 const wanted = [localStorage.getItem('language'), ...navigator.languages.map((l) => l.slice(0, 2)), 'en'];
-show(wanted.find((c) => c in TEXT));
+/** На /da/, /en/ и т. д. язык задан адресом. */
+const fixed = document.documentElement.dataset.lang;
+show(fixed || wanted.find((c) => c in TEXT));
+if (invite) {
+  // Личную страницу не индексировать, даже если заголовок сервера когда-нибудь пропадёт.
+  document.head.append(Object.assign(document.createElement('meta'), { name: 'robots', content: 'noindex,nofollow' }));
+} else if (!fixed) {
+  document.head.append(Object.assign(document.createElement('link'), { rel: 'canonical', href: 'https://velimit.zgodia.dk/' }));
+}
 readPhone().then((found) => { phone = found; show(language); });
 $('closed').hidden = !!invite;
 $('own').hidden = !invite;

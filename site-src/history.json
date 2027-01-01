@@ -1,0 +1,200 @@
+[
+ {
+  "code": 69,
+  "name": "1.59",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Tyskland: officielle hastighedsgrænser fra Berlin, Hamborg, Wuppertal og Karlsruhe, hvor kortet ikke har nogen. Det samme gælder København. De hentes sammen med landets veje.",
+   "en": "Germany: official limits from Berlin, Hamburg, Wuppertal and Karlsruhe where the map has none, and Copenhagen in Denmark. They download together with the country roads.",
+   "uk": "Німеччина: офіційні ліміти Берліна, Гамбурга, Вупперталя і Карлсруе там, де на карті їх немає. Те саме для Копенгагена в Данії. Вони завантажуються разом з дорогами країни.",
+   "ru": "Германия: официальные лимиты Берлина, Гамбурга, Вупперталя и Карлсруэ там, где в карте их нет. То же для Копенгагена в Дании. Они скачиваются вместе с дорогами страны."
+  }
+ },
+ {
+  "code": 68,
+  "name": "1.58",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Appen opdateres hurtigere: den tjekker, når du åbner den, og efter en tur, og siger, hvad den venter på. Landenes regler for kameraer opdateres af sig selv, også når appens opdateringer er slået fra. Vi kan stoppe appen for alle, i ét land eller på én telefon. Det sker aldrig midt i en tur, og indstillinger og markeringer bliver.",
+   "en": "The app updates sooner: it checks when opened and after a trip, and says what it is waiting for. Camera rules of each country are updated by themselves, even when app updates are off. We can stop the app everywhere, in one country or on one phone. It never happens during a trip, and settings and marks stay.",
+   "uk": "Програма оновлюється швидше: перевіряє під час відкриття та після поїздки й пише, чого чекає. Правила країн щодо камер оновлюються самі, навіть якщо оновлення програми вимкнено. Ми можемо зупинити програму у всіх, в одній країні або на одному телефоні. Посеред поїздки цього не буде, налаштування й позначки залишаються.",
+   "ru": "Программа обновляется быстрее: проверяет при открытии и после поездки и пишет, чего ждёт. Правила стран о камерах обновляются сами, даже если обновления программы выключены. Мы можем остановить программу у всех, в одной стране или на одном телефоне. Посреди поездки этого не будет, настройки и отметки остаются."
+  }
+ },
+ {
+  "code": 67,
+  "name": "1.57",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Når du kører ind i et land, hvis database ikke er på telefonen, siger appen det og tilbyder at hente den nu eller senere på Wi-Fi.",
+   "en": "When you enter a country whose database is not on the phone, the app says so and offers to download it now or later on Wi-Fi.",
+   "uk": "Під час в'їзду до країни, бази якої немає на телефоні, програма скаже про це й запропонує завантажити її зараз або пізніше по Wi-Fi.",
+   "ru": "При въезде в страну, базы которой нет на телефоне, программа скажет об этом и предложит скачать её сейчас или позже по Wi-Fi."
+  }
+ },
+ {
+  "code": 66,
+  "name": "1.56",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Speedometerets nål bevæger sig jævnt. Store vejdatabaser kan hentes, for eksempel Tyskland. Søgning efter steder er stadig hurtig i store lande.",
+   "en": "The speedometer needle moves smoothly. Large road databases can be downloaded, for example Germany. Place search stays fast and light in large countries.",
+   "uk": "Стрілка спідометра рухається плавно. Можна завантажувати великі дорожні бази, наприклад Німеччину. Пошук місць у великих країнах працює швидко й не займає багато пам'яті.",
+   "ru": "Стрелка спидометра двигается плавно. Можно скачивать большие дорожные базы, например Германию. Поиск мест в больших странах работает быстро и не занимает много памяти."
+  }
+ },
+ {
+  "code": 65,
+  "name": "1.55",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Faste kameraer virker nu i Polen. I Tyskland forbyder loven kameraadvarsler: appen siger det én gang, når du kører ind, og slår dem til igen, når du kører ud.",
+   "en": "Fixed cameras now work in Poland. In Germany the law forbids camera alerts: the app says so once when you enter and switches them back on when you leave.",
+   "uk": "У Польщі працюють стаціонарні камери. У Німеччині камери заборонені законом: під час в'їзду програма один раз скаже про це, а після виїзду увімкне їх сама.",
+   "ru": "В Польше работают стационарные камеры. В Германии камеры запрещены законом: при въезде программа один раз скажет об этом, а после выезда включит их сама."
+  }
+ },
+ {
+  "code": 64,
+  "name": "1.54",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Vælg lande: dit er valgt, andre enkeltvis eller alle. Søgning efter steder vælges for hvert land. Når du søger efter en by, vises dens stationer, busterminaler, lufthavne og færger først.",
+   "en": "Choose countries: yours is ticked, others one by one or all at once. Place search is chosen for each country. When you search for a city, its railway stations, bus stations, airports and ferries come first.",
+   "uk": "Країни вибираються позначками: вашу вже позначено, інші по одній або всі. Пошук місць вибирається для кожної країни окремо. Якщо шукати місто, першими показуються його вокзали, автовокзали, аеропорти й пороми.",
+   "ru": "Страны выбираются галочками: ваша отмечена сразу, другие по одной или все. Поиск мест выбирается для каждой страны отдельно. Если искать город, первыми показываются его вокзалы, автовокзалы, аэропорты и паромы."
+  }
+ },
+ {
+  "code": 63,
+  "name": "1.53",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Trafiklys er nu lilla, så de ikke forveksles med vejbump. Vejarbejde og spærringer har ikoner som vejskilte, også på det fjerne kort. Grænserne 5 og 15 kan vælges med en knap. Midlertidigt trafiklys, skiftevis kørsel og indsnævring markeres hver for sig. Søgning efter steder hentes separat og kan slås fra i indstillingerne. Du vælger, hvordan databaser opdateres: spørg, på Wi-Fi eller på alle netværk.",
+   "en": "Traffic lights are purple, so they no longer look like speed bumps. Roadworks and closures have road-sign icons, also on the distant map. Limits 5 and 15 can be chosen with a button. Temporary traffic light, taking turns and narrowing are now separate. Place search is downloaded separately and can be turned off in the settings. You choose how databases are updated: ask, on Wi-Fi or on any network.",
+   "uk": "Світлофори тепер фіолетові, щоб не плутати їх із лежачими поліцейськими. Ремонт і перекриття мають значки як на дорожніх знаках, їх видно й здалеку. Обмеження 5 і 15 можна вибрати кнопкою. Тимчасовий світлофор, рух по черзі та звуження позначаються окремо. Пошук місць завантажується окремо, його можна вимкнути в налаштуваннях. Оновлення баз на вибір: запитувати, саме через Wi-Fi або через будь-яку мережу.",
+   "ru": "Светофоры теперь фиолетовые, чтобы не путать их с лежачими полицейскими. У ремонта и перекрытий значки как на дорожных знаках, они видны и издалека. Лимиты 5 и 15 можно выбрать кнопкой. Временный светофор, проезд по очереди и сужение отмечаются отдельно. Поиск мест скачивается отдельно, его можно выключить в настройках. Обновление баз на выбор: спрашивать, само по Wi-Fi или по любой сети."
+  }
+ },
+ {
+  "code": 62,
+  "name": "1.52",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Spærrede veje: vælg spærret i begge retninger, i én retning eller skiftevis kørsel, med stemmen eller en knap. Kortet viser den spærrede side med rødt og skiftevis kørsel med gult. Er din retning åben, siger appen ingenting.",
+   "en": "Closed roads: choose closed both ways, one way, or one lane taking turns, by voice or button. The map shows the closed side in red and alternating traffic in yellow. The app stays silent if your side is open.",
+   "uk": "Закриті дороги: виберіть, закрито в обидва боки, в один чи рух по черзі, голосом або кнопкою. На карті закритий бік червоний, рух по черзі жовтий. Якщо ваш бік відкритий, програма мовчить.",
+   "ru": "Закрытые дороги: выберите, закрыто в обе стороны, в одну или движение по очереди, голосом или кнопкой. На карте закрытая сторона красная, движение по очереди жёлтое. Если ваша сторона открыта, программа молчит."
+  }
+ },
+ {
+  "code": 61,
+  "name": "1.51",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "På kortet tæt på vises vejbump i Danmark som en lille gul stribet bjælke på tværs af vejen. Kontakten er i «Kort og veje».",
+   "en": "The close-up map shows speed bumps in Denmark as a small striped yellow bar across the road. The switch is in “Map and roads”.",
+   "uk": "На карті зблизька видно лежачих поліцейських у Данії: маленька жовта смугаста планка впоперек дороги. Перемикач у розділі «Карта й дороги».",
+   "ru": "На карте вблизи видны лежачие полицейские в Дании: маленькая жёлтая полосатая планка поперёк дороги. Выключатель в разделе «Карта и дороги»."
+  }
+ },
+ {
+  "code": 60,
+  "name": "1.50",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "Ved en frakørsel, når det er uklart, om du har taget den, vises en rolig gul besked «Hvis du kørte fra: 90» i stedet for en advarsel, og appen siger det én gang. Slås fra i «Beskeder», «Ved frakørsler».",
+   "en": "Near a motorway exit, when it is unclear whether you took it, a calm yellow note “If you exited: 90” appears instead of a warning, and the app says it once. Turn it off in “Notifications”, “Near exits”.",
+   "uk": "Біля з’їзду з магістралі, коли неясно, чи звернули ви, замість попередження з’являється спокійний жовтий підпис «Якщо з’їхали: 90», і програма один раз говорить про це. Вимикається в «Сповіщеннях», «Уточнення біля з’їздів».",
+   "ru": "У съезда с магистрали, когда неясно, свернули ли вы, вместо предупреждения появляется спокойная жёлтая подпись «Если съехали: 90», и программа один раз говорит об этом. Отключается в «Уведомлениях», «Уточнение у съездов»."
+  }
+ },
+ {
+  "code": 59,
+  "name": "1.49",
+  "date": "2026-12-31",
+  "notes": {
+   "da": "På motorvejen forveksler appen ikke længere en frakørsel eller tilkørsel ved siden af med din vej. Derfor kunne den advare om 90, hvor der gælder 110 eller 130. En pludselig lavere grænse skal nu bekræftes i cirka tre sekunder, før appen advarer om for høj fart.",
+   "en": "On a motorway the app no longer takes the exit or slip road next to you for your road. That is why it could warn about 90 where 110 or 130 applies. A sudden lower limit must now be confirmed for about three seconds before the app warns about speeding.",
+   "uk": "На автомагістралі програма більше не сприймає сусідній з’їзд або розгінну смугу за вашу дорогу. Через це вона могла попереджати про 90 там, де 110 або 130. Якщо обмеження раптом стало нижчим, про перевищення вона скаже, лише коли воно підтвердиться, приблизно за три секунди.",
+   "ru": "На автомагистрали программа больше не принимает соседний съезд или разгонную полосу за вашу дорогу. Из-за этого она могла предупреждать о 90 там, где 110 или 130. Если лимит вдруг стал ниже, о превышении она скажет, только когда он подтвердится, примерно через три секунды."
+  }
+ },
+ {
+  "code": 58,
+  "name": "1.48",
+  "date": "2026-12-30",
+  "notes": {
+   "da": "Appen er nu en testversion: den virker i 30 dage efter sidste kontakt med vores websted og forlænges selv. Hvis perioden slutter, eller vi stopper testen, siger appen det, men aldrig midt under kørslen. Indstillinger og markeringer bevares.",
+   "en": "The app is now a test version: it works for 30 days after its last contact with our site and renews itself. If the period ends or we stop the test, the app says so, but never during a drive. Settings and reports stay.",
+   "uk": "Програма тепер тестова: вона працює 30 днів після останнього зв’язку з нашим сайтом і продовжується сама. Якщо строк вийде або ми зупинимо тест, програма про це скаже, але не посеред поїздки. Налаштування й позначки залишаться.",
+   "ru": "Программа теперь тестовая: она работает 30 дней после последней связи с нашим сайтом и продлевается сама. Если срок выйдет или мы остановим тест, программа об этом скажет, но не посреди поездки. Настройки и отметки останутся."
+  }
+ },
+ {
+  "code": 57,
+  "name": "1.47",
+  "date": "2026-12-30",
+  "notes": {
+   "da": "Vinduets baggrund ved for høj fart kan være halvgennemsigtig i stedet for dækkende: Indstillinger, Vindue.",
+   "en": "The window background when speeding can be half transparent instead of solid: Settings, Window.",
+   "uk": "Тло вікна при перевищенні можна зробити напівпрозорим замість суцільного: «Налаштування», «Вікно».",
+   "ru": "Фон окна при превышении можно сделать полупрозрачным вместо сплошного: «Настройки», «Окно»."
+  }
+ },
+ {
+  "code": 56,
+  "name": "1.46",
+  "date": "2026-12-30",
+  "notes": {
+   "da": "Ukraine: fartkameraer fra politiets åbne liste i alle regioner, og databaser for region og hele landet virker sammen.",
+   "en": "Ukraine: speed cameras from the open police list in all regions, and the regional and country databases work side by side.",
+   "uk": "Україна: камери з відкритого списку поліції в усіх областях, а бази області та всієї країни працюють разом.",
+   "ru": "Украина: камеры из открытого списка полиции во всех областях, а базы области и всей страны работают вместе."
+  }
+ },
+ {
+  "code": 55,
+  "name": "1.45",
+  "date": "2026-12-29",
+  "notes": {
+   "da": "Svar om kameraer i Ukraine kan sendes til vores server, kun med dit samtykke. Hvis du vil, også telefonens model og dit navn. Slår du det fra, slettes det sendte.",
+   "en": "Answers about cameras in Ukraine can be sent to our server, only with your consent. If you like, also the phone model and your name. Turning it off erases what was sent.",
+   "uk": "Відповіді про камери в Україні можна надсилати на наш сервер, лише з вашої згоди. За бажанням ще модель телефона та ім’я. Якщо вимкнути, надіслане стирається.",
+   "ru": "Ответы о камерах в Украине можно отправлять на наш сервер, только с вашего согласия. По желанию ещё модель телефона и имя. Если выключить, отправленное стирается."
+  }
+ },
+ {
+  "code": 54,
+  "name": "1.44",
+  "date": "2026-12-29",
+  "notes": {
+   "da": "Odesa oblast: hentes i Indstillinger, Vejdatabase. Virker sammen med Danmark. Hvor grænsen er ukendt der, viser appen et skøn med “?”. 26 kameraer fra det ukrainske politis åbne liste. Efter et sådant kamera spørger appen, om du så det.",
+   "en": "Odesa Oblast: download it in Settings, Road database. It works next to Denmark. Where the limit is unknown there, the app shows an estimate with “?”. 26 cameras from the open list of the Ukrainian police. After such a camera the app asks whether you saw it.",
+   "uk": "Одеська область: завантажити можна в «Налаштування», «Дорожня база». Працює поруч із Данією. Де обмеження там невідоме, програма показує припущення зі знаком «?». 26 камер із відкритого списку поліції України. Після такої камери програма питає, чи бачили ви її.",
+   "ru": "Одесская область: скачать можно в «Настройки», «Дорожная база». Работает рядом с Данией. Где лимит там неизвестен, программа показывает предположение со знаком «?». 26 камер из открытого списка полиции Украины. После такой камеры программа спрашивает, видели ли вы её."
+  }
+ },
+ {
+  "code": 53,
+  "name": "1.43",
+  "date": "2026-12-29",
+  "notes": {
+   "da": "Advarslen om for høj fart kommer nu først: den afbryder en besked om et skilt eller en fartkontrol i stedet for at vente.",
+   "en": "A speeding warning now comes first: it interrupts a message about a sign or a camera instead of waiting for it to end.",
+   "uk": "Попередження про перевищення тепер перше: воно перериває повідомлення про знак або камеру, а не чекає його кінця.",
+   "ru": "Предупреждение о превышении теперь первое: оно прерывает сообщение о знаке или камере, а не ждёт его конца."
+  }
+ },
+ {
+  "code": 52,
+  "name": "1.42",
+  "date": "2026-12-29",
+  "notes": {
+   "da": "Første udgave på hjemmesiden. Derefter opdaterer appen sig selv, og indstillinger og markeringer bevares.",
+   "en": "First release on the website. From here on the app updates itself; settings and marks stay.",
+   "uk": "Перший випуск на сайті. Далі програма оновлюється сама, налаштування й позначки залишаються.",
+   "ru": "Первый выпуск на сайте. Дальше программа обновляется сама, настройки и отметки остаются."
+  }
+ }
+]
