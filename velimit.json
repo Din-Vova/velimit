@@ -1,5 +1,5 @@
 {
-  "rev": 30,
+  "rev": 31,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -42,10 +42,10 @@
   "open": {
     "code": 69,
     "name": "1.59",
-    "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/download/Velimit-1.59.apk",
-    "size": 1467866,
-    "sha256": "df930ad098d7baca26985c81129e145bbf5dbcd904f38b4c3ff26d54199b61e8"
+    "date": "2027-01-01",
+    "url": "https://velimit.zgodia.dk/download/Velimit-1.59-2.apk",
+    "size": 1463770,
+    "sha256": "68b8963daa17d061b8fe838a6139313278ffda840cc4af9053408ad7c89699e7"
   },
   "contact": "lvivtv2+velimit@gmail.com",
   "privacy": "https://velimit.zgodia.dk/privacy.html"
