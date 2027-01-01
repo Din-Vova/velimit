@@ -1,5 +1,5 @@
 {
-  "index": false,
+  "index": true,
   "origin": "https://velimit.zgodia.dk",
   "indexNowKey": "06fa264ccbb3b3b1b5a42e8651b7c0df",
   "verification": { "google": "", "bing": "" }

@@ -7,7 +7,6 @@ export const BACK = { da: 'Til forsiden', en: 'Home page', uk: 'На голов�
 
 const L = {
   osm: 'https://www.openstreetmap.org/copyright',
-  vm: 'https://vejman.dk/',
   police: 'https://data.gov.ua/dataset/75f81c43-c1e9-4caa-a396-8b4224823f0f',
   be: 'https://gdi.berlin.de/services/wfs/tempolimits',
   hh: 'https://geodienste.hamburg.de/HH_WFS_Zulaessige_Hoechstgeschwindigkeiten',
@@ -93,25 +92,25 @@ export const DOCS = {
   },
   sources: {
     da: ['Datakilder og licenser', [
-      ['Kort og grænser', ['- Veje, grænser, steder, lyskryds, vejbump og markerede kameraer: [© OpenStreetMap-bidragydere](osm), ODbL 1.0.', '- Statsveje i Danmark: [vejman.dk](vm), Vejdirektoratet. Telefonen henter dem selv. Lagets beskrivelse angiver ingen licens.']],
+      ['Kort og grænser', ['- Veje, grænser, steder, lyskryds, vejbump og markerede kameraer: [© OpenStreetMap-bidragydere](osm), ODbL 1.0.']],
       ['Byernes officielle grænser', ['Dataene er ændret: kun de nødvendige linjer og grænser er bevaret.', '- [Berlin](be): dl-de/zero-2-0.', '- [Hamburg](hh): Freie und Hansestadt Hamburg, Behörde für Verkehr und Mobilitätswende, dl-de/by-2-0.', '- [Karlsruhe](ka): Stadt Karlsruhe, CC BY 4.0.', '- [Wuppertal](wu): Stadt Wuppertal, CC BY 4.0.', '- [København](kbh): Københavns Kommune, Trafikhastigheder, CC BY 4.0.']],
       ['Kameraer i Ukraine', ['[Det ukrainske politis åbne datasæt](police), CC BY. Retning og om kameraet virker i dag er ikke bekræftet.']],
       ['Sådan læses tallet', ['- Et tal uden tegn kommer fra kortet, en officiel kilde eller din egen markering. Det kan stadig være forældet.', '- Et tal med »?« er en antagelse ud fra standardgrænsen.', '- Intet tal betyder, at der ikke er data.', 'Skiltene på vejen gælder altid.']],
     ]],
     en: ['Data sources and licences', [
-      ['Maps and limits', ['- Roads, limits, places, traffic lights, speed bumps and mapped cameras: [© OpenStreetMap contributors](osm), ODbL 1.0.', '- State roads in Denmark: [vejman.dk](vm), Vejdirektoratet. The phone downloads them itself. The layer description states no licence.']],
+      ['Maps and limits', ['- Roads, limits, places, traffic lights, speed bumps and mapped cameras: [© OpenStreetMap contributors](osm), ODbL 1.0.']],
       ['Official city limits', ['The data is modified: only the needed lines and limits are kept.', '- [Berlin](be): dl-de/zero-2-0.', '- [Hamburg](hh): Freie und Hansestadt Hamburg, Behörde für Verkehr und Mobilitätswende, dl-de/by-2-0.', '- [Karlsruhe](ka): Stadt Karlsruhe, CC BY 4.0.', '- [Wuppertal](wu): Stadt Wuppertal, CC BY 4.0.', '- [Copenhagen](kbh): Københavns Kommune, Trafikhastigheder, CC BY 4.0.']],
       ['Cameras in Ukraine', ['[Open dataset of the Ukrainian police](police), CC BY. Direction and whether a camera works today are not confirmed.']],
       ['How to read the number', ['- A number without a mark comes from the map, an official source or your own mark. It can still be out of date.', '- A number with “?” is an assumption based on the standard limit.', '- No number means there is no data.', 'Road signs always come first.']],
     ]],
     uk: ['Джерела даних і ліцензії', [
-      ['Карти та ліміти', ['- Дороги, ліміти, місця, світлофори, лежачі поліцейські та позначені камери: [© учасники OpenStreetMap](osm), ODbL 1.0.', '- Державні дороги Данії: [vejman.dk](vm), Vejdirektoratet. Телефон завантажує їх сам. В описі шару ліцензію не вказано.']],
+      ['Карти та ліміти', ['- Дороги, ліміти, місця, світлофори, лежачі поліцейські та позначені камери: [© учасники OpenStreetMap](osm), ODbL 1.0.']],
       ['Офіційні ліміти міст', ['Дані змінені: залишені лише потрібні лінії та ліміти.', '- [Берлін](be): dl-de/zero-2-0.', '- [Гамбург](hh): Freie und Hansestadt Hamburg, Behörde für Verkehr und Mobilitätswende, dl-de/by-2-0.', '- [Карлсруе](ka): Stadt Karlsruhe, CC BY 4.0.', '- [Вупперталь](wu): Stadt Wuppertal, CC BY 4.0.', '- [Копенгаген](kbh): Københavns Kommune, Trafikhastigheder, CC BY 4.0.']],
       ['Камери в Україні', ['[Відкритий набір Національної поліції](police), CC BY. Напрямок і те, чи працює камера зараз, не підтверджені.']],
       ['Як читати число', ['- Число без позначки взяте з карти, офіційного джерела або вашої позначки. Воно все одно може бути застарілим.', '- Число зі знаком «?» це припущення за стандартним лімітом.', '- Немає числа означає, що немає даних.', 'Вирішують завжди дорожні знаки.']],
     ]],
     ru: ['Источники данных и лицензии', [
-      ['Карты и лимиты', ['- Дороги, лимиты, места, светофоры, лежачие полицейские и отмеченные камеры: [© участники OpenStreetMap](osm), ODbL 1.0.', '- Государственные дороги Дании: [vejman.dk](vm), Vejdirektoratet. Телефон скачивает их сам. В описании слоя лицензия не указана.']],
+      ['Карты и лимиты', ['- Дороги, лимиты, места, светофоры, лежачие полицейские и отмеченные камеры: [© участники OpenStreetMap](osm), ODbL 1.0.']],
       ['Официальные лимиты городов', ['Данные изменены: оставлены только нужные линии и лимиты.', '- [Берлин](be): dl-de/zero-2-0.', '- [Гамбург](hh): Freie und Hansestadt Hamburg, Behörde für Verkehr und Mobilitätswende, dl-de/by-2-0.', '- [Карлсруэ](ka): Stadt Karlsruhe, CC BY 4.0.', '- [Вупперталь](wu): Stadt Wuppertal, CC BY 4.0.', '- [Копенгаген](kbh): Københavns Kommune, Trafikhastigheder, CC BY 4.0.']],
       ['Камеры в Украине', ['[Открытый набор Национальной полиции](police), CC BY. Направление и то, работает ли камера сейчас, не подтверждены.']],
       ['Как читать число', ['- Число без знака взято из карты, официального источника или вашей отметки. Оно всё равно может быть устаревшим.', '- Число со знаком «?» это предположение по стандартному лимиту.', '- Нет числа значит нет данных.', 'Решают всегда дорожные знаки.']],
@@ -119,28 +118,28 @@ export const DOCS = {
   },
   coverage: {
     da: ['Lande og dækning', [
-      ['Danmark', ['Grænser mangler på nogle mindre gader. Statsvejenes grænser hentes fra vejman.dk. I København udfyldes huller med kommunens data. Lyskryds og vejbump er med. Kameraer: kun faste, og listen er ikke komplet. Vejkort 17 MB.']],
+      ['Danmark', ['Grænser mangler på nogle mindre gader. I København udfyldes huller med kommunens data. Lyskryds og vejbump er med. Kameraer: kun faste, og listen er ikke komplet. Vejkort 17 MB.']],
       ['Tyskland', ['Grænser fra kortet på ca. 46 % af vejkilometerne, ca. 16 % er antagelser med »?«, resten er tomt. Officielle data for Berlin, Hamburg, Karlsruhe og Wuppertal. Ingen kameraadvarsler, fordi loven forbyder det. Vejkort 155 MB.']],
       ['Polen', ['Grænser fra kortet på ca. 20 % af vejkilometerne, ca. 29 % er antagelser med »?«, resten er tomt. Kun faste kameraer, listen er ikke komplet. Vejkort 66 MB.']],
       ['Ukraine', ['Grænser fra kortet på ca. 11 % af vejkilometerne, resten er antagelser med »?«. Kameraer fra politiets åbne liste. Vejkort 41 MB, Odesa-regionen 2 MB.']],
       ['Vejarbejde', ['Midlertidige grænser ved vejarbejde er som regel ikke med. Følg skiltene.']],
     ]],
     en: ['Countries and coverage', [
-      ['Denmark', ['Some small streets have no limit. State road limits come from vejman.dk. In Copenhagen gaps are filled with the municipality’s data. Traffic lights and speed bumps are included. Cameras: fixed only, and the list is not complete. Road data 17 MB.']],
+      ['Denmark', ['Some small streets have no limit. In Copenhagen gaps are filled with the municipality’s data. Traffic lights and speed bumps are included. Cameras: fixed only, and the list is not complete. Road data 17 MB.']],
       ['Germany', ['Limits from the map on about 46% of road kilometres, about 16% are assumptions marked “?”, the rest is empty. Official data for Berlin, Hamburg, Karlsruhe and Wuppertal. No camera warnings, because the law forbids them. Road data 155 MB.']],
       ['Poland', ['Limits from the map on about 20% of road kilometres, about 29% are assumptions marked “?”, the rest is empty. Fixed cameras only, the list is not complete. Road data 66 MB.']],
       ['Ukraine', ['Limits from the map on about 11% of road kilometres, the rest are assumptions marked “?”. Cameras from the open police list. Road data 41 MB, Odesa region 2 MB.']],
       ['Roadworks', ['Temporary limits at roadworks are usually not included. Follow the signs.']],
     ]],
     uk: ['Країни та покриття', [
-      ['Данія', ['На деяких малих вулицях ліміту немає. Ліміти державних доріг беруться з vejman.dk. У Копенгагені прогалини закривають дані комуни. Є світлофори та лежачі поліцейські. Камери лише стаціонарні, список неповний. Дорожня база 17 МБ.']],
+      ['Данія', ['На деяких малих вулицях ліміту немає. У Копенгагені прогалини закривають дані комуни. Є світлофори та лежачі поліцейські. Камери лише стаціонарні, список неповний. Дорожня база 17 МБ.']],
       ['Німеччина', ['Ліміт із карти приблизно на 46% кілометрів доріг, ще близько 16% припущення зі знаком «?», решта порожня. Офіційні дані Берліна, Гамбурга, Карлсруе та Вупперталя. Попереджень про камери немає, бо закон це забороняє. Дорожня база 155 МБ.']],
       ['Польща', ['Ліміт із карти приблизно на 20% кілометрів доріг, ще близько 29% припущення зі знаком «?», решта порожня. Камери лише стаціонарні, список неповний. Дорожня база 66 МБ.']],
       ['Україна', ['Ліміт із карти приблизно на 11% кілометрів доріг, решта припущення зі знаком «?». Камери з відкритого списку поліції. Дорожня база 41 МБ, Одеська область 2 МБ.']],
       ['Ремонт доріг', ['Тимчасові ліміти на ремонтах здебільшого не враховані. Дивіться на знаки.']],
     ]],
     ru: ['Страны и покрытие', [
-      ['Дания', ['На некоторых малых улицах лимита нет. Лимиты государственных дорог берутся из vejman.dk. В Копенгагене пробелы закрывают данные коммуны. Есть светофоры и лежачие полицейские. Камеры только стационарные, список неполный. Дорожная база 17 МБ.']],
+      ['Дания', ['На некоторых малых улицах лимита нет. В Копенгагене пробелы закрывают данные коммуны. Есть светофоры и лежачие полицейские. Камеры только стационарные, список неполный. Дорожная база 17 МБ.']],
       ['Германия', ['Лимит из карты примерно на 46% километров дорог, ещё около 16% предположения со знаком «?», остальное пусто. Официальные данные Берлина, Гамбурга, Карлсруэ и Вупперталя. Предупреждений о камерах нет: это запрещено законом. Дорожная база 155 МБ.']],
       ['Польша', ['Лимит из карты примерно на 20% километров дорог, ещё около 29% предположения со знаком «?», остальное пусто. Камеры только стационарные, список неполный. Дорожная база 66 МБ.']],
       ['Украина', ['Лимит из карты примерно на 11% километров дорог, остальное предположения со знаком «?». Камеры из открытого списка полиции. Дорожная база 41 МБ, Одесская область 2 МБ.']],
