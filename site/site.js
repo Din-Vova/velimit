@@ -26,6 +26,7 @@ const TEXT = {
     get: 'Скачать для Android', trial: 'Пробная версия для Дании, Германии, Польши и Украины. Решают всегда дорожные знаки.',
     alt: 'Главный экран Velimit: скорость 47, лимит 50, через 180 метров лимит 40, карта улиц',
     looks: 'Как это выглядит', facts: 'Подробнее', how: 'Как установить', keep: 'Обновления',
+    keepManual: 'Пока открытая версия не обновляется сама: когда здесь появится новая, скачайте её и установите поверх. Настройки, отметки и дорожная база остаются.',
     keepText: 'Программа раз в день сама проверяет, нет ли новой версии, и ставит её по Wi-Fi, когда вы не едете. Настройки, отметки и дорожная база остаются. Пароли не нужны.',
     legal: 'Velimit независимая вспомогательная программа и не представляет органы власти. Данные могут запаздывать или быть неполными. За управление отвечает водитель.',
     version: (v, d, s) => `Версия ${v} от ${d}, ${s} МБ, Android 8 и новее`,
@@ -92,6 +93,7 @@ const TEXT = {
     get: 'Завантажити для Android', trial: 'Пробна версія для Данії, Німеччини, Польщі та України. Вирішують завжди дорожні знаки.',
     alt: 'Головний екран Velimit: швидкість 47, ліміт 50, через 180 метрів ліміт 40, карта вулиць',
     looks: 'Як це виглядає', facts: 'Докладніше', how: 'Як установити', keep: 'Оновлення',
+    keepManual: 'Поки що відкрита версія не оновлюється сама: коли тут з’явиться нова, завантажте її та встановіть поверх. Налаштування, позначки й дорожня база залишаються.',
     keepText: 'Програма раз на день сама перевіряє, чи немає нової версії, і встановлює її через Wi-Fi, коли ви не їдете. Налаштування, позначки й дорожня база залишаються. Паролі не потрібні.',
     legal: 'Velimit незалежна допоміжна програма і не представляє органи влади. Дані можуть запізнюватися або бути неповними. За керування відповідає водій.',
     version: (v, d, s) => `Версія ${v} від ${d}, ${s} МБ, Android 8 і новіші`,
@@ -158,6 +160,7 @@ const TEXT = {
     get: 'Hent til Android', trial: 'Prøveversion til Danmark, Tyskland, Polen og Ukraine. Vejskiltene gælder altid.',
     alt: 'Velimits hovedskærm: fart 47, grænse 50, om 180 meter grænse 40, kort over gader',
     looks: 'Sådan ser den ud', facts: 'Mere om appen', how: 'Sådan installerer du', keep: 'Opdateringer',
+    keepManual: 'Indtil videre opdaterer den åbne version ikke sig selv: når der kommer en ny her, så hent den og installér den oven på den gamle. Indstillinger, markeringer og vejdatabasen bevares.',
     keepText: 'Appen ser selv efter en ny version én gang om dagen og installerer den via Wi-Fi, når du ikke kører. Indstillinger, markeringer og vejdatabasen bevares. Du skal ikke bruge adgangskoder.',
     legal: 'Velimit er en uafhængig hjælpeapp og repræsenterer ingen myndighed. Data kan være forsinkede eller mangelfulde. Føreren har ansvaret for kørslen.',
     version: (v, d, s) => `Version ${v} fra ${d}, ${s} MB, Android 8 og nyere`,
@@ -224,6 +227,7 @@ const TEXT = {
     get: 'Download for Android', trial: 'Trial version for Denmark, Germany, Poland and Ukraine. Road signs always come first.',
     alt: 'Velimit main screen: speed 47, limit 50, limit 40 in 180 metres, street map',
     looks: 'What it looks like', facts: 'More about the app', how: 'How to install', keep: 'Updates',
+    keepManual: 'For now the open version does not update itself: when a new one appears here, download it and install it over the old one. Your settings, marks and road data stay.',
     keepText: 'The app checks for a new version once a day and installs it over Wi-Fi while you are not driving. Settings, marks and the road database stay. No passwords needed.',
     legal: 'Velimit is an independent aid and does not represent any authority. Data may be late or incomplete. The driver is responsible for driving.',
     version: (v, d, s) => `Version ${v}, ${d}, ${s} MB, Android 8 and newer`,
@@ -272,8 +276,13 @@ const invite = /^\/i\/([0-9a-f]{32})\/$/.exec(location.pathname)?.[1];
 let info = null;
 let phone = { android: true, version: null, samsung: false };
 let language = 'ru';
-/** Открытая раздача: включается сама, когда адрес программы в velimit.json больше не требует приглашения. */
-const open = () => !!info && !info.app.url.includes('{invite}');
+/**
+ * Открытая раздача. Пока в velimit.json есть поле open, всем без приглашения отдаётся этот файл,
+ * а тестировщики по-прежнему получают app. Когда полем app станет адрес без {invite}, open не нужен.
+ */
+const open = () => !!info && (!!info.open || !info.app.url.includes('{invite}'));
+/** Версия, которую показывают этому посетителю. */
+const shown = () => (!invite && info.open) || info.app;
 /** Отпечаток ключа подписи: один на все версии. */
 const CERT = '80:B6:FB:6C:C9:8A:ED:E8:E2:C5:77:C0:1C:B4:CF:9F:B9:B6:5E:C3:FA:84:3C:12:AD:5A:7C:D5:09:70:D2:17';
 
@@ -381,8 +390,10 @@ function show(code) {
   if (!info) return;
   $('support').hidden = !info.donate?.startsWith('https://');
   if (info.donate) $('donate').href = info.donate;
-  const app = info.app;
+  const app = shown();
   $('get').href = info.store || app.url.replace('{invite}', invite);
+  // Без приглашения программа пока не обновляется сама: пишем, как обновить.
+  if (!invite && info.open) document.querySelector('[data-t="keepText"]').textContent = t.keepManual;
   showOpen(t);
   $('version').textContent = t.version(app.name,
     new Date(app.date).toLocaleDateString(LOCALES[code], { day: 'numeric', month: 'long', year: 'numeric' }),
@@ -393,7 +404,7 @@ function show(code) {
 function showOpen(t) {
   $('check').hidden = $('about').hidden = !open();
   if (!open()) return;
-  const app = info.app;
+  const app = shown();
   $('sha').textContent = app.sha256;
   $('cert').textContent = CERT;
   document.querySelectorAll('[data-copy]').forEach((b) => {

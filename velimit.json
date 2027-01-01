@@ -1,5 +1,5 @@
 {
-  "rev": 29,
+  "rev": 30,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -38,5 +38,15 @@
       "da": "Tyskland: officielle hastighedsgrænser fra Berlin, Hamborg, Wuppertal og Karlsruhe, hvor kortet ikke har nogen. Det samme gælder København. De hentes sammen med landets veje.",
       "en": "Germany: official limits from Berlin, Hamburg, Wuppertal and Karlsruhe where the map has none, and Copenhagen in Denmark. They download together with the country roads."
     }
-  }
+  },
+  "open": {
+    "code": 69,
+    "name": "1.59",
+    "date": "2026-12-31",
+    "url": "https://velimit.zgodia.dk/download/Velimit-1.59.apk",
+    "size": 1467866,
+    "sha256": "df930ad098d7baca26985c81129e145bbf5dbcd904f38b4c3ff26d54199b61e8"
+  },
+  "contact": "lvivtv2+velimit@gmail.com",
+  "privacy": "https://velimit.zgodia.dk/privacy.html"
 }
