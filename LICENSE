@@ -13,7 +13,7 @@ or otherwise use them without prior written permission.
 2. What is NOT covered by this notice
 
 The road and place databases in the "roads" folder (the osm-*.vlm and
-places-*.vlm files, their parts and index.json) are made from OpenStreetMap
+places-*.vlm files, their parts, index.json and bans-*.json) are made from OpenStreetMap
 data.
 (c) OpenStreetMap contributors, https://www.openstreetmap.org/copyright
 These databases are available under the Open Database License (ODbL) 1.0:

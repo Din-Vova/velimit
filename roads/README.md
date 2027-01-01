@@ -1,6 +1,6 @@
 # Velimit: какие данные есть и каких не хватает
 
-Обновлено: 31.12.2026. Перечень меняется вместе с базами. Точный список файлов и дат: [index.json](index.json).
+Обновлено: 01.01.2027. Перечень меняется вместе с базами. Точный список файлов и дат: [index.json](index.json).
 
 **Для помощника, который ищет данные.** Сначала прочитай этот перечень. Не ищи заново то, что в разделе «Есть» или «В работе». Искать нужно то, что в разделе «Чего нет», и присылать в виде, описанном в конце. Файлы `.vlm` читает только программа Velimit, открывать их не нужно.
 
@@ -25,6 +25,7 @@
 | 15 | Германия, Карлсруэ с соседями | То же. Файл `limits-de-karlsruhe.vlm` | 11.10.2026 | [Stadt Karlsruhe](https://transparenz.karlsruhe.de/dataset/geschwindigkeiten), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Данные изменены: оставлены только нужные линии и лимиты |
 | 16 | Германия, Вупперталь | То же. Файл `limits-de-wuppertal.vlm` | файл от 31.12.2026 | [Stadt Wuppertal](https://daten.wuppertal.de/Transport_Verkehr/Tempo30-Zonen_EPSG4326_JSON.json), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Данные изменены: оставлены только нужные линии и лимиты |
 | 17 | Дания, Копенгаген | То же. Файл `limits-dk-copenhagen.vlm` | файл от 31.12.2026 | [Københavns Kommune, Trafikhastigheder](https://www.opendata.dk/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Данные изменены: оставлены только нужные линии и лимиты |
+| 18 | Дания, Орхус | Перекрытия и запрет сквозного проезда. Файл `bans-dk.json`, пока для пробной сборки | 01.01.2027 | OpenStreetMap, ODbL 1.0. Временный запрет на Dalgas Avenue: [сообщение Aarhus Vand](https://via.ritzau.dk/pressemeddelelse/15358385) | 262 участка, из них 5 по объявлению о работах, остальные из карты |
 
 ## В работе, искать не нужно
 
