@@ -1,5 +1,5 @@
 {
-  "rev": 31,
+  "rev": 32,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -48,5 +48,14 @@
     "sha256": "68b8963daa17d061b8fe838a6139313278ffda840cc4af9053408ad7c89699e7"
   },
   "contact": "lvivtv2+velimit@gmail.com",
-  "privacy": "https://velimit.zgodia.dk/privacy.html"
+  "privacy": "https://velimit.zgodia.dk/privacy.html",
+  "local": [
+    {
+      "id": "randers",
+      "date": "2026-12-27",
+      "url": "https://velimit.zgodia.dk/i/{invite}/randers-2026-12-27.bin",
+      "size": 88853,
+      "sha256": "a3c8a7b57c5b26de24565b029d3c4e39e6b65e7390d507ea0ce686383187321f"
+    }
+  ]
 }
