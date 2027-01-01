@@ -1,6 +1,20 @@
 'use strict';
 const TEXT = {
   ru: {
+    nomaps: 'Velimit работает и без скачанных карт: если есть интернет, лимиты подгружаются сами. Без карт и без интернета программа показывает скорость и лимиты по вашим отметкам. Со скачанными картами всё быстрее и работает без связи. Некоторые карты пока закрыты и доступны только тестировщикам.',
+    check: 'Проверка файла',
+    checkText: 'Скачайте файл и, если хотите, проверьте его до установки: контрольная сумма SHA-256 должна совпасть с этой. Это не гарантия безопасности, а способ убедиться, что файл тот самый.',
+    sha: 'SHA-256 этой версии',
+    cert: 'SHA-256 сертификата подписи',
+    copy: 'Копировать',
+    copied: 'Скопировано',
+    virus: 'Проверка на VirusTotal',
+    checked: 'дата проверки',
+    developer: 'Разработчик: Velimit, Дания.',
+    contact: 'Связаться: ',
+    privacy: 'Политика конфиденциальности',
+    protectPublic: 'Play Защита может предупредить, что не знает эту программу: Velimit пока нет в магазине. Если вы скачали файл с этого сайта, нажмите «Подробнее» и «Всё равно установить».',
+    stuckPublic: 'Напишите нам и приложите фото экрана с сообщением.',
     title: 'Скорость и лимит поверх любых программ',
     lead: 'Velimit показывает, как быстро вы едете и сколько здесь можно. Маленькое окно остаётся на экране, пока открыт навигатор или музыка.',
     closed: 'Пока Velimit раздаётся по личным приглашениям. Если оно у вас есть, откройте свою ссылку.',
@@ -53,6 +67,20 @@ const TEXT = {
         'Пришлите фото экрана с сообщением тому, кто дал вам приглашение.']],
   },
   uk: {
+    nomaps: 'Velimit працює і без завантажених карт: якщо є інтернет, ліміти підвантажуються самі. Без карт і без інтернету програма показує швидкість і ліміти за вашими позначками. Із завантаженими картами все швидше й працює без зв’язку. Деякі карти поки закриті й доступні лише тестувальникам.',
+    check: 'Перевірка файлу',
+    checkText: 'Завантажте файл і, якщо хочете, перевірте його до встановлення: контрольна сума SHA-256 має збігтися з цією. Це не гарантія безпеки, а спосіб переконатися, що файл саме той.',
+    sha: 'SHA-256 цієї версії',
+    cert: 'SHA-256 сертифіката підпису',
+    copy: 'Копіювати',
+    copied: 'Скопійовано',
+    virus: 'Перевірка на VirusTotal',
+    checked: 'дата перевірки',
+    developer: 'Розробник: Velimit, Данія.',
+    contact: 'Зв’язатися: ',
+    privacy: 'Політика конфіденційності',
+    protectPublic: 'Play Захист може попередити, що не знає цю програму: Velimit поки немає в магазині. Якщо ви завантажили файл із цього сайту, натисніть «Докладніше» і «Усе одно встановити».',
+    stuckPublic: 'Напишіть нам і додайте фото екрана з повідомленням.',
     title: 'Швидкість і ліміт поверх будь-яких програм',
     lead: 'Velimit показує, як швидко ви їдете і скільки тут можна. Маленьке вікно залишається на екрані, поки відкрито навігатор або музику.',
     closed: 'Поки що Velimit роздають за особистими запрошеннями. Якщо воно у вас є, відкрийте своє посилання.',
@@ -105,6 +133,20 @@ const TEXT = {
         'Надішліть фото екрана з повідомленням тому, хто дав вам запрошення.']],
   },
   da: {
+    nomaps: 'Velimit virker også uden hentede kort: er der internet, hentes hastighedsgrænserne af sig selv. Uden kort og internet viser appen farten og grænserne efter dine egne markeringer. Med hentede kort går det hurtigere og virker uden forbindelse. Nogle kort er foreløbig lukkede og kun for testere.',
+    check: 'Kontrol af filen',
+    checkText: 'Hent filen, og kontrollér den, før du installerer, hvis du vil: SHA-256-summen skal være den samme som her. Det er ingen garanti for sikkerhed, men viser, at det er den rigtige fil.',
+    sha: 'SHA-256 for denne version',
+    cert: 'SHA-256 for signeringscertifikatet',
+    copy: 'Kopiér',
+    copied: 'Kopieret',
+    virus: 'Tjek på VirusTotal',
+    checked: 'tjekket',
+    developer: 'Udvikler: Velimit, Danmark.',
+    contact: 'Kontakt: ',
+    privacy: 'Privatlivspolitik',
+    protectPublic: 'Play Protect kan advare om, at den ikke kender appen, for Velimit er endnu ikke i butikken. Har du hentet filen fra denne side, så tryk på »Flere oplysninger« og »Installer alligevel«.',
+    stuckPublic: 'Skriv til os, og send et billede af beskeden.',
     title: 'Din fart og fartgrænsen oven på alle apps',
     lead: 'Velimit viser, hvor hurtigt du kører, og hvor hurtigt du må køre her. Det lille vindue bliver på skærmen, mens du bruger navigation eller musik.',
     closed: 'Velimit deles indtil videre kun med personlige invitationer. Har du en, så åbn dit link.',
@@ -157,6 +199,20 @@ const TEXT = {
         'Send et billede af beskeden til den, der inviterede dig.']],
   },
   en: {
+    nomaps: 'Velimit works without downloaded maps too: with internet, the limits load by themselves. Without maps and without internet the app shows your speed and the limits from your own marks. With downloaded maps everything is faster and works offline. Some maps are closed for now and only for testers.',
+    check: 'Checking the file',
+    checkText: 'Download the file and, if you like, check it before installing: its SHA-256 sum must match this one. It is no guarantee of safety, only a way to see that the file is the right one.',
+    sha: 'SHA-256 of this version',
+    cert: 'SHA-256 of the signing certificate',
+    copy: 'Copy',
+    copied: 'Copied',
+    virus: 'VirusTotal check',
+    checked: 'checked',
+    developer: 'Developer: Velimit, Denmark.',
+    contact: 'Contact: ',
+    privacy: 'Privacy policy',
+    protectPublic: 'Play Protect may warn that it does not know this app, because Velimit is not in the store yet. If you downloaded the file from this site, tap “More details” and “Install anyway”.',
+    stuckPublic: 'Write to us and attach a photo of the message.',
     title: 'Your speed and the limit on top of any app',
     lead: 'Velimit shows how fast you are going and how fast you may go here. The small window stays on screen while you use navigation or music.',
     closed: 'For now Velimit is shared by personal invitation. If you have one, open your link.',
@@ -216,6 +272,10 @@ const invite = /^\/i\/([0-9a-f]{32})\/$/.exec(location.pathname)?.[1];
 let info = null;
 let phone = { android: true, version: null, samsung: false };
 let language = 'ru';
+/** Открытая раздача: включается сама, когда адрес программы в velimit.json больше не требует приглашения. */
+const open = () => !!info && !info.app.url.includes('{invite}');
+/** Отпечаток ключа подписи: один на все версии. */
+const CERT = '80:B6:FB:6C:C9:8A:ED:E8:E2:C5:77:C0:1C:B4:CF:9F:B9:B6:5E:C3:FA:84:3C:12:AD:5A:7C:D5:09:70:D2:17';
 
 function el(tag, text) {
   const node = document.createElement(tag);
@@ -247,17 +307,21 @@ function steps({ version, samsung }) {
   return ['get', 'open', 'allow',
     ...(version === 11 ? ['closed'] : version === null ? ['closedMaybe'] : []), 'protect',
     // «Автоматическая блокировка» появилась в One UI 6, это Android 14.
-    ...(samsung && (version === null || version >= 14) ? ['samsung'] : []), 'connect'];
+    ...(samsung && (version === null || version >= 14) ? ['samsung'] : []), ...(invite ? ['connect'] : [])];
 }
 
 function showPhone(t) {
   const blocked = tooOld(phone);
-  $('get').hidden = !invite || blocked;
-  $('install').hidden = !invite || blocked;
+  const may = !!invite || open();
+  $('get').hidden = !may || blocked;
+  $('install').hidden = !may || blocked;
   const text = blocked ? t.old(phone.version) : !phone.android ? t.other
     : phone.version === null ? '' : t.yours(phone.version);
   $('phone').textContent = text;
-  $('phone').hidden = !invite || !text;
+  $('phone').hidden = !may || !text;
+  $('closed').hidden = may;
+  $('connect').hidden = !invite;
+  $('own').hidden = !invite;
 }
 
 /** Окна одинаковы на всех языках, кроме «м» и «m». Остальные снимки свои у каждого языка. */
@@ -303,8 +367,10 @@ function show(code) {
     li.append(el('b', title), el('span', text));
     return li;
   }));
-  $('how').replaceChildren(...steps(phone).map((name) => el('li', t.steps[name])));
-  $('problems').replaceChildren(...t.problems.flatMap(([title, text]) => [el('dt', title), el('dd', text)]));
+  $('how').replaceChildren(...steps(phone).map((name) => el('li',
+    name === 'protect' && !invite ? t.protectPublic : t.steps[name])));
+  $('problems').replaceChildren(...t.problems.flatMap(([title, text], i) => [el('dt', title),
+    el('dd', i === t.problems.length - 1 && !invite ? t.stuckPublic : text)]));
   showPhone(t);
   $('langs').replaceChildren(...Object.keys(TEXT).map((c) => {
     const b = el('button', c.toUpperCase());
@@ -317,15 +383,45 @@ function show(code) {
   if (info.donate) $('donate').href = info.donate;
   const app = info.app;
   $('get').href = info.store || app.url.replace('{invite}', invite);
+  showOpen(t);
   $('version').textContent = t.version(app.name,
     new Date(app.date).toLocaleDateString(LOCALES[code], { day: 'numeric', month: 'long', year: 'numeric' }),
     (app.size / 1e6).toLocaleString(LOCALES[code], { maximumFractionDigits: 1 }));
+}
+
+/** Всё, что видно только при открытой раздаче. */
+function showOpen(t) {
+  $('check').hidden = $('about').hidden = !open();
+  if (!open()) return;
+  const app = info.app;
+  $('sha').textContent = app.sha256;
+  $('cert').textContent = CERT;
+  document.querySelectorAll('[data-copy]').forEach((b) => {
+    b.textContent = t.copy;
+    b.onclick = () => navigator.clipboard.writeText($(b.dataset.copy).textContent)
+      .then(() => { b.textContent = t.copied; });
+  });
+  // Ссылку даём, только если эту самую версию действительно проверяли.
+  const virus = app.virustotal;
+  $('virus').hidden = !virus?.startsWith('https://');
+  if (virus) {
+    $('virusLink').href = virus;
+    $('virusDate').textContent = virus && app.checked ? `, ${t.checked} ${app.checked}` : '';
+  }
+  $('contact').hidden = !info.contact;
+  if (info.contact) {
+    $('mail').textContent = info.contact;
+    $('mail').href = `mailto:${info.contact}`;
+  }
+  $('privacy').hidden = !info.privacy?.startsWith('https://');
+  if (info.privacy) $('privacy').href = info.privacy;
 }
 
 const wanted = [localStorage.getItem('language'), ...navigator.languages.map((l) => l.slice(0, 2)), 'en'];
 show(wanted.find((c) => c in TEXT));
 readPhone().then((found) => { phone = found; show(language); });
 $('closed').hidden = !!invite;
+$('own').hidden = !invite;
 if (invite) $('connect').href = `velimit://invite/${invite}`;
 fetch('/velimit.json', { cache: 'no-cache' }).then((r) => r.json()).then((j) => {
   info = j;

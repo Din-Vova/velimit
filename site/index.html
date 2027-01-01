@@ -38,7 +38,23 @@
       <summary data-t="trouble">Не устанавливается?</summary>
       <dl id="problems"></dl>
     </details>
-    <p data-t="own">Это ваша личная ссылка. Сохраните её: по ней программу можно поставить снова.</p>
+    <p id="own" data-t="own">Это ваша личная ссылка. Сохраните её: по ней программу можно поставить снова.</p>
+  </section>
+  <!-- Эти два раздела видны только при открытой раздаче -->
+  <section id="check" hidden>
+    <h2 data-t="check">Проверка файла</h2>
+    <p data-t="checkText"></p>
+    <h3 data-t="sha"></h3>
+    <p><code id="sha"></code> <button type="button" data-copy="sha"></button></p>
+    <h3 data-t="cert"></h3>
+    <p><code id="cert"></code> <button type="button" data-copy="cert"></button></p>
+    <p id="virus" hidden><a id="virusLink" rel="noopener" data-t="virus"></a><span id="virusDate"></span></p>
+  </section>
+  <section id="about" hidden>
+    <p data-t="nomaps"></p>
+    <p data-t="developer"></p>
+    <p id="contact" hidden><span data-t="contact"></span><a id="mail"></a></p>
+    <p><a id="privacy" data-t="privacy" hidden></a></p>
   </section>
   <section class="road">
     <h2 data-t="looks">Как это выглядит</h2>
