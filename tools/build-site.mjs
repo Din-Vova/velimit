@@ -136,12 +136,13 @@ function home(lang, fixed) {
   show(/<p id="closed"[^>]*>/, !info.open);
   // Без JavaScript на языковых страницах всё для скачивания уже на месте.
   show(/<a class="get" id="get"[^>]*>/, fixed);
-  for (const id of ['install', 'check', 'about']) show(new RegExp(`<section id="${id}"[^>]*>`), fixed);
+  for (const id of ['install', 'check', 'about', 'tester']) show(new RegExp(`<section id="${id}"[^>]*>`), fixed);
   show(/<a class="get second" id="connect"[^>]*>/, false);
   show(/<p id="own"[^>]*>/, false);
   show(/<p id="contact"[^>]*>/, fixed);
   show(/<a id="privacy"[^>]*>/, fixed);
   html = html.replace(/<a class="get" id="get"[^>]*>/, (tag) => tag.replace(/ href="[^"]*"/, '').replace('id="get"', fixed ? `id="get" href="${appPath}"` : 'id="get"'));
+  if (fixed) html = html.replace('id="apply"', `id="apply" href="${pick(/const TESTER_FORM = '([^']*)'/)}?lang=${lang}"`);
   inside('sha', 'code', fixed ? app.sha256 : '');
   inside('cert', 'code', fixed ? CERT : '');
   html = html.replace(/<a id="mail"[^>]*>[\s\S]*?<\/a>/, fixed && info.contact ? `<a id="mail" href="mailto:${info.contact}">${info.contact}</a>` : '<a id="mail"></a>')
