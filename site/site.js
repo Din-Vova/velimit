@@ -447,8 +447,8 @@ function show(code) {
   if (!invite && info.open) document.querySelector('[data-t="keepText"]').textContent = t.keepManual;
   showOpen(t);
   // Тем, у кого уже есть приглашение, записываться не нужно.
-  $('tester').hidden = !!invite || !open();
-  $('apply').href = `${TESTER_FORM}?lang=${code}`;
+  $('tester').hidden = $('applyTop').hidden = !!invite || !open();
+  $('apply').href = $('applyTop').href = `${TESTER_FORM}?lang=${code}`;
   $('version').textContent = t.version(app.name,
     new Date(app.date).toLocaleDateString(LOCALES[code], { day: 'numeric', month: 'long', year: 'numeric' }),
     (app.size / 1e6).toLocaleString(LOCALES[code], { maximumFractionDigits: 1 }));
