@@ -69,3 +69,4 @@ nav a[aria-current=page] { color: var(--ink); background: var(--panel); }
 .doc .small { font-size: 15px; color: var(--dim); }
 ul.plain { display: block; list-style: disc; padding-left: 1.3em; margin: 0 0 16px; max-width: 68ch; }
 ul.plain li { margin-bottom: 8px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

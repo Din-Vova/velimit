@@ -4,7 +4,7 @@ const TEXT = {
     tTitle: 'Станьте тестировщиком Velimit',
     tLead: 'Ездите каждый день? Помогите сделать Velimit точнее на ваших дорогах.',
     tGet: 'Что получаете',
-    tGet1: 'Более подробные карты лимитов, которые ещё не открыты для всех.',
+    tGet1: 'Дополнительные карты с официальными лимитами скорости в Дании. В обычной программе их нет, с ними лимиты точнее.',
     tGet2: 'Новые функции раньше остальных.',
     tGet3: 'Прямую связь с разработчиком: ваши замечания влияют на программу.',
     tAsk: 'Что просим',
@@ -83,7 +83,7 @@ const TEXT = {
     tTitle: 'Станьте тестувальником Velimit',
     tLead: 'Їздите щодня? Допоможіть зробити Velimit точнішим на ваших дорогах.',
     tGet: 'Що отримуєте',
-    tGet1: 'Докладніші карти лімітів, які ще не відкриті для всіх.',
+    tGet1: 'Додаткові карти з офіційними лімітами швидкості в Данії. У звичайній програмі їх немає, з ними ліміти точніші.',
     tGet2: 'Нові функції раніше за інших.',
     tGet3: 'Прямий зв’язок із розробником: ваші зауваження впливають на програму.',
     tAsk: 'Що просимо',
@@ -162,7 +162,7 @@ const TEXT = {
     tTitle: 'Bliv tester for Velimit',
     tLead: 'Kører du hver dag? Hjælp os med at gøre Velimit mere præcis på dine veje.',
     tGet: 'Det får du',
-    tGet1: 'Mere detaljerede kort over fartgrænser, som endnu ikke er åbne for alle.',
+    tGet1: 'Ekstra kort med officielle fartgrænser i Danmark. De er ikke med i den almindelige app og gør grænserne mere præcise.',
     tGet2: 'Nye funktioner før alle andre.',
     tGet3: 'Direkte kontakt med udvikleren: dine kommentarer påvirker appen.',
     tAsk: 'Det beder vi om',
@@ -241,7 +241,7 @@ const TEXT = {
     tTitle: 'Become a Velimit tester',
     tLead: 'Do you drive every day? Help make Velimit more accurate on your roads.',
     tGet: 'What you get',
-    tGet1: 'More detailed speed limit maps that are not open to everyone yet.',
+    tGet1: 'Extra maps with official speed limits in Denmark. The regular app does not have them, and they make the limits more accurate.',
     tGet2: 'New features before everyone else.',
     tGet3: 'A direct line to the developer: your remarks shape the app.',
     tAsk: 'What we ask',
@@ -453,8 +453,9 @@ function show(code) {
   if (!invite && info.open) document.querySelector('[data-t="keepText"]').textContent = t.keepManual;
   showOpen(t);
   // Тем, у кого уже есть приглашение, записываться не нужно.
+  // Верхняя кнопка ведёт к блоку «Что получаете», форму открывает кнопка в нём.
   $('tester').hidden = $('applyTop').hidden = !!invite || !open();
-  $('apply').href = $('applyTop').href = `${TESTER_FORM}?lang=${code}`;
+  $('apply').href = `${TESTER_FORM}?lang=${code}`;
   $('version').textContent = t.version(app.name,
     new Date(app.date).toLocaleDateString(LOCALES[code], { day: 'numeric', month: 'long', year: 'numeric' }),
     (app.size / 1e6).toLocaleString(LOCALES[code], { maximumFractionDigits: 1 }));
