@@ -25,6 +25,7 @@ const CERT = pick(/const CERT = '([^']*)'/);
 const app = info.open || info.app;
 if (app.url.includes('{invite}')) throw new Error('Открытой версии нет: страницы скачивания собирать не из чего.');
 const appPath = new URL(app.url).pathname;
+const LABELS = new Function(`return ${pick(/const LABELS = (\{.*\});/)}`)();
 const LOCALE = { da: 'da-DK', en: 'en-GB', uk: 'uk-UA', ru: 'ru-RU' };
 const OG_LOCALE = { da: 'da_DK', en: 'en_GB', uk: 'uk_UA', ru: 'ru_RU' };
 
@@ -151,7 +152,7 @@ function home(lang, fixed) {
   html = html.replace(/<a id="mail"[^>]*>[\s\S]*?<\/a>/, fixed && info.contact ? `<a id="mail" href="mailto:${info.contact}">${info.contact}</a>` : '<a id="mail"></a>')
     .replace(/<a id="privacy"([^>]*)>/, (_, a) => `<a id="privacy"${a.replace(/ href="[^"]*"/, '')}${fixed ? ` href="/privacy.html${lang === 'ru' ? '#ru' : ''}"` : ''}>`);
   inside('version', 'p', fixed ? esc(t.version(app.name, day(app.date, lang), (app.size / 1e6).toLocaleString(LOCALE[lang], { maximumFractionDigits: 1 }))) : '');
-  inside('langs', 'nav', LANGS.map((l) => `<a href="${urlOf(l)}" hreflang="${l}"${fixed && l === lang ? ' aria-current="page"' : ''}>${l.toUpperCase()}</a>`).join(''));
+  inside('langs', 'nav', LANGS.map((l) => `<a href="${urlOf(l)}" hreflang="${l}"${fixed && l === lang ? ' aria-current="page"' : ''}>${LABELS[l]}</a>`).join(''));
   inside('pages', 'nav', LANGS.map((l) => `<span lang="${l}"${l === lang ? '' : ' hidden'}>${FOOTER(l)}</span>`).join('\n'));
   return html;
 }
@@ -213,7 +214,7 @@ ${social(lang, `${title} – Velimit`, description, `${origin}${url}`)}
 <body>
 <header>
   <a class="brand" href="${urlOf(lang)}"><img src="/icon.png" alt="" width="36" height="36">Velimit</a>
-  <nav aria-label="Language">${LANGS.map((l) => `<a href="${urlOf(l, page)}" hreflang="${l}"${l === lang ? ' aria-current="page"' : ''}>${l.toUpperCase()}</a>`).join('')}</nav>
+  <nav aria-label="Language">${LANGS.map((l) => `<a href="${urlOf(l, page)}" hreflang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABELS[l]}</a>`).join('')}</nav>
 </header>
 <main class="doc">
 <section>

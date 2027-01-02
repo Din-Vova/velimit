@@ -313,6 +313,8 @@ const TEXT = {
         'Send a photo of the message to the person who invited you.']],
   },
 };
+/** Подписи в выборе языка. «UK» путали с Великобританией. */
+const LABELS = { ru: 'RU', uk: 'UA', da: 'DA', en: 'EN' };
 const LOCALES = { ru: 'ru', uk: 'uk', da: 'da', en: 'en-GB' };
 const $ = (id) => document.getElementById(id);
 /** Личная страница: /i/<приглашение>/. Папки без действующего приглашения сервер не отдаёт. */
@@ -427,7 +429,7 @@ function show(code) {
   showPhone(t);
   // По приглашению язык переключается на месте. Открытые страницы ведут на адрес языка.
   $('langs').replaceChildren(...Object.keys(TEXT).map((c) => {
-    const b = el(invite ? 'button' : 'a', c.toUpperCase());
+    const b = el(invite ? 'button' : 'a', LABELS[c]);
     if (invite) b.setAttribute('aria-pressed', c === code);
     else {
       b.href = `/${c}/`;
