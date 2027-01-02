@@ -1,5 +1,5 @@
 {
-  "rev": 32,
+  "rev": 33,
   "site": "",
   "roads": "https://raw.githubusercontent.com/Din-Vova/velimit/main/roads/",
   "marks": "https://velimit.velimit.workers.dev/",
@@ -25,27 +25,27 @@
     }
   },
   "app": {
-    "code": 69,
-    "name": "1.59",
-    "date": "2026-12-31",
-    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.59.apk",
-    "size": 1525281,
-    "sha256": "b4daa7039ded9a777589414013d4ba931452b93dd667f40d8de9e87746ec5a09",
+    "code": 70,
+    "name": "1.60",
+    "date": "2027-01-02",
+    "size": 1545825,
+    "sha256": "0bee8cb86e6cb4906ed56a3a0bc5519bfef7ae3b66ea2097585c1886f94885d9",
+    "url": "https://velimit.zgodia.dk/i/{invite}/Velimit-1.60.apk",
     "minSdk": 26,
     "notes": {
-      "ru": "Германия: официальные лимиты Берлина, Гамбурга, Вупперталя и Карлсруэ там, где в карте их нет. То же для Копенгагена в Дании. Они скачиваются вместе с дорогами страны.",
-      "uk": "Німеччина: офіційні ліміти Берліна, Гамбурга, Вупперталя і Карлсруе там, де на карті їх немає. Те саме для Копенгагена в Данії. Вони завантажуються разом з дорогами країни.",
-      "da": "Tyskland: officielle hastighedsgrænser fra Berlin, Hamborg, Wuppertal og Karlsruhe, hvor kortet ikke har nogen. Det samme gælder København. De hentes sammen med landets veje.",
-      "en": "Germany: official limits from Berlin, Hamburg, Wuppertal and Karlsruhe where the map has none, and Copenhagen in Denmark. They download together with the country roads."
+      "en": "• One app for everyone. Extra maps with official limits in Denmark are for testers: Settings, “Become a tester”. They download by themselves.\n• Road closures download separately and update without a new app. Ten Danish cities for now.\n• A temporary closure looks different from a permanent ban: a barrier under the sign and a red and white line. If the date is known, the app says until when.\n• “Road closed” now covers the street from junction to junction. When you stop, you can show on the map what exactly is closed: a short piece, the whole junction or only one turn.\n• A small map under the window shows where the road ahead is closed.\n• On motorways the app no longer takes 130 from a slip road where 110 applies.\n• After minimising, the app you had open stays under the digits. Turn it off in Settings, Window.\n• One tap is enough to help check cameras. The road base screen shows the download as it goes.",
+      "ru": "• Одна программа для всех. Дополнительные карты официальных лимитов в Дании получают тестировщики: «Настройки», «Стать тестировщиком». Они скачиваются сами.\n• Перекрытия скачиваются отдельно и обновляются без новой версии. Пока это десять городов Дании.\n• Временное перекрытие отличается от постоянного запрета: под знаком барьер, а дорога отмечена красно-белым. Если дата известна, программа скажет, до какого числа закрыто.\n• «Дорога закрыта» теперь отмечает улицу от перекрёстка до перекрёстка. Когда остановитесь, можно показать на карте, что именно закрыто: короткий кусок, весь перекрёсток или только один поворот.\n• Под окном появляется маленькая карта, где видно, что перекрыто впереди.\n• На автомагистрали программа больше не берёт 130 с разгонной полосы там, где 110.\n• После сворачивания под цифрами остаётся программа, которая была открыта. Отключается в «Настройки», «Окно».\n• Помочь проверить камеры можно одним нажатием. На экране дорожной базы виден ход скачивания.",
+      "da": "• Én app til alle. Testere får ekstra kort med officielle hastighedsgrænser i Danmark: “Indstillinger”, “Bliv tester”. De hentes af sig selv.\n• Vejspærringer hentes for sig og opdateres uden en ny version. Indtil videre ti danske byer.\n• En midlertidig spærring ser anderledes ud end et fast forbud: en bom under skiltet og en rød og hvid linje. Er datoen kendt, siger appen hvor længe.\n• “Vejen er spærret” gælder nu gaden fra kryds til kryds. Når du holder stille, kan du vise på kortet, hvad der er spærret: et kort stykke, hele krydset eller kun ét sving.\n• Et lille kort under vinduet viser, hvor vejen er spærret forude.\n• På motorvej tager appen ikke længere 130 fra en tilkørsel, hvor grænsen er 110.\n• Når du minimerer, bliver den app, du havde åben, under tallene. Slås fra i “Indstillinger”, “Vindue”.\n• Ét tryk er nok til at hjælpe med at tjekke kameraer. Skærmen med vejdata viser, hvor langt hentningen er.",
+      "uk": "• Одна програма для всіх. Додаткові мапи офіційних лімітів у Данії отримують тестувальники: «Налаштування», «Стати тестувальником». Вони завантажуються самі.\n• Перекриття завантажуються окремо й оновлюються без нової версії. Поки це десять міст Данії.\n• Тимчасове перекриття відрізняється від постійної заборони: під знаком бар’єр, а дорога позначена червоно-білим. Якщо дата відома, програма скаже, до якого числа закрито.\n• «Дорога закрита» тепер позначає вулицю від перехрестя до перехрестя. Коли зупинитеся, можна показати на мапі, що саме закрито: короткий відрізок, усе перехрестя або лише один поворот.\n• Під вікном з’являється маленька мапа, де видно, що перекрито попереду.\n• На автомагістралі програма більше не бере 130 зі смуги розгону там, де 110.\n• Після згортання під цифрами лишається програма, яка була відкрита. Вимикається в «Налаштування», «Вікно».\n• Допомогти перевірити камери можна одним натисканням. На екрані дорожньої бази видно, як іде завантаження."
     }
   },
   "open": {
-    "code": 69,
-    "name": "1.59",
-    "date": "2027-01-01",
-    "url": "https://velimit.zgodia.dk/download/Velimit-1.59-2.apk",
-    "size": 1463770,
-    "sha256": "68b8963daa17d061b8fe838a6139313278ffda840cc4af9053408ad7c89699e7"
+    "code": 70,
+    "name": "1.60",
+    "date": "2027-01-02",
+    "size": 1545825,
+    "sha256": "0bee8cb86e6cb4906ed56a3a0bc5519bfef7ae3b66ea2097585c1886f94885d9",
+    "url": "https://velimit.zgodia.dk/download/Velimit-1.60.apk"
   },
   "contact": "lvivtv2+velimit@gmail.com",
   "privacy": "https://velimit.zgodia.dk/privacy.html",
@@ -57,5 +57,9 @@
       "size": 88853,
       "sha256": "a3c8a7b57c5b26de24565b029d3c4e39e6b65e7390d507ea0ce686383187321f"
     }
-  ]
+  ],
+  "closed": {
+    "randers": "testers",
+    "vejman": "testers"
+  }
 }
